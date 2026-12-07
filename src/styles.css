@@ -1,0 +1,139 @@
+:root {
+  color-scheme: light;
+  --bg: #f3f6f7;
+  --text: #10242b;
+  --accent: #042a36;
+  --accent-text: #ffffff;
+  --focus: #ffd60a;
+  --line: #c5d2d6;
+  --offline-bg: #fff4d6;
+  --offline-text: #3a2a00;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: system-ui, "Segoe UI", Roboto, "Noto Sans", sans-serif;
+  font-size: 1.0625rem;
+  line-height: 1.5;
+}
+
+.skip {
+  position: absolute;
+  left: 0.5rem;
+  top: 0.5rem;
+  transform: translateY(-150%);
+  background: var(--accent-text);
+  color: var(--text);
+  border: 2px solid var(--accent);
+  padding: 0.5rem 0.75rem;
+  font: inherit;
+}
+
+.skip:focus {
+  transform: none;
+  z-index: 1;
+}
+
+header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.25rem 1rem;
+  padding: 0.25rem 0.75rem;
+  background: var(--accent);
+  color: var(--accent-text);
+}
+
+header a {
+  color: inherit;
+  min-height: 44px;
+  min-width: 44px;
+  display: inline-flex;
+  align-items: center;
+  padding: 0.25rem 0.75rem;
+}
+
+.brand {
+  font-weight: 700;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+}
+
+a {
+  color: var(--accent);
+  text-underline-offset: 0.18em;
+}
+
+a:hover {
+  text-decoration-thickness: 2px;
+}
+
+a[aria-current="page"] {
+  font-weight: 700;
+  text-decoration-thickness: 3px;
+}
+
+:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+
+.offline {
+  margin: 0 0 1rem;
+  padding: 0.75rem 1rem;
+  background: var(--offline-bg);
+  color: var(--offline-text);
+}
+
+main {
+  padding: 1.5rem 1rem 2.5rem;
+  max-width: 40rem;
+}
+
+main:focus {
+  outline: none;
+}
+
+h1 {
+  margin: 0 0 0.75rem;
+  font-size: 1.75rem;
+  line-height: 1.2;
+}
+
+p {
+  margin: 0 0 1rem;
+}
+
+footer {
+  padding: 1rem;
+  border-top: 1px solid var(--line);
+}
+
+@media (forced-colors: active) {
+  header {
+    background: Canvas;
+    color: CanvasText;
+    border-bottom: 1px solid CanvasText;
+  }
+
+  :focus-visible {
+    outline-color: Highlight;
+  }
+
+  .offline {
+    border: 1px solid CanvasText;
+  }
+}

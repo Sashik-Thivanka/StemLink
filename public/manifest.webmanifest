@@ -1,0 +1,32 @@
+{
+  "id": "/StemLink/",
+  "name": "STEMLink",
+  "short_name": "STEMLink",
+  "description": "Free offline chemistry lab for Grade 10 students.",
+  "start_url": "/StemLink/",
+  "scope": "/StemLink/",
+  "display": "standalone",
+  "background_color": "#f3f6f7",
+  "theme_color": "#042a36",
+  "lang": "en",
+  "icons": [
+    {
+      "src": "/StemLink/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/StemLink/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/StemLink/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
