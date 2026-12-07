@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="520" viewBox="0 0 360 520" role="img" xml:lang="en">
+  <title>Focus ring and tap targets, 360 px</title>
+  <desc>Reference figure for the design foundations, not a student screen. Default focus ring is a 2 px page-coloured gap and a 3 px #8A3B00 ring outside the control, because #8A3B00 on #0C447C fails contrast. Minimum hit area 44 px. Primary height 56 px.</desc>
+  <rect width="360" height="520" fill="#F4F1EA"/>
+  <text x="16" y="36" font-family="Noto Sans, sans-serif" font-size="22" font-weight="700" fill="#142033" text-anchor="start">Focus and targets</text>
+  <text x="16" y="64" font-family="Noto Sans, sans-serif" font-size="16" font-weight="700" fill="#3A4658" text-anchor="start">Default theme</text>
+  <rect x="16" y="84" width="328" height="68" rx="16" fill="#8A3B00"/>
+  <rect x="19" y="87" width="322" height="62" rx="14" fill="#F4F1EA"/>
+  <rect x="21" y="89" width="318" height="58" rx="12" fill="#0C447C"/>
+  <text x="180" y="123.8" font-family="Noto Sans, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">Continue</text>
+  <text x="16" y="176" font-family="Noto Sans, sans-serif" font-size="14" font-weight="400" fill="#3A4658" text-anchor="start">3 px ring  ·  2 px gap  ·  sits on the page</text>
+  <text x="16" y="210" font-family="Noto Sans, sans-serif" font-size="16" font-weight="700" fill="#142033" text-anchor="start">Primary height 56 px, full width</text>
+  <rect x="16" y="226" width="328" height="56" rx="12" fill="#0C447C"/>
+  <text x="180" y="259.8" font-family="Noto Sans, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">56 px</text>
+  <text x="16" y="314" font-family="Noto Sans, sans-serif" font-size="16" font-weight="700" fill="#142033" text-anchor="start">Minimum target 44 × 44 px</text>
+  <rect x="16" y="330" width="44" height="44" rx="10" fill="#FFFFFF" stroke="#5E6A7A" stroke-width="2"/>
+  <text x="38" y="356.5" font-family="Noto Sans, sans-serif" font-size="14" font-weight="700" fill="#142033" text-anchor="middle">44</text>
+  <text x="72" y="358" font-family="Noto Sans, sans-serif" font-size="16" font-weight="400" fill="#3A4658" text-anchor="start">Header controls use this hit area.</text>
+  <text x="16" y="410" font-family="Noto Sans, sans-serif" font-size="16" font-weight="700" fill="#142033" text-anchor="start">High contrast adds a black inner ring</text>
+  <text y="438" font-family="Noto Sans, sans-serif" font-size="16" font-weight="400" fill="#3A4658" text-anchor="start"><tspan x="16" dy="0">and a #FFE14A outer ring.</tspan><tspan x="16" dy="24">Yellow is never text on white.</tspan></text>
+</svg>

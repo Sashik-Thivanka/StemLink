@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="740" viewBox="0 0 360 740" role="img" xml:lang="en">
+  <title>Catalyst present or absent, 360 px</title>
+  <desc>Two conditions: without catalyst and with catalyst. Amount and identity stay TBD_TEACHER_CAT. The no-mechanism sentence is the English draft from the spec (ror.cat.no_mechanism), not a chemistry value. No mechanism diagram.</desc>
+  <rect width="360" height="740" fill="#F4F1EA"/>
+  <rect x="8" y="10" width="72" height="44" rx="10" fill="#FFFFFF" stroke="#5E6A7A" stroke-width="1.5"/>
+  <text x="44" y="37.1" font-family="Noto Sans, sans-serif" font-size="16" font-weight="700" fill="#142033" text-anchor="middle">Back</text>
+  <rect x="88" y="10" width="128" height="44" rx="10" fill="#FFFFFF" stroke="#5E6A7A" stroke-width="1.5"/>
+  <text x="152" y="37.1" font-family="Noto Sans, sans-serif" font-size="16" font-weight="700" fill="#142033" text-anchor="middle">4 of 7</text>
+  <rect x="224" y="10" width="128" height="44" rx="10" fill="#FFFFFF" stroke="#5E6A7A" stroke-width="1.5"/>
+  <text x="288" y="37.1" font-family="Noto Sans, sans-serif" font-size="16" font-weight="700" fill="#142033" text-anchor="middle">English</text>
+  <rect x="16" y="62" width="328" height="8" rx="4" fill="#E7E2D8"/>
+  <rect x="16" y="62" width="187" height="8" rx="4" fill="#0C447C"/>
+  <text x="16" y="104" font-family="Noto Sans, sans-serif" font-size="16" font-weight="700" fill="#3A4658" text-anchor="start">Catalyst</text>
+  <text x="16" y="140" font-family="Noto Sans, sans-serif" font-size="22" font-weight="700" fill="#142033" text-anchor="start">Choose one condition</text>
+  <rect x="16" y="172" width="328" height="72" rx="12" fill="#FFFFFF" stroke="#5E6A7A" stroke-width="1.5"/>
+  <circle cx="40" cy="208.0" r="9" fill="none" stroke="#142033" stroke-width="2"/>
+  <text y="213.8" font-family="Noto Sans, sans-serif" font-size="18" font-weight="700" fill="#142033" text-anchor="start"><tspan x="64" dy="0">Without catalyst</tspan></text>
+  <rect x="16" y="256" width="328" height="72" rx="12" fill="#FFFFFF" stroke="#5E6A7A" stroke-width="1.5"/>
+  <circle cx="40" cy="292.0" r="9" fill="none" stroke="#142033" stroke-width="2"/>
+  <text y="284" font-family="Noto Sans, sans-serif" font-size="18" font-weight="700" fill="#142033" text-anchor="start"><tspan x="64" dy="0">With catalyst</tspan></text>
+  <text x="64" y="312" font-family="Noto Sans, sans-serif" font-size="14" font-weight="700" fill="#8A3B00" text-anchor="start">TBD_TEACHER_CAT</text>
+  <rect x="16" y="348" width="328" height="120" rx="12" fill="#FFFFFF" stroke="#5E6A7A" stroke-width="1.5"/>
+  <text y="382" font-family="Noto Sans, sans-serif" font-size="18" font-weight="400" fill="#142033" text-anchor="start"><tspan x="32" dy="0">You are not expected to</tspan><tspan x="32" dy="28">explain how a catalyst works.</tspan></text>
+  <text x="32" y="444" font-family="Noto Sans, sans-serif" font-size="14" font-weight="700" fill="#8A3B00" text-anchor="start">Draft string · TBD_LANGUAGE</text>
+  <text x="16" y="500" font-family="Noto Sans, sans-serif" font-size="16" font-weight="400" fill="#3A4658" text-anchor="start">Choose a condition to start.</text>
+  <rect x="16" y="668" width="328" height="56" rx="12" fill="#E7E2D8" stroke="#5E6A7A" stroke-width="1.5"/>
+  <text x="180" y="701.8" font-family="Noto Sans, sans-serif" font-size="18" font-weight="700" fill="#3A4658" text-anchor="middle">Start</text>
+</svg>

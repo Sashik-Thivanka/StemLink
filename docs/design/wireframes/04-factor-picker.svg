@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="740" viewBox="0 0 360 740" role="img" xml:lang="en">
+  <title>Factor picker, 360 px</title>
+  <desc>Hub. Four factors in any order. Status is a hollow circle plus the words Not started. No filled primary button. Safety can be re-read. English guide names wrap to two lines.</desc>
+  <rect width="360" height="740" fill="#F4F1EA"/>
+  <rect x="8" y="10" width="72" height="44" rx="10" fill="#FFFFFF" stroke="#5E6A7A" stroke-width="1.5"/>
+  <text x="44" y="37.1" font-family="Noto Sans, sans-serif" font-size="16" font-weight="700" fill="#142033" text-anchor="middle">Back</text>
+  <text x="152" y="37.1" font-family="Noto Sans, sans-serif" font-size="16" font-weight="700" fill="#3A4658" text-anchor="middle">0 of 4</text>
+  <rect x="224" y="10" width="128" height="44" rx="10" fill="#FFFFFF" stroke="#5E6A7A" stroke-width="1.5"/>
+  <text x="288" y="37.1" font-family="Noto Sans, sans-serif" font-size="16" font-weight="700" fill="#142033" text-anchor="middle">English</text>
+  <rect x="16" y="62" width="328" height="8" rx="4" fill="#E7E2D8"/>
+  <text x="16" y="104" font-family="Noto Sans, sans-serif" font-size="22" font-weight="700" fill="#142033" text-anchor="start">Rate of reaction</text>
+  <text x="16" y="134" font-family="Noto Sans, sans-serif" font-size="16" font-weight="400" fill="#3A4658" text-anchor="start">Choose a factor. Any order.</text>
+  <rect x="16" y="168" width="328" height="100" rx="12" fill="#FFFFFF" stroke="#5E6A7A" stroke-width="1.5"/>
+  <circle cx="40" cy="204" r="9" fill="none" stroke="#142033" stroke-width="2"/>
+  <text y="200" font-family="Noto Sans, sans-serif" font-size="18" font-weight="700" fill="#142033" text-anchor="start"><tspan x="64" dy="0">Surface area /</tspan><tspan x="64" dy="26">physical nature</tspan></text>
+  <text x="64" y="250" font-family="Noto Sans, sans-serif" font-size="16" font-weight="400" fill="#3A4658" text-anchor="start">Not started</text>
+  <rect x="16" y="280" width="328" height="100" rx="12" fill="#FFFFFF" stroke="#5E6A7A" stroke-width="1.5"/>
+  <circle cx="40" cy="316" r="9" fill="none" stroke="#142033" stroke-width="2"/>
+  <text y="312" font-family="Noto Sans, sans-serif" font-size="18" font-weight="700" fill="#142033" text-anchor="start"><tspan x="64" dy="0">Temperature</tspan></text>
+  <text x="64" y="362" font-family="Noto Sans, sans-serif" font-size="16" font-weight="400" fill="#3A4658" text-anchor="start">Not started</text>
+  <rect x="16" y="392" width="328" height="100" rx="12" fill="#FFFFFF" stroke="#5E6A7A" stroke-width="1.5"/>
+  <circle cx="40" cy="428" r="9" fill="none" stroke="#142033" stroke-width="2"/>
+  <text y="424" font-family="Noto Sans, sans-serif" font-size="18" font-weight="700" fill="#142033" text-anchor="start"><tspan x="64" dy="0">Concentration /</tspan><tspan x="64" dy="26">pressure</tspan></text>
+  <text x="64" y="474" font-family="Noto Sans, sans-serif" font-size="16" font-weight="400" fill="#3A4658" text-anchor="start">Not started</text>
+  <rect x="16" y="504" width="328" height="100" rx="12" fill="#FFFFFF" stroke="#5E6A7A" stroke-width="1.5"/>
+  <circle cx="40" cy="540" r="9" fill="none" stroke="#142033" stroke-width="2"/>
+  <text y="536" font-family="Noto Sans, sans-serif" font-size="18" font-weight="700" fill="#142033" text-anchor="start"><tspan x="64" dy="0">Catalyst</tspan></text>
+  <text x="64" y="586" font-family="Noto Sans, sans-serif" font-size="16" font-weight="400" fill="#3A4658" text-anchor="start">Not started</text>
+  <rect x="16" y="624" width="328" height="48" rx="12" fill="#FFFFFF" stroke="#5E6A7A" stroke-width="1.5"/>
+  <text x="180" y="653.1" font-family="Noto Sans, sans-serif" font-size="16" font-weight="700" fill="#0C447C" text-anchor="middle">Before you start</text>
+</svg>

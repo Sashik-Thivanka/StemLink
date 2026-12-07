@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="740" viewBox="0 0 360 740" role="img" xml:lang="en">
+  <title>Choose temperature, 360 px</title>
+  <desc>Discrete approved temperatures only. Count and values are TBD_TEACHER_TEMPS. Three rows illustrate the control, not a recommended set. No free slider. Thermometer is the instrument for this variable.</desc>
+  <rect width="360" height="740" fill="#F4F1EA"/>
+  <rect x="8" y="10" width="72" height="44" rx="10" fill="#FFFFFF" stroke="#5E6A7A" stroke-width="1.5"/>
+  <text x="44" y="37.1" font-family="Noto Sans, sans-serif" font-size="16" font-weight="700" fill="#142033" text-anchor="middle">Back</text>
+  <rect x="88" y="10" width="128" height="44" rx="10" fill="#FFFFFF" stroke="#5E6A7A" stroke-width="1.5"/>
+  <text x="152" y="37.1" font-family="Noto Sans, sans-serif" font-size="16" font-weight="700" fill="#142033" text-anchor="middle">4 of 7</text>
+  <rect x="224" y="10" width="128" height="44" rx="10" fill="#FFFFFF" stroke="#5E6A7A" stroke-width="1.5"/>
+  <text x="288" y="37.1" font-family="Noto Sans, sans-serif" font-size="16" font-weight="700" fill="#142033" text-anchor="middle">English</text>
+  <rect x="16" y="62" width="328" height="8" rx="4" fill="#E7E2D8"/>
+  <rect x="16" y="62" width="187" height="8" rx="4" fill="#0C447C"/>
+  <text x="16" y="104" font-family="Noto Sans, sans-serif" font-size="16" font-weight="700" fill="#3A4658" text-anchor="start">Temperature</text>
+  <text x="16" y="140" font-family="Noto Sans, sans-serif" font-size="22" font-weight="700" fill="#142033" text-anchor="start">Choose the temperature</text>
+  <text y="176" font-family="Noto Sans, sans-serif" font-size="16" font-weight="400" fill="#3A4658" text-anchor="start"><tspan x="16" dy="0">Thermometer. Approved values</tspan><tspan x="16" dy="22">only. No free slider.</tspan></text>
+  <rect x="16" y="232" width="328" height="84" rx="12" fill="#FFFFFF" stroke="#5E6A7A" stroke-width="1.5"/>
+  <circle cx="40" cy="274.0" r="9" fill="none" stroke="#142033" stroke-width="2"/>
+  <text y="260" font-family="Noto Sans, sans-serif" font-size="18" font-weight="700" fill="#142033" text-anchor="start"><tspan x="64" dy="0">Temperature 1 · °C</tspan></text>
+  <text x="64" y="288" font-family="Noto Sans, sans-serif" font-size="14" font-weight="700" fill="#8A3B00" text-anchor="start">TBD_TEACHER_TEMPS</text>
+  <rect x="16" y="328" width="328" height="84" rx="12" fill="#FFFFFF" stroke="#5E6A7A" stroke-width="1.5"/>
+  <circle cx="40" cy="370.0" r="9" fill="none" stroke="#142033" stroke-width="2"/>
+  <text y="356" font-family="Noto Sans, sans-serif" font-size="18" font-weight="700" fill="#142033" text-anchor="start"><tspan x="64" dy="0">Temperature 2 · °C</tspan></text>
+  <text x="64" y="384" font-family="Noto Sans, sans-serif" font-size="14" font-weight="700" fill="#8A3B00" text-anchor="start">TBD_TEACHER_TEMPS</text>
+  <rect x="16" y="424" width="328" height="84" rx="12" fill="#FFFFFF" stroke="#5E6A7A" stroke-width="1.5"/>
+  <circle cx="40" cy="466.0" r="9" fill="none" stroke="#142033" stroke-width="2"/>
+  <text y="452" font-family="Noto Sans, sans-serif" font-size="18" font-weight="700" fill="#142033" text-anchor="start"><tspan x="64" dy="0">Temperature 3 · °C</tspan></text>
+  <text x="64" y="480" font-family="Noto Sans, sans-serif" font-size="14" font-weight="700" fill="#8A3B00" text-anchor="start">TBD_TEACHER_TEMPS</text>
+  <text x="16" y="532" font-family="Noto Sans, sans-serif" font-size="16" font-weight="400" fill="#3A4658" text-anchor="start">Choose a temperature to start.</text>
+  <rect x="16" y="668" width="328" height="56" rx="12" fill="#E7E2D8" stroke="#5E6A7A" stroke-width="1.5"/>
+  <text x="180" y="701.8" font-family="Noto Sans, sans-serif" font-size="18" font-weight="700" fill="#3A4658" text-anchor="middle">Start</text>
+</svg>
