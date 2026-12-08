@@ -1,5 +1,6 @@
 import { render } from 'preact';
 import { App } from './app';
+import './core/settings';
 import { registerServiceWorker } from './register-sw';
 import './styles.css';
 

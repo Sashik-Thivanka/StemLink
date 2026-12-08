@@ -27,6 +27,10 @@ function redirectUnslashedBase(): Connect.NextHandleFunction {
 
 export default defineConfig({
   base,
+  build: {
+    minify: 'esbuild',
+    cssMinify: 'esbuild',
+  },
   plugins: [
     stemlinkServiceWorker(),
     {
