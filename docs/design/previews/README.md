@@ -26,4 +26,4 @@ Chemistry values in the real UI stay `TBD_TEACHER`. These drawings do not invent
 | [17-complete.svg](17-complete.svg) | Factor complete |
 | [18-hydration.svg](18-hydration.svg) | Copper sulfate hydration |
 
-Lab assets and the future 3D slots are in [../lab-assets.md](../lab-assets.md).
+Lab assets and their 2D animation layers are in [../lab-assets.md](../lab-assets.md). This stage has no 3D.

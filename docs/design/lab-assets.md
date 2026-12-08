@@ -1,8 +1,8 @@
 # Lab assets
 
-Equipment only. No human figures, no anatomical models, and no 3D files. Sashik will add 3D models later. Until then the app uses these SVGs.
+Equipment only. No human figures and no anatomical models. This stage is a 2D simulation, in the spirit of a school virtual lab: the glassware stays on the page and the layers inside it change. There is no 3D. Offline packaging is not required for this stage. Online delivery is enough.
 
-Each file is a drop-in for a `LabAsset` with the same `id`. Display sizes are CSS pixels. The drawing is a three-quarter front view, centred in a 160 × 160 box.
+Each file is a drop-in for a `LabAsset` with the same `id`. Display sizes are CSS pixels. The drawing sits in a 160 × 160 box.
 
 | id | File | Bench | Chip | Hero |
 |---|---|---|---|---|
@@ -17,25 +17,38 @@ Each file is a drop-in for a `LabAsset` with the same `id`. Display sizes are CS
 | `copper-sulfate-crystals` | [illustrations/copper-sulfate-crystals.svg](illustrations/copper-sulfate-crystals.svg) | 96 | 64 | — |
 | `water` | [illustrations/water.svg](illustrations/water.svg) | 96 | 64 | — |
 
-The copper sulfate colours in `copper-sulfate-crystals` and in [copper-sulfate-hydration.svg](illustrations/copper-sulfate-hydration.svg) are the design palette (`#F5F5F5` through `#0ABAB5`). They are not a signed chemical colour. The formula and the water count stay `TBD_TEACHER`.
+`student-glassware.svg` is removed. Do not draw a person in its place.
 
-Scene files that are also equipment-only, and are not `LabAsset` ids: `rate-conical-flask.svg`, `metal-strips.svg`, `gas-jar.svg`. `student-glassware.svg` is removed. Do not draw a person in its place.
+The copper sulfate colours are the design palette (`#F5F5F5` through `#0ABAB5`). They are not a signed chemical colour. Liquid in the vessels uses mint `#DDF2F1` until `TBD_TEACHER_COLOURS` replaces that fill. The formula, the water count, and any measured volume stay `TBD_TEACHER`.
 
-## Future 3D slot
+## Layers to animate
 
-Same `id`. Do not commit a model. When a model is added, it replaces the SVG in `LabAsset` without renaming the id.
+Do not redraw the glass when the experiment changes. Set attributes on these ids. `prefers-reduced-motion: reduce` skips travel and growth. The end state still appears.
 
-| id | Viewpoint | Scale | Notes |
-|---|---|---|---|
-| `beaker` | Three-quarter, about 25° above the lip, facing the spout | 80 mm tall | Empty glass. Liquid is a separate material, not baked into the mesh |
-| `conical-flask` | Same camera | 90 mm tall | Empty |
-| `test-tube` | Same camera, slight tilt kept | 120 mm long | Empty |
-| `stirring-rod` | Side three-quarter | 200 mm long | No hand |
-| `dropper` | Side three-quarter, bulb up | 140 mm long | Bulb and glass separate materials |
-| `watch-glass` | Above and in front, shallow | 80 mm diameter | Empty |
-| `spatula` | Side three-quarter | 180 mm long | No load of powder |
-| `timer` | Front three-quarter | 70 mm wide | Face has no digits until the lesson passes a time |
-| `copper-sulfate-crystals` | Three-quarter pile | 40 mm across | Swap colour only after `TBD_TEACHER_COLOURS` |
-| `water` | Three-quarter beaker plus a drop | 60 mm beaker | Volume is not a measured amount |
+| Layer id pattern | How to move it |
+|---|---|
+| `{id}-liquid-level` | `transform: scaleY(0–1)` with origin at the bottom. `0` is empty, `1` is the drawn level. |
+| `{id}-liquid-fill` | `fill`, when a teacher colour exists |
+| `{id}-bubble-1` … | `cy` upward and `opacity`. Reduced motion: leave them still |
+| `{id}-crystal-1` … | `opacity` and `scale`. Hidden vessels start at `opacity="0"` |
+| `{id}-gas` | `opacity` from 0 to 1. It starts hidden |
+| `timer-hand-minute`, `timer-hand-second` | `rotate` around `80, 84` in the 160 box. No digits |
+| `dropper-drop` | `translate` downward |
+| `stirring-rod-shaft`, `spatula-tool` | `rotate` the whole tool |
 
-360 px previews of home and each lesson step, with state, feedback, and motion notes, are in [previews/](previews/).
+Vessels that include liquid, bubbles, crystals, and gas: `beaker`, `conical-flask`, `test-tube`, `watch-glass`.
+
+| id | Extra layers |
+|---|---|
+| `water` | `water-liquid-level`, `water-drop` |
+| `dropper` | `dropper-body`, `dropper-drop` |
+| `stirring-rod` | `stirring-rod-shaft` only |
+| `spatula` | `spatula-tool`, `spatula-crystals` (hidden until a solid is on the blade) |
+| `timer` | `timer-face`, `timer-hand-minute`, `timer-hand-second` |
+| `copper-sulfate-crystals` | `copper-sulfate-crystals-1` … `4` inside `copper-sulfate-crystals-pile` |
+
+The hydration scene [copper-sulfate-hydration.svg](illustrations/copper-sulfate-hydration.svg) uses `hydration-liquid`, `hydration-crystals`, `hydration-bubbles`, and `hydration-gas`, and the same `data-state` values as before: `dehydrated`, `adding-water`, `hydrating`, `hydrated`.
+
+`gas-jar.svg` uses `gas-jar-bubbles` and `gas-jar-gas` (hidden until a gas practical needs it).
+
+360 px previews of home and each lesson step are in [previews/](previews/).

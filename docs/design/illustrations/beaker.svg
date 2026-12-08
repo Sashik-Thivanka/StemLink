@@ -1,13 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" id="beaker" width="160" height="160" viewBox="0 0 160 160" role="img" aria-hidden="true">
   <title>Beaker</title>
-  <desc>Empty glass beaker, three-quarter lip, no liquid and no person.</desc>
+  <desc>beaker with separate layers for liquid, bubbles, crystals, and gas. Liquid fill is a placeholder, not TBD_TEACHER_COLOURS. Animate scaleY on the level group from the bottom. Bubbles move on cy. Gas and extra crystals start hidden.</desc>
+  <style>
+    [id$="-liquid-level"] { transform-box: fill-box; transform-origin: center bottom; }
+    #timer-hand-minute, #timer-hand-second { transform-box: view-box; transform-origin: 80px 84px; }
+    @media (prefers-reduced-motion: reduce) {
+      [id$="-liquid-level"], [id$="-bubbles"], [id$="-gas"], [id$="-crystals"],
+      #timer-hand-minute, #timer-hand-second, #dropper-drop { transition: none; }
+    }
+  </style>
   
-  <ellipse cx="80" cy="132" rx="46" ry="10" fill="#E4DFFF"/>
-  <path d="M46 46 h68 l-8 78 q-2 14 -26 14 q-24 0 -26 -14 z" fill="#FFFFFF" stroke="#1C1B20" stroke-width="3"/>
-  <path d="M46 46 h68" fill="none" stroke="#5B4FC4" stroke-width="4" stroke-linecap="round"/>
-  <path d="M58 70 h40 M56 88 h44 M54 106 h48" fill="none" stroke="#E4DFFF" stroke-width="3" stroke-linecap="round"/>
-  <path d="M62 58 q10 6 8 18" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
-  <circle cx="118" cy="40" r="6" fill="#FFDDB8"/>
-  <path d="M108 28 l3 5 5-1 -3 4 2 5 -5-2 -4 3 -1-5 -4-2 5-1 z" fill="#FFD8EC"/>
+  <g id="beaker-glass"><ellipse cx="80" cy="136" rx="46" ry="10" fill="#E4DFFF"/><path d="M46 48 h68 l-8 74 q-2 12 -26 12 q-24 0 -26 -12 z" fill="#FFFFFF" stroke="#1C1B20" stroke-width="3"/><path d="M46 48 h68" fill="none" stroke="#5B4FC4" stroke-width="4" stroke-linecap="round"/><path d="M58 72 h40 M56 92 h44" fill="none" stroke="#E4DFFF" stroke-width="3" stroke-linecap="round"/></g>
+  <g id="beaker-liquid">
+    <g id="beaker-liquid-level"><path id="beaker-liquid-fill" d="M50 96 h60 l-4 22 q-2 10 -26 10 q-24 0 -26 -10 z" fill="#DDF2F1"/></g>
+  </g>
+  <g id="beaker-bubbles"><circle id="beaker-bubble-1" cx="70" cy="108" r="4" fill="#FFFFFF" stroke="#5B4FC4" stroke-width="1.5"/>
+    <circle id="beaker-bubble-2" cx="86" cy="100" r="3" fill="#FFFFFF" stroke="#5B4FC4" stroke-width="1.5"/>
+    <circle id="beaker-bubble-3" cx="98" cy="110" r="3.5" fill="#FFFFFF" stroke="#5B4FC4" stroke-width="1.5"/></g>
+  <g id="beaker-crystals" opacity="0"><path id="beaker-crystal-1" d="M70 112 l8 -12 8 12 z" fill="#4CC9C4" stroke="#1C1B20" stroke-width="1.5"/><path id="beaker-crystal-2" d="M84 116 l6 -10 7 10 z" fill="#0ABAB5" stroke="#1C1B20" stroke-width="1.5"/></g>
+  <g id="beaker-gas" opacity="0"><circle id="beaker-gas-1" cx="78" cy="36" r="8" fill="#E4DFFF" stroke="#5B4FC4" stroke-width="1.5"/><circle id="beaker-gas-2" cx="92" cy="28" r="6" fill="#FFD8EC"/><circle id="beaker-gas-3" cx="66" cy="26" r="5" fill="#FFDDB8"/></g>
 </svg>

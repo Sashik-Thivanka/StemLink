@@ -162,9 +162,9 @@ Mapped from the LearnLoop arrangement. Nothing is for sale.
 
 Phone wireframe: [22-home-mobile.svg](wireframes/22-home-mobile.svg). Wide wireframe, rail plus a right column (week, up next): [23-home-desktop.svg](wireframes/23-home-desktop.svg).
 
-## Icons and fonts, offline
+## Icons and fonts
 
-Runtime must not request fonts.googleapis.com or any icon CDN. Ship subsets with the PWA:
+This stage is online-only. Offline packaging is not a gate for the lesson. When the app is later made installable, ship these subsets instead of a font CDN:
 
 - Roboto 400 and 500, Latin.
 - Noto Sans Sinhala 400 and 500.
@@ -204,7 +204,7 @@ A state, a selected row, a graph series, and a faster or slower result each have
 
 Original SVGs in [illustrations/](illustrations/). Flat line art: lavender `#E4DFFF` backdrop, primary `#5B4FC4` and near-black `#1C1B20` strokes, white shapes, peach `#FFDDB8` and pink `#FFD8EC` accents. No filters. Equipment files are `aria-hidden`. None of them contain a person.
 
-People and anatomical models are not used. `student-glassware.svg` is removed. Lab assets, one file per piece of equipment, and the future 3D slot for each id, are in [lab-assets.md](lab-assets.md).
+People and anatomical models are not used. `student-glassware.svg` is removed. This stage is 2D only. Each vessel is layered so a simulation can change the liquid level, bubbles, crystals, and gas without redrawing the glass. The ids are in [lab-assets.md](lab-assets.md).
 
 | File | Subject |
 |---|---|

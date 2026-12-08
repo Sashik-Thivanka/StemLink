@@ -7,9 +7,15 @@
   <path d="M78 150 h164" stroke="#5B4FC4" stroke-width="6" stroke-linecap="round"/>
   <path d="M132 48 h56 v102 h-56 z" fill="#FFFFFF" stroke="#1C1B20" stroke-width="3"/>
   <path d="M140 78 h40" stroke="#FFD8EC" stroke-width="8" stroke-linecap="round"/>
-  <circle cx="152" cy="108" r="5" fill="#FFDDB8" stroke="#1C1B20" stroke-width="2"/>
-  <circle cx="168" cy="96" r="4" fill="#E4DFFF" stroke="#1C1B20" stroke-width="2"/>
-  <circle cx="160" cy="124" r="3" fill="#5B4FC4"/>
+  <g id="gas-jar-bubbles">
+    <circle id="gas-jar-bubble-1" cx="152" cy="108" r="5" fill="#FFDDB8" stroke="#1C1B20" stroke-width="2"/>
+    <circle id="gas-jar-bubble-2" cx="168" cy="96" r="4" fill="#E4DFFF" stroke="#1C1B20" stroke-width="2"/>
+    <circle id="gas-jar-bubble-3" cx="160" cy="124" r="3" fill="#5B4FC4"/>
+  </g>
+  <g id="gas-jar-gas" opacity="0">
+    <circle id="gas-jar-gas-1" cx="160" cy="70" r="10" fill="#E4DFFF" stroke="#5B4FC4" stroke-width="1.5"/>
+    <circle id="gas-jar-gas-2" cx="148" cy="82" r="6" fill="#FFD8EC"/>
+  </g>
   <path d="M160 150 v18" stroke="#1C1B20" stroke-width="3" stroke-linecap="round"/>
   <rect x="214" y="64" width="64" height="40" rx="12" fill="#FFDDB8" stroke="#1C1B20" stroke-width="2"/>
   <path d="M228 84 h36" stroke="#1C1B20" stroke-width="3" stroke-linecap="round"/>

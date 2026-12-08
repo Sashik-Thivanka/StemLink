@@ -1,12 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" id="spatula" width="160" height="160" viewBox="0 0 160 160" role="img" aria-hidden="true">
   <title>Spatula</title>
-  <desc>Lab spatula, no hand and no powder load.</desc>
+  <desc>Blade plus a hidden crystal load. Rotate the tool group. No hand. Liquid fill is a placeholder, not TBD_TEACHER_COLOURS. Animate scaleY on the level group from the bottom. Bubbles move on cy. Gas and extra crystals start hidden.</desc>
+  <style>
+    [id$="-liquid-level"] { transform-box: fill-box; transform-origin: center bottom; }
+    #timer-hand-minute, #timer-hand-second { transform-box: view-box; transform-origin: 80px 84px; }
+    @media (prefers-reduced-motion: reduce) {
+      [id$="-liquid-level"], [id$="-bubbles"], [id$="-gas"], [id$="-crystals"],
+      #timer-hand-minute, #timer-hand-second, #dropper-drop { transition: none; }
+    }
+  </style>
   
-  <ellipse cx="80" cy="140" rx="40" ry="8" fill="#E4DFFF"/>
-  <g transform="rotate(-32 80 80)">
+  <ellipse cx="80" cy="142" rx="40" ry="8" fill="#E4DFFF"/>
+  <g id="spatula-tool" transform="rotate(-32 80 80)">
     <rect x="74" y="24" width="12" height="78" rx="4" fill="#FFFFFF" stroke="#1C1B20" stroke-width="3"/>
-    <path d="M68 100 h24 l4 22 h-32 z" fill="#FFDDB8" stroke="#1C1B20" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M68 100 h24 l4 22 h-32 z" fill="#FFDDB8" stroke="#1C1B20" stroke-width="3"/>
   </g>
-  <circle cx="40" cy="36" r="5" fill="#FFD8EC"/>
+  <g id="spatula-crystals" opacity="0"><path id="spatula-crystal-1" d="M70 112 l8 -12 8 12 z" fill="#4CC9C4" stroke="#1C1B20" stroke-width="1.5"/><path id="spatula-crystal-2" d="M84 116 l6 -10 7 10 z" fill="#0ABAB5" stroke="#1C1B20" stroke-width="1.5"/></g>
 </svg>
