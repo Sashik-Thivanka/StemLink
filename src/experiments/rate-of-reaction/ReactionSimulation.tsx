@@ -29,12 +29,10 @@ export function ReactionSimulation({ config, measureKind, running, onComplete, o
   const reduced = prefersReducedMotion();
 
   useEffect(() => {
-    if (!running) {
-      startRef.current = null;
-      doneRef.current = false;
-      setElapsed(0);
-      return;
-    }
+    if (!running) return;
+    doneRef.current = false;
+    startRef.current = null;
+    setElapsed(0);
     if (reduced) {
       const end = endpointSeconds(config);
       const snap = snapshotAt(config, end);

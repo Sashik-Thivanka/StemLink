@@ -484,10 +484,11 @@ function RunStep({
 
   return (
     <section class="lesson-panel">
-      <h1 class="title-large">{t('ror.running')}</h1>
+      <h1 class="title-large">{canRecord ? t('ror.run.endpoint') : t('ror.running')}</h1>
       <p class="body-medium">{ILLUSTRATIVE_NOTE}</p>
       <Card class="token-slot">TBD_TEACHER_ENDPOINT</Card>
       <ReactionSimulation
+        key={r.activeConditionId ?? 'run'}
         config={config}
         measureKind={measureKind}
         running={running}
