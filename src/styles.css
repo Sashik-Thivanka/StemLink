@@ -496,12 +496,34 @@ body {
 }
 
 .bench {
+  position: relative;
   min-height: 140px;
   background: var(--md-sys-color-surface-container-low);
   border-radius: 12px;
   display: flex;
   align-items: center;
   justify-content: center;
+  border: 2px dashed transparent;
+  transition:
+    border-color var(--motion-duration),
+    background var(--motion-duration);
+}
+
+.bench--drop-active {
+  border-color: var(--md-sys-color-primary);
+  background: var(--md-sys-color-primary-container);
+}
+
+.bench-drop-hint {
+  position: absolute;
+  top: 0.5rem;
+  left: 0;
+  right: 0;
+  text-align: center;
+  margin: 0;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--md-sys-color-primary);
 }
 
 .dispense-chip {

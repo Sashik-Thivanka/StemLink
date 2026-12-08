@@ -79,6 +79,13 @@ export type StringKey =
   | 'ror.hydration.title'
   | 'ror.hydration.hint'
   | 'ror.hydration.next'
+  | 'ror.hydration.state.dehydrated'
+  | 'ror.hydration.state.addingWater'
+  | 'ror.hydration.state.hydrating'
+  | 'ror.hydration.state.hydrated'
+  | 'ror.hydration.stateLive'
+  | 'ror.graph.soFar'
+  | 'ror.setup.dropHint'
   | 'ror.language.title'
   | 'ror.language.note'
   | 'ror.language.en'
@@ -170,6 +177,13 @@ const en: Record<StringKey, string> = {
   'ror.hydration.hint':
     'Copper sulfate hydration demo. Colours are illustrative only — TBD_TEACHER_COLOURS.',
   'ror.hydration.next': 'Continue setup',
+  'ror.hydration.state.dehydrated': 'Step 1 · dry (TBD_TEACHER_COLOURS)',
+  'ror.hydration.state.addingWater': 'Step 2 · adding water',
+  'ror.hydration.state.hydrating': 'Step 3 · colour changing',
+  'ror.hydration.state.hydrated': 'Step 4 · hydrated (TBD_TEACHER_COLOURS)',
+  'ror.hydration.stateLive': 'Current step: {label}',
+  'ror.graph.soFar': 'Graph so far (illustrative)',
+  'ror.setup.dropHint': 'Drop reagent on the bench',
   'ror.language.title': 'Language',
   'ror.language.note': 'Your table and answers stay on this phone.',
   'ror.language.en': 'English',

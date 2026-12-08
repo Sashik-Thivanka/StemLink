@@ -38,6 +38,10 @@ describe('stepFraction', () => {
   it('counts intro steps as 1 of 3 on open', () => {
     expect(stepFraction('open', null, false)).toEqual({ current: 1, total: 3, label: '1 of 3' });
   });
+
+  it('factor-hub is not counted as a fourth intro step (4 of 3)', () => {
+    expect(stepFraction('factor-hub', null, false)).toEqual({ current: 0, total: 4, label: '0 of 4' });
+  });
 });
 
 describe('advanceLesson intro', () => {

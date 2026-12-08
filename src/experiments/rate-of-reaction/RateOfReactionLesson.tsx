@@ -1,5 +1,4 @@
-import { Fragment } from 'preact';
-import { useEffect, useState } from 'preact/hooks';
+import { useEffect, useRef, useState } from 'preact/hooks';
 import { t, localeLabel, setLocale } from '../../core/i18n';
 import type { Locale } from '../../core/i18n/catalog';
 import { progress, saveProgress, type ObservationRow, type ProgressState } from '../../core/progress';
@@ -20,9 +19,11 @@ import {
   pendingPresets,
   recordObservation,
   retreatLesson,
+  returnStepAfterLanguage,
   setupComplete,
   stepFraction,
 } from './lesson-state';
+import { ObservationChart } from './ObservationChart';
 import { ReactionSimulation } from './ReactionSimulation';
 import {
   ILLUSTRATIVE_NOTE,
@@ -31,14 +32,32 @@ import {
   formatStopwatch,
   type SimulationConfig,
 } from './simulation-model';
-import type { FactorCode, LessonStepId } from './lesson-types';
+import type { FactorCode, HydrationState, LessonStepId } from './lesson-types';
 import type { SetupItemId } from './lesson-types';
+
+const HYDRATION_LABEL_KEY: Record<HydrationState, 'ror.hydration.state.dehydrated' | 'ror.hydration.state.addingWater' | 'ror.hydration.state.hydrating' | 'ror.hydration.state.hydrated'> = {
+  dehydrated: 'ror.hydration.state.dehydrated',
+  'adding-water': 'ror.hydration.state.addingWater',
+  hydrating: 'ror.hydration.state.hydrating',
+  hydrated: 'ror.hydration.state.hydrated',
+};
 
 export function RateOfReactionLesson() {
   const [live, setLive] = useState('');
+  const lessonRef = useRef<HTMLDivElement>(null);
   const r = progress.value.rateOfReaction;
   const step = r.lessonStep as LessonStepId;
   const fraction = stepFraction(step, r.currentFactor, r.safetyAcked);
+
+  useEffect(() => {
+    const frame = requestAnimationFrame(() => {
+      const heading = lessonRef.current?.querySelector('h1');
+      if (!(heading instanceof HTMLElement)) return;
+      heading.tabIndex = -1;
+      heading.focus({ preventScroll: true });
+    });
+    return () => cancelAnimationFrame(frame);
+  }, [step]);
 
   const patch = (next: ProgressState) => {
     saveProgress(next);
@@ -54,7 +73,7 @@ export function RateOfReactionLesson() {
   };
 
   return (
-    <div class="lesson">
+    <div class="lesson" ref={lessonRef}>
       <LiveRegion message={live} />
       <header class="lesson-bar">
         <IconButton label={t('ror.back')} onClick={onBack}>
@@ -70,7 +89,9 @@ export function RateOfReactionLesson() {
         <Chip
           selected={false}
           class="lesson-lang-chip"
-          onClick={() => patch(goToStep(progress.value, 'language'))}
+          onClick={() => {
+            if (step !== 'language') patch(goToStep(progress.value, 'language'));
+          }}
         >
           {localeLabel()}
         </Chip>
@@ -277,7 +298,7 @@ function HydrationStep({ patch, onContinue }: { patch: (s: ProgressState) => voi
       <h1 class="title-large">{t('ror.hydration.title')}</h1>
       <p class="body-large">{t('ror.hydration.hint')}</p>
       <p class="body-medium" aria-live="polite">
-        State: {state}
+        {t('ror.hydration.stateLive', { label: t(HYDRATION_LABEL_KEY[state]) })}
       </p>
       <LabAsset equipmentId="copper-hydration" hydrationState={state} class="lesson-art hydration-demo" />
       <div class="hydration-controls">
@@ -292,7 +313,7 @@ function HydrationStep({ patch, onContinue }: { patch: (s: ProgressState) => voi
               })
             }
           >
-            {s}
+            {t(HYDRATION_LABEL_KEY[s])}
           </Button>
         ))}
       </div>
@@ -316,6 +337,7 @@ function SetupStep({
   const rows = applyAdded(rowsForFactor(factor), progress.value.rateOfReaction.setupItems);
   const complete = setupComplete(progress.value);
   const missing = firstMissing(rows);
+  const [benchDrop, setBenchDrop] = useState(false);
   const add = (id: SetupItemId) => {
     patch(addSetupItem(progress.value, id));
     setLive(t('ror.added'));
@@ -325,14 +347,21 @@ function SetupStep({
     <section class="lesson-panel">
       <h1 class="title-large">{t('ror.setup')}</h1>
       <div
-        class="bench"
-        onDragOver={(e) => e.preventDefault()}
+        class={['bench', benchDrop ? 'bench--drop-active' : ''].filter(Boolean).join(' ')}
+        onDragEnter={() => setBenchDrop(true)}
+        onDragLeave={() => setBenchDrop(false)}
+        onDragOver={(e) => {
+          e.preventDefault();
+          setBenchDrop(true);
+        }}
         onDrop={(e) => {
           e.preventDefault();
+          setBenchDrop(false);
           const id = e.dataTransfer?.getData('text/plain') as SetupItemId;
           if (id) add(id);
         }}
       >
+        {benchDrop && <p class="bench-drop-hint">{t('ror.setup.dropHint')}</p>}
         <LabAsset equipmentId="beaker" class="bench-vessel" />
       </div>
       <div class="dispense-list" role="list">
@@ -549,6 +578,12 @@ function RecordStep({ patch, onContinue }: { patch: (s: ProgressState) => void; 
           );
         })}
       </ul>
+      {rows.length > 0 && (
+        <>
+          <h2 class="title-medium">{t('ror.graph.soFar')}</h2>
+          <ObservationChart rows={rows} />
+        </>
+      )}
       <Button
         variant="filled"
         fullWidth
@@ -568,57 +603,13 @@ function RecordStep({ patch, onContinue }: { patch: (s: ProgressState) => void; 
 
 function GraphStep({ onContinue }: { onContinue: () => void }) {
   const rows = observationsForFactor(progress.value);
-  const maxTime = Math.max(...rows.map((r) => r.timeSec), 1);
-  const summary = rows.map((r) => `${r.conditionLabel}: ${r.timeDisplay}`).join('; ');
-  const patterns = ['', '4 2', '2 2'];
 
   return (
     <section class="lesson-panel">
       <h1 class="title-large">{t('ror.graph')}</h1>
       <p class="token-slot">TBD_TEACHER_GRAPH</p>
       <p class="body-medium">{t('ror.run.illustrative')}</p>
-      <svg
-        class="graph-bars"
-        viewBox="0 0 320 200"
-        role="img"
-        aria-label={`Illustrative time chart. ${summary}`}
-      >
-        <title>Observation times (illustrative)</title>
-        {rows.map((row, i) => {
-          const h = (row.timeSec / maxTime) * 100;
-          const x = 32 + i * (240 / Math.max(rows.length, 1));
-          const y = 140 - h;
-          const colors = ['#5B4FC4', '#9A3412', '#3F6212', '#5B21B6'];
-          const fill = colors[i % colors.length] ?? '#5B4FC4';
-          return (
-            <g key={row.conditionId}>
-              <rect
-                x={x}
-                y={y}
-                width={40}
-                height={h}
-                fill={fill}
-                stroke="#1C1B20"
-                stroke-width="1"
-                stroke-dasharray={patterns[i % patterns.length]}
-              />
-              <text x={x + 20} y={158} text-anchor="middle" font-size="9" fill="#1C1B20">
-                {i + 1}
-              </text>
-            </g>
-          );
-        })}
-      </svg>
-      <dl class="graph-data-list">
-        {rows.map((row) => (
-          <Fragment key={row.conditionId}>
-            <dt>{row.conditionLabel}</dt>
-            <dd>
-              {t('ror.time')} {row.timeDisplay} · reading {row.reading} (TBD_TEACHER_MEASURE)
-            </dd>
-          </Fragment>
-        ))}
-      </dl>
+      <ObservationChart rows={rows} title="Observation times (illustrative)" />
       <p class="body-medium">{t('ror.graph.note')}</p>
       <Button variant="filled" fullWidth onClick={onContinue}>
         {t('ror.conclusion')}
@@ -712,7 +703,6 @@ function LanguageStep({ patch }: { patch: (s: ProgressState) => void }) {
     si: t('ror.language.si'),
     ta: t('ror.language.ta'),
   };
-  const current = progress.value.rateOfReaction.lastStep ?? 'open';
   return (
     <section class="lesson-panel">
       <h1 class="title-large">{t('ror.language.title')}</h1>
@@ -724,9 +714,10 @@ function LanguageStep({ patch }: { patch: (s: ProgressState) => void }) {
           class="choice-row"
           onClick={() => {
             setLocale(loc);
+            const back = returnStepAfterLanguage(progress.value);
             patch({
               ...progress.value,
-              rateOfReaction: { ...progress.value.rateOfReaction, lessonStep: current },
+              rateOfReaction: { ...progress.value.rateOfReaction, lessonStep: back },
             });
           }}
         >
