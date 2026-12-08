@@ -8,6 +8,7 @@
 - **Pilot scope** is now **Grade 10 O/L chemistry** with three CEO-approved practicals: **rate of reaction** (build first), then **metal reactivity and activity series**, then **gas preparation and tests** as screens/stubs only until a teacher supplies methods.
 - This replaces the original physics/indicator experiment list in the MVP scope section below.
 - **Licence:** MIT approved; **repository:** https://github.com/Sashik-Thivanka/StemLink
+- **Hosting:** GitHub Pages only, at https://sashik-thivanka.github.io/StemLink/ . NEXUS chose GitHub Pages over Cloudflare Pages. See [deployment](../deployment.md).
 - All reaction values remain **`TBD_TEACHER` placeholders in content files**, not in application code, until a qualified chemistry teacher signs off.
 
 ---
@@ -309,7 +310,7 @@ Durations are estimates and depend on subscription usage limits.
 | N-01 | Target users, curriculum, countries | Sri Lankan Grade 10 O/L chemistry pilot confirmed; expand later via NOVA |
 | N-02 | Stack: 2D PWA (TS, Preact, SVG/Canvas) | Approve |
 | N-03 | Public repo and licence | **Approved:** public MIT (7 Dec 2026) |
-| N-04 | Hosting: Cloudflare Pages + GitHub Pages fallback | Approve (CEO creates Cloudflare account) |
+| N-04 | Hosting: Cloudflare Pages + GitHub Pages fallback | **Updated:** GitHub Pages only, at https://sashik-thivanka.github.io/StemLink/ . Cloudflare Pages is not used. |
 | N-05 | No backend, accounts, or personal data in MVP | Approve |
 | N-06 | Defer AI lab assistant | Approve |
 | N-07 | MVP experiments and languages | **Updated:** three chemistry practicals (RoR, metals, gas stubs); en first, si/ta per spec gates |
