@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" id="stirring-rod" width="160" height="160" viewBox="0 0 160 160" role="img" aria-hidden="true">
+  <title>Stirring rod</title>
+  <desc>Rigid rod. Rotate the shaft group. It has no liquid. Liquid fill is a placeholder, not TBD_TEACHER_COLOURS. Animate scaleY on the level group from the bottom. Bubbles move on cy. Gas and extra crystals start hidden.</desc>
+  <style>
+    [id$="-liquid-level"] { transform-box: fill-box; transform-origin: center bottom; }
+    #timer-hand-minute, #timer-hand-second { transform-box: view-box; transform-origin: 80px 84px; }
+    @media (prefers-reduced-motion: reduce) {
+      [id$="-liquid-level"], [id$="-bubbles"], [id$="-gas"], [id$="-crystals"],
+      #timer-hand-minute, #timer-hand-second, #dropper-drop { transition: none; }
+    }
+  </style>
+  
+  <ellipse cx="80" cy="142" rx="36" ry="8" fill="#E4DFFF"/>
+  <g id="stirring-rod-shaft" transform="rotate(-28 80 80)">
+    <rect x="74" y="22" width="12" height="116" rx="6" fill="#FFFFFF" stroke="#1C1B20" stroke-width="3"/>
+    <rect x="77" y="30" width="4" height="36" rx="2" fill="#E4DFFF"/>
+  </g>
+  <circle cx="36" cy="40" r="5" fill="#FFDDB8"/>
+</svg>

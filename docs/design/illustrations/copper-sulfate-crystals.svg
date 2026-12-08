@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" id="copper-sulfate-crystals" width="160" height="160" viewBox="0 0 160 160" role="img" aria-hidden="true">
+  <title>Copper sulfate crystals</title>
+  <desc>Each crystal is its own id so it can scale in. Colour is the design palette, not a signed chemical colour. Liquid fill is a placeholder, not TBD_TEACHER_COLOURS. Animate scaleY on the level group from the bottom. Bubbles move on cy. Gas and extra crystals start hidden.</desc>
+  <style>
+    [id$="-liquid-level"] { transform-box: fill-box; transform-origin: center bottom; }
+    #timer-hand-minute, #timer-hand-second { transform-box: view-box; transform-origin: 80px 84px; }
+    @media (prefers-reduced-motion: reduce) {
+      [id$="-liquid-level"], [id$="-bubbles"], [id$="-gas"], [id$="-crystals"],
+      #timer-hand-minute, #timer-hand-second, #dropper-drop { transition: none; }
+    }
+  </style>
+  
+  <ellipse cx="80" cy="132" rx="52" ry="12" fill="#E4DFFF"/>
+  <g id="copper-sulfate-crystals-pile">
+    <path id="copper-sulfate-crystals-1" d="M46 108 l16 -26 12 14 8 -18 18 30 z" fill="#4CC9C4" stroke="#1C1B20" stroke-width="2.5"/>
+    <path id="copper-sulfate-crystals-2" d="M68 118 l14 -20 10 12 8 -14 14 22 z" fill="#0ABAB5" stroke="#1C1B20" stroke-width="2.5"/>
+    <path id="copper-sulfate-crystals-3" d="M40 120 l12 -14 8 10 6 -8 10 12 z" fill="#DDF2F1" stroke="#1C1B20" stroke-width="2"/>
+    <path id="copper-sulfate-crystals-4" d="M98 78 l7 9 -7 8 -7 -8 z" fill="#FFFFFF" stroke="#5B4FC4" stroke-width="2"/>
+  </g>
+</svg>

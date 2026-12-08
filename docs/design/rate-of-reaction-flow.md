@@ -60,7 +60,7 @@ Intro progress is separate: 1 of 3, 2 of 3, 3 of 3.
 
 Keyboard order is Back, step fraction, Language, the task from top to bottom, then the filled button. Screen-reader live regions announce Running, the timer, the end point, and (once scoring exists) Correct or Try again. The timer and the reaction state have text, not only a picture.
 
-“Saved on this phone” means the practical’s progress is on the device. There is no account. The offline banner, if the practical was never downloaded, belongs to the app shell and is not drawn here.
+“Saved on this phone” means the practical’s progress is on the device. There is no account. This stage does not have to run offline.
 
 ## Screen index
 
@@ -368,7 +368,7 @@ Do not invent replacements. The full list and its meanings are in spec section 9
 
 ## Hydration colour change
 
-[copper-sulfate-hydration.svg](illustrations/copper-sulfate-hydration.svg) is the animation pattern from the design direction: four stacked beds, fills `#F5F5F5` then `#DDF2F1` then `#9FDEDB` then `#4CC9C4` then `#0ABAB5`, and crystals that grow. The state attribute is `dehydrated`, `adding-water`, `hydrating`, or `hydrated`. Reduced motion skips the transition. The formula and the water count stay `TBD_TEACHER`. This file does not replace `TBD_TEACHER_COLOURS` on the rate-of-reaction run screen. Scene illustrations, original and `aria-hidden`, are in [illustrations/](illustrations/): student and glassware, conical flask with a timer, metal strips, gas jar.
+[copper-sulfate-hydration.svg](illustrations/copper-sulfate-hydration.svg) is the animation pattern from the design direction: four stacked beds, fills `#F5F5F5` then `#DDF2F1` then `#9FDEDB` then `#4CC9C4` then `#0ABAB5`, and crystals that grow. The state attribute is `dehydrated`, `adding-water`, `hydrating`, or `hydrated`. Reduced motion skips the transition. The formula and the water count stay `TBD_TEACHER`. This file does not replace `TBD_TEACHER_COLOURS` on the rate-of-reaction run screen. Equipment drawings are one file per piece, with no people and no 3D. Liquid, bubbles, crystals, gas, and the timer hands are separate ids so the 2D sim can move them. The list is in [lab-assets.md](lab-assets.md). Annotated 360 px previews of home and every lesson step are in [previews/](previews/).
 
 ## Not in this design
 

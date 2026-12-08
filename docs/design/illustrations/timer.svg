@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" id="timer" width="160" height="160" viewBox="0 0 160 160" role="img" aria-hidden="true">
+  <title>Timer</title>
+  <desc>Two hands rotate about 80,84. The face has no digits. Liquid fill is a placeholder, not TBD_TEACHER_COLOURS. Animate scaleY on the level group from the bottom. Bubbles move on cy. Gas and extra crystals start hidden.</desc>
+  <style>
+    [id$="-liquid-level"] { transform-box: fill-box; transform-origin: center bottom; }
+    #timer-hand-minute, #timer-hand-second { transform-box: view-box; transform-origin: 80px 84px; }
+    @media (prefers-reduced-motion: reduce) {
+      [id$="-liquid-level"], [id$="-bubbles"], [id$="-gas"], [id$="-crystals"],
+      #timer-hand-minute, #timer-hand-second, #dropper-drop { transition: none; }
+    }
+  </style>
+  
+  <ellipse cx="80" cy="140" rx="40" ry="8" fill="#E4DFFF"/>
+  <rect x="36" y="36" width="88" height="88" rx="20" fill="#FFFFFF" stroke="#1C1B20" stroke-width="3"/>
+  <circle id="timer-face" cx="80" cy="84" r="28" fill="#E4DFFF" stroke="#5B4FC4" stroke-width="3"/>
+  <g id="timer-hand-minute">
+    <path d="M80 84 V66" stroke="#5B4FC4" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <g id="timer-hand-second">
+    <path d="M80 84 l14 8" stroke="#1C1B20" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <circle cx="80" cy="84" r="3" fill="#1C1B20"/>
+  <rect x="70" y="28" width="20" height="12" rx="4" fill="#FFDDB8" stroke="#1C1B20" stroke-width="2"/>
+</svg>

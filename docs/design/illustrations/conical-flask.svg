@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" id="conical-flask" width="160" height="160" viewBox="0 0 160 160" role="img" aria-hidden="true">
+  <title>Conical flask</title>
+  <desc>conical-flask with separate layers for liquid, bubbles, crystals, and gas. Liquid fill is a placeholder, not TBD_TEACHER_COLOURS. Animate scaleY on the level group from the bottom. Bubbles move on cy. Gas and extra crystals start hidden.</desc>
+  <style>
+    [id$="-liquid-level"] { transform-box: fill-box; transform-origin: center bottom; }
+    #timer-hand-minute, #timer-hand-second { transform-box: view-box; transform-origin: 80px 84px; }
+    @media (prefers-reduced-motion: reduce) {
+      [id$="-liquid-level"], [id$="-bubbles"], [id$="-gas"], [id$="-crystals"],
+      #timer-hand-minute, #timer-hand-second, #dropper-drop { transition: none; }
+    }
+  </style>
+  
+  <g id="conical-flask-glass"><ellipse cx="80" cy="140" rx="50" ry="10" fill="#E4DFFF"/><path d="M66 30 h28 v20 l32 68 q4 12 -8 16 h-76 q-12 -4 -8 -16 l32 -68 z" fill="#FFFFFF" stroke="#1C1B20" stroke-width="3"/><path d="M66 30 h28" stroke="#5B4FC4" stroke-width="4" stroke-linecap="round"/></g>
+  <g id="conical-flask-liquid">
+    <g id="conical-flask-liquid-level"><path id="conical-flask-liquid-fill" d="M48 112 h64 l-6 16 q-2 8 -26 8 q-24 0 -26 -8 z" fill="#DDF2F1"/></g>
+  </g>
+  <g id="conical-flask-bubbles"><circle id="conical-flask-bubble-1" cx="72" cy="118" r="3.5" fill="#FFFFFF" stroke="#5B4FC4" stroke-width="1.5"/>
+    <circle id="conical-flask-bubble-2" cx="88" cy="112" r="3" fill="#FFFFFF" stroke="#5B4FC4" stroke-width="1.5"/>
+    <circle id="conical-flask-bubble-3" cx="100" cy="120" r="3" fill="#FFFFFF" stroke="#5B4FC4" stroke-width="1.5"/></g>
+  <g id="conical-flask-crystals" opacity="0"><path id="conical-flask-crystal-1" d="M70 112 l8 -12 8 12 z" fill="#4CC9C4" stroke="#1C1B20" stroke-width="1.5"/><path id="conical-flask-crystal-2" d="M84 116 l6 -10 7 10 z" fill="#0ABAB5" stroke="#1C1B20" stroke-width="1.5"/></g>
+  <g id="conical-flask-gas" opacity="0"><circle id="conical-flask-gas-1" cx="78" cy="36" r="8" fill="#E4DFFF" stroke="#5B4FC4" stroke-width="1.5"/><circle id="conical-flask-gas-2" cx="92" cy="28" r="6" fill="#FFD8EC"/><circle id="conical-flask-gas-3" cx="66" cy="26" r="5" fill="#FFDDB8"/></g>
+</svg>
