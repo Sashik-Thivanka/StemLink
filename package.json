@@ -16,15 +16,23 @@
     "dev": "vite",
     "typecheck": "tsc --noEmit -p tsconfig.json && tsc --noEmit -p tsconfig.node.json",
     "build": "npm run typecheck && vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:a11y": "vitest run src/a11y.test.tsx"
   },
   "dependencies": {
+    "@fontsource/noto-sans-sinhala": "^5.2.6",
+    "@fontsource/noto-sans-tamil": "^5.2.6",
+    "@fontsource/roboto": "^5.2.6",
     "@preact/signals": "^2.11.4",
     "preact": "^11.3.0"
   },
   "devDependencies": {
     "@types/node": "^22.20.7",
+    "axe-core": "^4.10.3",
+    "happy-dom": "^18.0.1",
     "typescript": "^7.0.2",
-    "vite": "^8.4.1"
+    "vite": "^8.4.1",
+    "vitest": "^3.2.4"
   }
 }
