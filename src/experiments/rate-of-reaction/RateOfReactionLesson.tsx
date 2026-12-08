@@ -1,7 +1,8 @@
+import { Fragment } from 'preact';
 import { useEffect, useState } from 'preact/hooks';
 import { t, localeLabel, setLocale } from '../../core/i18n';
 import type { Locale } from '../../core/i18n/catalog';
-import { progress, saveProgress, type ProgressState } from '../../core/progress';
+import { progress, saveProgress, type ObservationRow, type ProgressState } from '../../core/progress';
 import { prefersReducedMotion } from '../../core/settings';
 import { HOME, navigate } from '../../route';
 import { IconBack, IconCheck, IconPlay } from '../../ui/icons';
@@ -12,13 +13,24 @@ import {
   addSetupItem,
   advanceHydration,
   advanceLesson,
+  goToStep,
   hydrationLabel,
+  observationsForFactor,
   openFactor,
+  pendingPresets,
+  recordObservation,
   retreatLesson,
   setupComplete,
   stepFraction,
-  goToStep,
 } from './lesson-state';
+import { ReactionSimulation } from './ReactionSimulation';
+import {
+  ILLUSTRATIVE_NOTE,
+  measureKindForFactor,
+  presetsForFactor,
+  formatStopwatch,
+  type SimulationConfig,
+} from './simulation-model';
 import type { FactorCode, LessonStepId } from './lesson-types';
 import type { SetupItemId } from './lesson-types';
 
@@ -102,9 +114,9 @@ function renderStep(step: LessonStepId, h: StepHandlers) {
     case 'variable':
       return <VariableStep patch={h.patch} onContinue={h.onContinue} />;
     case 'run':
-      return <RunStep setLive={h.setLive} onContinue={h.onContinue} />;
+      return <RunStep patch={h.patch} setLive={h.setLive} />;
     case 'record':
-      return <RecordStep onContinue={h.onContinue} />;
+      return <RecordStep patch={h.patch} onContinue={h.onContinue} />;
     case 'graph':
       return <GraphStep onContinue={h.onContinue} />;
     case 'conclusion':
@@ -360,32 +372,72 @@ function SetupStep({
 }
 
 function VariableStep({ patch, onContinue }: { patch: (s: ProgressState) => void; onContinue: () => void }) {
-  const [choice, setChoice] = useState<string | null>(progress.value.rateOfReaction.selectedVariable);
-  const options = ['TBD_TEACHER_PAIRINGS · 1', 'TBD_TEACHER_PAIRINGS · 2', 'TBD_TEACHER_PAIRINGS · 3'];
+  const factor = progress.value.rateOfReaction.currentFactor ?? 'SA';
+  const presets = presetsForFactor(factor);
+  const done = new Set(observationsForFactor(progress.value).map((o) => o.conditionId));
+  const r = progress.value.rateOfReaction;
+  const initial =
+    presets.find((p) => p.id === r.activeConditionId) ??
+    presets.find((p) => !done.has(p.id)) ??
+    presets[0];
+  const [presetId, setPresetId] = useState(initial?.id ?? '');
+  const preset = presets.find((p) => p.id === presetId) ?? initial;
+  const [level, setLevel] = useState(preset?.level ?? r.simLevel);
+
+  const applyPreset = (id: string) => {
+    setPresetId(id);
+    const p = presets.find((x) => x.id === id);
+    if (p) setLevel(p.level);
+  };
+
+  const commit = () => {
+    if (!preset) return;
+    patch({
+      ...progress.value,
+      rateOfReaction: {
+        ...progress.value.rateOfReaction,
+        activeConditionId: preset.id,
+        selectedVariable: preset.label,
+        simLevel: level,
+        simCatalystOn: preset.catalystOn,
+      },
+    });
+    onContinue();
+  };
+
   return (
     <section class="lesson-panel">
       <h1 class="title-large">Choose the variable</h1>
+      <p class="body-medium">{t('ror.run.illustrative')}</p>
       <div role="radiogroup" aria-label="Variable">
-        {options.map((opt) => (
+        {presets.map((opt) => (
           <button
-            key={opt}
+            key={opt.id}
             type="button"
             role="radio"
-            aria-checked={choice === opt}
-            class={['choice-row', choice === opt ? 'choice-row--on' : ''].join(' ')}
-            onClick={() => {
-              setChoice(opt);
-              patch({
-                ...progress.value,
-                rateOfReaction: { ...progress.value.rateOfReaction, selectedVariable: opt },
-              });
-            }}
+            aria-checked={presetId === opt.id}
+            class={['choice-row', presetId === opt.id ? 'choice-row--on' : ''].join(' ')}
+            onClick={() => applyPreset(opt.id)}
           >
-            {opt}
+            {opt.label}
+            {done.has(opt.id) ? ` · ${t('ror.done')}` : ''}
           </button>
         ))}
       </div>
-      <Button variant="filled" fullWidth disabled={!choice} onClick={onContinue}>
+      {factor !== 'CAT' && (
+        <label class="field-label">
+          {t('ror.variable.slider')}
+          <input
+            type="range"
+            class="m3-slider"
+            min={0}
+            max={100}
+            value={Math.round(level * 100)}
+            onInput={(e) => setLevel(Number((e.target as HTMLInputElement).value) / 100)}
+          />
+        </label>
+      )}
+      <Button variant="filled" fullWidth disabled={!preset} onClick={commit}>
         {t('ror.start')}
       </Button>
     </section>
@@ -393,80 +445,179 @@ function VariableStep({ patch, onContinue }: { patch: (s: ProgressState) => void
 }
 
 function RunStep({
+  patch,
   setLive,
-  onContinue,
 }: {
+  patch: (s: ProgressState) => void;
   setLive: (m: string) => void;
-  onContinue: () => void;
 }) {
-  const [running, setRunning] = useState(true);
-  const [seconds, setSeconds] = useState(0);
-  const [ended, setEnded] = useState(false);
-  useEffect(() => {
-    if (!running || ended) return;
-    const id = window.setInterval(() => setSeconds((s) => s + 1), 1000);
-    return () => clearInterval(id);
-  }, [running, ended]);
-  useEffect(() => {
-    if (seconds >= 3 && !ended) {
-      setEnded(true);
-      setRunning(false);
-      setLive(t('ror.record'));
-    }
-  }, [seconds, ended, setLive]);
+  const r = progress.value.rateOfReaction;
+  const factor = r.currentFactor ?? 'SA';
+  const config: SimulationConfig = {
+    factor,
+    level: r.simLevel,
+    catalystOn: r.simCatalystOn,
+  };
+  const measureKind = measureKindForFactor(factor);
+  const [started, setStarted] = useState(false);
+  const [running, setRunning] = useState(false);
+  const [canRecord, setCanRecord] = useState(false);
+  const [result, setResult] = useState({ timeSec: 0, reading: 0 });
+
+  const saveAndAdvance = () => {
+    const preset =
+      presetsForFactor(factor).find((p) => p.id === r.activeConditionId) ??
+      presetsForFactor(factor)[0];
+    if (!preset) return;
+    const row: ObservationRow = {
+      conditionId: preset.id,
+      conditionLabel: preset.label,
+      timeSec: result.timeSec,
+      reading: result.reading,
+      timeDisplay: formatStopwatch(result.timeSec),
+    };
+    let state = recordObservation(progress.value, row);
+    state = advanceLesson(state);
+    patch(state);
+    setLive(t('ror.saved'));
+  };
 
   return (
     <section class="lesson-panel">
       <h1 class="title-large">{t('ror.running')}</h1>
-      <p class="run-status">
-        <IconPlay /> {t('ror.running')}
-      </p>
-      <p class="title-medium" aria-live="polite">
-        {t('ror.time')}: 0:{String(seconds).padStart(2, '0')} · TBD_TEACHER_TIMES
-      </p>
-      <Card class="token-slot">TBD_TEACHER_ENDPOINT · TBD_TEACHER_COLOURS</Card>
-      <LabAsset equipmentId="beaker" class="lesson-art" />
-      <Button variant="filled" fullWidth disabled={!ended} onClick={onContinue}>
-        {t('ror.record')}
-      </Button>
+      <p class="body-medium">{ILLUSTRATIVE_NOTE}</p>
+      <Card class="token-slot">TBD_TEACHER_ENDPOINT</Card>
+      <ReactionSimulation
+        config={config}
+        measureKind={measureKind}
+        running={running}
+        onTick={() => setLive(t('ror.running'))}
+        onComplete={(timeSec, reading) => {
+          setResult({ timeSec, reading });
+          setCanRecord(true);
+          setRunning(false);
+          setLive(t('ror.run.endpoint'));
+        }}
+      />
+      {!started && (
+        <Button
+          variant="filled"
+          fullWidth
+          onClick={() => {
+            setStarted(true);
+            setRunning(true);
+            setLive(t('ror.running'));
+          }}
+        >
+          <IconPlay /> {t('ror.run.start')}
+        </Button>
+      )}
+      {started && (
+        <Button variant="filled" fullWidth disabled={!canRecord} onClick={saveAndAdvance}>
+          {t('ror.record')}
+        </Button>
+      )}
     </section>
   );
 }
 
-function RecordStep({ onContinue }: { onContinue: () => void }) {
+function RecordStep({ patch, onContinue }: { patch: (s: ProgressState) => void; onContinue: () => void }) {
+  const rows = observationsForFactor(progress.value);
+  const more = pendingPresets(progress.value) > 0;
+  const presets = presetsForFactor(progress.value.rateOfReaction.currentFactor ?? 'SA');
   return (
     <section class="lesson-panel">
       <h1 class="title-large">{t('ror.table')}</h1>
-      <Card>
-        <p class="title-medium">TBD_TEACHER_PAIRINGS · 1</p>
-        <p class="body-medium">TBD_TEACHER_MEASURE · TBD_TEACHER_TIMES</p>
-      </Card>
-      <Card>
-        <p class="body-medium">{t('ror.not_started')}</p>
-      </Card>
-      <Button variant="filled" fullWidth onClick={onContinue}>
-        {t('ror.graph')}
+      <p class="body-medium">{t('ror.run.illustrative')}</p>
+      <ul class="obs-table">
+        {presets.map((p) => {
+          const row = rows.find((r) => r.conditionId === p.id);
+          return (
+            <li key={p.id}>
+              <Card>
+                <p class="title-medium">{p.label}</p>
+                {row ? (
+                  <p class="body-medium">
+                    {t('ror.time')}: {row.timeDisplay} · Reading {row.reading} · TBD_TEACHER_MEASURE
+                  </p>
+                ) : (
+                  <p class="body-medium">{t('ror.not_started')}</p>
+                )}
+              </Card>
+            </li>
+          );
+        })}
+      </ul>
+      <Button
+        variant="filled"
+        fullWidth
+        onClick={() => {
+          if (more) {
+            patch(goToStep(progress.value, 'variable'));
+          } else {
+            onContinue();
+          }
+        }}
+      >
+        {more ? t('ror.repeat') : t('ror.graph')}
       </Button>
     </section>
   );
 }
 
 function GraphStep({ onContinue }: { onContinue: () => void }) {
+  const rows = observationsForFactor(progress.value);
+  const maxTime = Math.max(...rows.map((r) => r.timeSec), 1);
+  const summary = rows.map((r) => `${r.conditionLabel}: ${r.timeDisplay}`).join('; ');
+  const patterns = ['', '4 2', '2 2'];
+
   return (
     <section class="lesson-panel">
       <h1 class="title-large">{t('ror.graph')}</h1>
       <p class="token-slot">TBD_TEACHER_GRAPH</p>
-      <svg class="graph-bars" role="img" aria-label="Bar chart, heights are placeholders">
-        <title>Placeholder bar chart</title>
-        {[0, 1, 2].map((i) => (
-          <g key={i}>
-            <rect x={40 + i * 80} y={80} width={48} height={80} fill="none" stroke="#5B4FC4" stroke-width="2" />
-            <text x={64 + i * 80} y={175} text-anchor="middle" font-size="12">
-              TBD
-            </text>
-          </g>
-        ))}
+      <p class="body-medium">{t('ror.run.illustrative')}</p>
+      <svg
+        class="graph-bars"
+        viewBox="0 0 320 200"
+        role="img"
+        aria-label={`Illustrative time chart. ${summary}`}
+      >
+        <title>Observation times (illustrative)</title>
+        {rows.map((row, i) => {
+          const h = (row.timeSec / maxTime) * 100;
+          const x = 32 + i * (240 / Math.max(rows.length, 1));
+          const y = 140 - h;
+          const colors = ['#5B4FC4', '#9A3412', '#3F6212', '#5B21B6'];
+          const fill = colors[i % colors.length] ?? '#5B4FC4';
+          return (
+            <g key={row.conditionId}>
+              <rect
+                x={x}
+                y={y}
+                width={40}
+                height={h}
+                fill={fill}
+                stroke="#1C1B20"
+                stroke-width="1"
+                stroke-dasharray={patterns[i % patterns.length]}
+              />
+              <text x={x + 20} y={158} text-anchor="middle" font-size="9" fill="#1C1B20">
+                {i + 1}
+              </text>
+            </g>
+          );
+        })}
       </svg>
+      <dl class="graph-data-list">
+        {rows.map((row) => (
+          <Fragment key={row.conditionId}>
+            <dt>{row.conditionLabel}</dt>
+            <dd>
+              {t('ror.time')} {row.timeDisplay} · reading {row.reading} (TBD_TEACHER_MEASURE)
+            </dd>
+          </Fragment>
+        ))}
+      </dl>
       <p class="body-medium">{t('ror.graph.note')}</p>
       <Button variant="filled" fullWidth onClick={onContinue}>
         {t('ror.conclusion')}

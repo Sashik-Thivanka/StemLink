@@ -1,4 +1,4 @@
-/** Swappable lab equipment renderer. Replace `render2d` with a 3D backend later; lesson code keys by `equipmentId` only. */
+/** 2D lab equipment renderer. Lesson code keys apparatus by `equipmentId` only. */
 
 import type { JSX } from 'preact';
 

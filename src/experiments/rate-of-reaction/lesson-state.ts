@@ -1,4 +1,5 @@
-import type { ProgressState } from '../../core/progress';
+import type { ObservationRow, ProgressState } from '../../core/progress';
+import { presetsForFactor } from './simulation-model';
 import { saveProgress } from '../../core/progress';
 import {
   FACTOR_STEPS,
@@ -226,4 +227,36 @@ export function goToStep(state: ProgressState, step: LessonStepId): ProgressStat
 
 export function persist(state: ProgressState): void {
   saveProgress(state);
+}
+
+export function observationsForFactor(state: ProgressState): ObservationRow[] {
+  const f = state.rateOfReaction.currentFactor;
+  if (!f) return [];
+  return state.rateOfReaction.observationsByFactor[f] ?? [];
+}
+
+export function pendingPresets(state: ProgressState): number {
+  const f = state.rateOfReaction.currentFactor;
+  if (!f) return 0;
+  const done = new Set(observationsForFactor(state).map((o) => o.conditionId));
+  return presetsForFactor(f).filter((p) => !done.has(p.id)).length;
+}
+
+export function recordObservation(state: ProgressState, row: ObservationRow): ProgressState {
+  const f = state.rateOfReaction.currentFactor;
+  if (!f) return state;
+  const prev = state.rateOfReaction.observationsByFactor[f] ?? [];
+  const without = prev.filter((r) => r.conditionId !== row.conditionId);
+  const nextList = [...without, row];
+  return {
+    ...state,
+    rateOfReaction: {
+      ...state.rateOfReaction,
+      observationsByFactor: {
+        ...state.rateOfReaction.observationsByFactor,
+        [f]: nextList,
+      },
+      tableRows: nextList.length,
+    },
+  };
 }

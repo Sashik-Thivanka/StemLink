@@ -611,6 +611,65 @@ body {
   height: 200px;
 }
 
+.reaction-sim__svg {
+  width: 100%;
+  max-width: 360px;
+  background: var(--md-sys-color-surface-container-low);
+  border-radius: 16px;
+}
+
+.reaction-readouts {
+  padding: 0.5rem 0;
+}
+
+.reaction-liquid {
+  transition: fill var(--motion-duration) linear;
+}
+
+.m3-slider {
+  width: 100%;
+  min-height: 48px;
+  accent-color: var(--md-sys-color-primary);
+}
+
+.obs-table {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.graph-data-list {
+  margin: 0.75rem 0;
+}
+
+.graph-data-row {
+  margin-bottom: 0.5rem;
+}
+
+.graph-data-row dt {
+  font-weight: 500;
+}
+
+.graph-data-row dd {
+  margin: 0.15rem 0 0;
+  color: var(--md-sys-color-on-surface-variant);
+}
+
+.bubbles circle {
+  animation: bubble-rise 1.2s ease-in infinite;
+}
+
+@keyframes bubble-rise {
+  from {
+    transform: translateY(6px);
+    opacity: 0.2;
+  }
+  to {
+    transform: translateY(-10px);
+    opacity: 0.7;
+  }
+}
+
 .complete-mark {
   display: flex;
   align-items: center;

@@ -51,6 +51,11 @@ export type StringKey =
   | 'ror.addToVessel'
   | 'ror.selected'
   | 'ror.running'
+  | 'ror.run.start'
+  | 'ror.run.illustrative'
+  | 'ror.run.ready'
+  | 'ror.run.endpoint'
+  | 'ror.variable.slider'
   | 'ror.record'
   | 'ror.check.submit'
   | 'ror.correct'
@@ -136,6 +141,11 @@ const en: Record<StringKey, string> = {
   'ror.addToVessel': 'Add to vessel',
   'ror.selected': 'Selected',
   'ror.running': 'Running',
+  'ror.run.start': 'Start reaction',
+  'ror.run.illustrative': 'Illustrative trend until teacher review (TBD_TEACHER_TIMES).',
+  'ror.run.ready': 'Ready',
+  'ror.run.endpoint': 'End point reached',
+  'ror.variable.slider': 'Fine tune (illustrative)',
   'ror.record': 'Record result',
   'ror.check.submit': 'Check answer',
   'ror.correct': 'Correct',
