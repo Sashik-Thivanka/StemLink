@@ -20,6 +20,11 @@ export type StringKey =
   | 'home.start'
   | 'home.safetyRead'
   | 'home.definitionRead'
+  | 'home.gasPrep'
+  | 'home.gasTests'
+  | 'home.practicalChip'
+  | 'settings.title'
+  | 'settings.reduceMotion'
   | 'ror.title'
   | 'ror.cl'
   | 'ror.sim_note'
@@ -55,7 +60,7 @@ export type StringKey =
   | 'ror.run.illustrative'
   | 'ror.run.ready'
   | 'ror.run.endpoint'
-  | 'ror.variable.slider'
+  | 'ror.variable.title'
   | 'ror.record'
   | 'ror.check.submit'
   | 'ror.correct'
@@ -117,6 +122,11 @@ const en: Record<StringKey, string> = {
   'home.start': 'Start',
   'home.safetyRead': 'Before you start',
   'home.definitionRead': 'What rate of reaction means',
+  'home.gasPrep': 'Gas preparation',
+  'home.gasTests': 'Gas tests',
+  'home.practicalChip': 'Practical',
+  'settings.title': 'Settings',
+  'settings.reduceMotion': 'Reduce motion',
   'ror.title': 'Rate of reaction',
   'ror.cl': 'Grade 10 Science, competency level 2.5',
   'ror.sim_note': 'This is a simulation, not a real laboratory.',
@@ -152,7 +162,7 @@ const en: Record<StringKey, string> = {
   'ror.run.illustrative': 'Illustrative trend until teacher review (TBD_TEACHER_TIMES).',
   'ror.run.ready': 'Ready',
   'ror.run.endpoint': 'End point reached',
-  'ror.variable.slider': 'Fine tune (illustrative)',
+  'ror.variable.title': 'Choose the variable',
   'ror.record': 'Record result',
   'ror.check.submit': 'Check answer',
   'ror.correct': 'Correct',
@@ -198,23 +208,53 @@ const en: Record<StringKey, string> = {
 
 /** Sinhala / Tamil: guide factor names where known; rest placeholder until language review. */
 const si: Partial<Record<StringKey, string>> = {
+  'app.name': 'STEMLink',
+  'nav.home': 'මුල් පිටුව',
+  'nav.practicals': 'ප්‍රයෝග',
+  'nav.read': 'කියවන්න',
+  'nav.you': 'ඔබ',
+  'home.title': 'මුල් පිටුව',
+  'home.continue': 'ඉදිරියට',
+  'home.progress': 'ඔබේ ප්‍රගතිය',
+  'home.gasPrep': 'වායු සකස් කිරීම',
+  'home.gasTests': 'වායු පරීක්ෂණ',
+  'settings.title': 'සැකසීම්',
+  'settings.reduceMotion': 'චලනය අඩු කරන්න',
   'ror.title': 'ප්‍රතික්‍රියා වේගය',
   'ror.cl': '10 ශ්‍රේණිය, නිපුණතා මට්ටම 2.5',
+  'ror.aim': 'මෙම ක්‍රියාකාරකමේ අරමුණ',
   'ror.factor.sa': 'පෘෂ්ඨිය වර්ග ඵලය / භෞතික ස්වභාවය',
   'ror.factor.temp': 'උෂ්ණත්වය',
   'ror.factor.conc': 'සාන්ද්‍රණය / පීඩනය',
   'ror.factor.cat': 'උත්ප්‍රේරක',
   'ror.language.si': 'සිංහල',
+  'ror.language.title': 'භාෂාව',
+  'ror.language.note': 'ඔබේ වගුව සහ පිළිතුරු මෙම දුරකථනයේම තබා ගනී.',
 };
 
 const ta: Partial<Record<StringKey, string>> = {
+  'app.name': 'STEMLink',
+  'nav.home': 'முகப்பு',
+  'nav.practicals': 'செய்முறை',
+  'nav.read': 'படிக்க',
+  'nav.you': 'நீங்கள்',
+  'home.title': 'முகப்பு',
+  'home.continue': 'தொடர்க',
+  'home.progress': 'உங்கள் முன்னேற்றம்',
+  'home.gasPrep': 'வாயு தயாரிப்பு',
+  'home.gasTests': 'வாயு சோதனைகள்',
+  'settings.title': 'அமைப்புகள்',
+  'settings.reduceMotion': 'இயக்கத்தைக் குறைக்க',
   'ror.title': 'தாக்கவீதம்',
   'ror.cl': 'வகுப்பு 10, தேர்ச்சி மட்டம் 2.5',
+  'ror.aim': 'இந்த செயல்பாட்டின் நோக்கம்',
   'ror.factor.sa': 'மேற்பரப்பளவு / பௌதீகத்தன்மை',
   'ror.factor.temp': 'வெப்பநிலை',
   'ror.factor.conc': 'செறிவு / அமுக்கம்',
   'ror.factor.cat': 'ஊக்கி',
   'ror.language.ta': 'தமிழ்',
+  'ror.language.title': 'மொழி',
+  'ror.language.note': 'உங்கள் அட்டவணையும் பதில்களும் இந்தச் சாதனத்திலேயே இருக்கும்.',
 };
 
 export const catalogs: Record<Locale, Record<StringKey, string>> = {

@@ -54,7 +54,12 @@ export function App() {
       )}
       <div class="shell-body">
         {!inLesson && <NavigationRail />}
-        <main id="main" tabIndex={-1} ref={mainRef} class="shell-main">
+        <main
+          id="main"
+          tabIndex={-1}
+          ref={mainRef}
+          class={['shell-main', inLesson ? 'shell-main--lesson' : 'shell-main--with-chrome'].join(' ')}
+        >
           {!online.value && (
             <p class="offline" role="status">
               You are offline. Pages you have opened still work on this device.
@@ -67,9 +72,11 @@ export function App() {
         </main>
       </div>
       {!inLesson && <NavigationBar />}
-      <footer class="shell-footer">
-        <a href="https://github.com/Sashik-Thivanka/StemLink">STEMLink source code</a>
-      </footer>
+      {!inLesson && (
+        <footer class="shell-footer">
+          <a href="https://github.com/Sashik-Thivanka/StemLink">STEMLink source code</a>
+        </footer>
+      )}
     </div>
   );
 }

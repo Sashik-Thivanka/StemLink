@@ -46,7 +46,20 @@ html:lang(ta) {
   line-height: 1.7;
 }
 
-html[data-reduce-motion='true'],
+html[data-reduce-motion='true'] {
+  --motion-duration: 0ms;
+}
+
+html[data-reduce-motion='true'] .hydration-bed,
+html[data-reduce-motion='true'] .hydration-crystal {
+  transition: none !important;
+}
+
+html[data-reduce-motion='true'] .bubbles circle,
+html[data-reduce-motion='true'] .lesson-panel {
+  animation: none !important;
+}
+
 @media (prefers-reduced-motion: reduce) {
   :root {
     --motion-duration: 0ms;
@@ -54,6 +67,10 @@ html[data-reduce-motion='true'],
   .hydration-bed,
   .hydration-crystal {
     transition: none !important;
+  }
+  .bubbles circle,
+  .lesson-panel {
+    animation: none !important;
   }
 }
 
@@ -136,17 +153,45 @@ body {
 
 .shell-main {
   flex: 1;
-  padding: 1rem 1rem 6.5rem;
+  padding: 1rem 1rem 1rem;
   max-width: 52rem;
   margin: 0 auto;
   overflow-x: hidden;
   width: 100%;
 }
 
+.shell-main--with-chrome {
+  padding-bottom: calc(80px + 3.25rem);
+}
+
+.shell-main--lesson {
+  padding-bottom: 1rem;
+}
+
 .shell-footer {
+  position: fixed;
+  bottom: 80px;
+  left: 0;
+  right: 0;
+  z-index: 4;
   padding: 0.75rem 1rem;
   border-top: 1px solid var(--md-sys-color-outline);
   font-size: 0.875rem;
+  background: var(--md-sys-color-background);
+}
+
+.settings-row {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  min-height: 48px;
+  cursor: pointer;
+}
+
+.settings-row input {
+  width: 1.25rem;
+  height: 1.25rem;
+  accent-color: var(--md-sys-color-primary);
 }
 
 .offline {
@@ -345,8 +390,13 @@ body {
   .m3-nav-rail {
     display: flex;
   }
-  .shell-main {
-    padding-bottom: 2rem;
+  .shell-main--with-chrome {
+    padding-bottom: 3.5rem;
+  }
+
+  .shell-footer {
+    position: static;
+    bottom: auto;
   }
 }
 
@@ -457,6 +507,15 @@ body {
   color: var(--md-sys-color-on-surface-variant);
   min-height: 48px;
   cursor: pointer;
+}
+
+.lesson-lang-chip {
+  min-height: 48px;
+  min-width: 48px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 0.75rem;
 }
 
 .lesson-panel {

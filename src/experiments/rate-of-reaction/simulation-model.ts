@@ -58,7 +58,7 @@ export function snapshotAt(config: SimulationConfig, elapsedSec: number): Simula
   const progress = Math.min(1, elapsedSec / end);
   const kind = measureKindForFactor(config.factor);
   const reading = Math.round(progress * ENDPOINT_READING);
-  const unit = kind === 'gas' ? 'TBD_TEACHER_MEASURE (cm³)' : 'TBD_TEACHER_MEASURE';
+  const unit = 'TBD_TEACHER_MEASURE';
   const readingLabel =
     kind === 'gas'
       ? `Gas: ${reading} · ${unit}`
@@ -84,26 +84,26 @@ export function presetsForFactor(factor: FactorCode): ConditionPreset[] {
   switch (factor) {
     case 'SA':
       return [
-        { id: 'sa-1', label: 'TBD_TEACHER_PAIRINGS · lumps', level: 0.2, catalystOn: false },
-        { id: 'sa-2', label: 'TBD_TEACHER_PAIRINGS · powder', level: 0.85, catalystOn: false },
-        { id: 'sa-3', label: 'TBD_TEACHER_PAIRINGS · form 3', level: 0.55, catalystOn: false },
+        { id: 'sa-1', label: 'TBD_TEACHER_PAIRINGS · A', level: 0.2, catalystOn: false },
+        { id: 'sa-2', label: 'TBD_TEACHER_PAIRINGS · B', level: 0.85, catalystOn: false },
+        { id: 'sa-3', label: 'TBD_TEACHER_PAIRINGS · C', level: 0.55, catalystOn: false },
       ];
     case 'TEMP':
       return [
-        { id: 't-1', label: 'TBD_TEACHER_TEMPS · 20 °C', level: 0.15, catalystOn: false },
-        { id: 't-2', label: 'TBD_TEACHER_TEMPS · 30 °C', level: 0.5, catalystOn: false },
-        { id: 't-3', label: 'TBD_TEACHER_TEMPS · 40 °C', level: 0.9, catalystOn: false },
+        { id: 't-1', label: 'TBD_TEACHER_TEMPS · A', level: 0.15, catalystOn: false },
+        { id: 't-2', label: 'TBD_TEACHER_TEMPS · B', level: 0.5, catalystOn: false },
+        { id: 't-3', label: 'TBD_TEACHER_TEMPS · C', level: 0.9, catalystOn: false },
       ];
     case 'CONC':
       return [
-        { id: 'c-1', label: 'TBD_TEACHER_CONC · low', level: 0.25, catalystOn: false },
-        { id: 'c-2', label: 'TBD_TEACHER_CONC · medium', level: 0.55, catalystOn: false },
-        { id: 'c-3', label: 'TBD_TEACHER_CONC · high', level: 0.9, catalystOn: false },
+        { id: 'c-1', label: 'TBD_TEACHER_CONC · A', level: 0.25, catalystOn: false },
+        { id: 'c-2', label: 'TBD_TEACHER_CONC · B', level: 0.55, catalystOn: false },
+        { id: 'c-3', label: 'TBD_TEACHER_CONC · C', level: 0.9, catalystOn: false },
       ];
     case 'CAT':
       return [
-        { id: 'cat-1', label: 'TBD_TEACHER_CAT · without', level: 0.3, catalystOn: false },
-        { id: 'cat-2', label: 'TBD_TEACHER_CAT · with MnO₂', level: 0.75, catalystOn: true },
+        { id: 'cat-1', label: 'TBD_TEACHER_CAT · A', level: 0.3, catalystOn: false },
+        { id: 'cat-2', label: 'TBD_TEACHER_CAT · B', level: 0.75, catalystOn: true },
       ];
     default:
       return [];

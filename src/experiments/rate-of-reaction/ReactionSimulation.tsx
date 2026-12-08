@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'preact/hooks';
-import { prefersReducedMotion } from '../../core/settings';
 import { t } from '../../core/i18n';
+import { prefersReducedMotion } from '../../core/settings';
+import { ReactionBenchSvg } from './LabAsset';
 import {
   bubbleIntensity,
   endpointSeconds,
@@ -67,56 +68,22 @@ export function ReactionSimulation({ config, measureKind, running, onComplete, o
   const fill =
     measureKind === 'colour'
       ? colourFill(snap.progress)
-      : `rgba(91, 79, 196, ${0.12 + snap.progress * 0.2})`;
+      : `rgba(76, 201, 196, ${0.2 + snap.progress * 0.35})`;
 
   return (
     <div class="reaction-sim" aria-live="polite">
-      <svg class="reaction-sim__svg" viewBox="0 0 320 220" role="img" aria-label="Reaction apparatus animation">
-        <title>2D simulation bench</title>
-        <ellipse cx="120" cy="188" rx="88" ry="18" fill="#E4DFFF" />
-        <rect x="24" y="16" width="272" height="8" rx="4" fill="#F0ECF6" />
-        <text x="32" y="12" font-size="10" fill="#47464F" font-family="Roboto, sans-serif">
-          Illustrative · TBD_TEACHER
-        </text>
-        <g transform="translate(48, 40)">
-          <path
-            d="M36 20 h48 v52 l24 72 h-96 l24-72 v-52z"
-            fill="#FFFFFF"
-            stroke="#1C1B20"
-            stroke-width="2.5"
-          />
-          <path d="M44 96 h80 v32 h-80z" fill={fill} stroke="none" class="reaction-liquid" />
-          {measureKind === 'gas' && (
-            <g class="bubbles" style={{ opacity: String(0.35 + bubbles) }}>
-              {bubbleDots(bubbles).map((b) => (
-                <circle key={b.id} cx={b.x} cy={b.y} r={b.r} fill="#5B4FC4" opacity="0.55" />
-              ))}
-            </g>
-          )}
-        </g>
-        {measureKind === 'gas' && (
-          <g transform="translate(200, 48)">
-            <rect x="0" y="0" width="56" height="120" rx="8" fill="#FFF" stroke="#787680" stroke-width="2" />
-            <rect
-              x="8"
-              y={120 - snap.progress * 90}
-              width="40"
-              height={snap.progress * 90}
-              fill="#FFDDB8"
-              rx="4"
-            />
-            <text x="28" y="140" text-anchor="middle" font-size="11" fill="#1C1B20">
-              Gas
-            </text>
-          </g>
-        )}
-        <g transform="translate(248, 168)">
-          <rect x="0" y="0" width="48" height="36" rx="8" fill="#FFF" stroke="#1C1B20" stroke-width="1.5" />
-          <text x="24" y="22" text-anchor="middle" font-size="11" fill="#5B4FC4">
-            ⏱
-          </text>
-        </g>
-      </svg>
+      <ReactionBenchSvg
+        className="reaction-sim__svg"
+        anim={{
+          liquidFill: fill,
+          liquidHeight: snap.progress,
+          bubbleOpacity: 0.35 + bubbles,
+          bubbleDots: measureKind === 'gas' ? bubbleDots(bubbles) : [],
+          gasProgress: snap.progress,
+          timerLabel: formatStopwatch(snap.elapsedSec),
+          showGasJar: measureKind === 'gas',
+        }}
+      />
       <div class="reaction-readouts">
         <p class="title-medium">
           {t('ror.time')}: <strong>{formatStopwatch(snap.elapsedSec)}</strong>
@@ -145,7 +112,7 @@ function bubbleDots(intensity: number): { id: number; x: number; y: number; r: n
 }
 
 function colourFill(progress: number): string {
-  const stops = ['#F6F2FA', '#DDF2F1', '#9FDEDB', '#5B4FC4'];
+  const stops = ['#F6F2FA', '#DDF2F1', '#9FDEDB', '#4CC9C4'];
   const idx = Math.min(stops.length - 1, Math.floor(progress * stops.length));
-  return stops[idx] ?? '#F6F2FA';
+  return stops[idx] ?? '#DDF2F1';
 }

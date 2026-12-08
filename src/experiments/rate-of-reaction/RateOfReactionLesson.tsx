@@ -411,12 +411,9 @@ function VariableStep({ patch, onContinue }: { patch: (s: ProgressState) => void
     presets[0];
   const [presetId, setPresetId] = useState(initial?.id ?? '');
   const preset = presets.find((p) => p.id === presetId) ?? initial;
-  const [level, setLevel] = useState(preset?.level ?? r.simLevel);
 
   const applyPreset = (id: string) => {
     setPresetId(id);
-    const p = presets.find((x) => x.id === id);
-    if (p) setLevel(p.level);
   };
 
   const commit = () => {
@@ -427,7 +424,7 @@ function VariableStep({ patch, onContinue }: { patch: (s: ProgressState) => void
         ...progress.value.rateOfReaction,
         activeConditionId: preset.id,
         selectedVariable: preset.label,
-        simLevel: level,
+        simLevel: preset.level,
         simCatalystOn: preset.catalystOn,
       },
     });
@@ -436,9 +433,9 @@ function VariableStep({ patch, onContinue }: { patch: (s: ProgressState) => void
 
   return (
     <section class="lesson-panel">
-      <h1 class="title-large">Choose the variable</h1>
+      <h1 class="title-large">{t('ror.variable.title')}</h1>
       <p class="body-medium">{t('ror.run.illustrative')}</p>
-      <div role="radiogroup" aria-label="Variable">
+      <div role="radiogroup" aria-label={t('ror.variable.title')}>
         {presets.map((opt) => (
           <button
             key={opt.id}
@@ -453,19 +450,6 @@ function VariableStep({ patch, onContinue }: { patch: (s: ProgressState) => void
           </button>
         ))}
       </div>
-      {factor !== 'CAT' && (
-        <label class="field-label">
-          {t('ror.variable.slider')}
-          <input
-            type="range"
-            class="m3-slider"
-            min={0}
-            max={100}
-            value={Math.round(level * 100)}
-            onInput={(e) => setLevel(Number((e.target as HTMLInputElement).value) / 100)}
-          />
-        </label>
-      )}
       <Button variant="filled" fullWidth disabled={!preset} onClick={commit}>
         {t('ror.start')}
       </Button>
@@ -652,16 +636,20 @@ function CheckStep({
     <section class="lesson-panel">
       <h1 class="title-large">{t('ror.check')}</h1>
       <p class="body-large">TBD_TEACHER_ITEMS (draft question)</p>
-      {['A', 'B', 'C'].map((c) => (
-        <button
-          key={c}
-          type="button"
-          class={['choice-row', picked === c ? 'choice-row--on' : ''].join(' ')}
-          onClick={() => setPicked(c)}
-        >
-          TBD_TEACHER_ITEMS · {c}
-        </button>
-      ))}
+      <div role="radiogroup" aria-label={t('ror.check')}>
+        {['A', 'B', 'C'].map((c) => (
+          <button
+            key={c}
+            type="button"
+            role="radio"
+            aria-checked={picked === c}
+            class={['choice-row', picked === c ? 'choice-row--on' : ''].join(' ')}
+            onClick={() => setPicked(c)}
+          >
+            TBD_TEACHER_ITEMS · {c}
+          </button>
+        ))}
+      </div>
       <Button variant="filled" fullWidth disabled={!picked} onClick={submit}>
         {t('ror.check.submit')}
       </Button>
