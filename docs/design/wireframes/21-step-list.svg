@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="740" viewBox="0 0 360 740" role="img" xml:lang="en">
+  <title>Step list for one factor, 360 px</title>
+  <desc>Opened from the progress control. Reached steps are buttons. The current step is the obvious one (primary border and the word Continue). Later steps say Not yet and are not buttons. This is how free play moves around without a second, denser layout.</desc>
+  <rect width="360" height="740" fill="#F4F1EA"/>
+  <rect x="8" y="10" width="72" height="44" rx="10" fill="#FFFFFF" stroke="#5E6A7A" stroke-width="1.5"/>
+  <text x="44" y="37.1" font-family="Noto Sans, sans-serif" font-size="16" font-weight="700" fill="#142033" text-anchor="middle">Back</text>
+  <text x="180" y="37.8" font-family="Noto Sans, sans-serif" font-size="18" font-weight="700" fill="#142033" text-anchor="middle">Steps</text>
+  <text x="16" y="84" font-family="Noto Sans, sans-serif" font-size="16" font-weight="700" fill="#3A4658" text-anchor="start">Surface area</text>
+  <rect x="16" y="104" width="328" height="52" rx="12" fill="#FFFFFF" stroke="#5E6A7A" stroke-width="1.5"/>
+  <circle cx="40" cy="130" r="10" fill="#0E5C38" stroke="#0E5C38" stroke-width="2"/>
+  <path d="M35 130 l3.2 3.2 l6.2-7" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="64" y="135.1" font-family="Noto Sans, sans-serif" font-size="16" font-weight="700" fill="#142033" text-anchor="start">Before you start</text>
+  <text x="330" y="135.1" font-family="Noto Sans, sans-serif" font-size="16" font-weight="700" fill="#0E5C38" text-anchor="end">Done</text>
+  <rect x="16" y="164" width="328" height="52" rx="12" fill="#FFFFFF" stroke="#5E6A7A" stroke-width="1.5"/>
+  <circle cx="40" cy="190" r="10" fill="#0E5C38" stroke="#0E5C38" stroke-width="2"/>
+  <path d="M35 190 l3.2 3.2 l6.2-7" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="64" y="195.1" font-family="Noto Sans, sans-serif" font-size="16" font-weight="700" fill="#142033" text-anchor="start">Aim</text>
+  <text x="330" y="195.1" font-family="Noto Sans, sans-serif" font-size="16" font-weight="700" fill="#0E5C38" text-anchor="end">Done</text>
+  <rect x="16" y="224" width="328" height="52" rx="12" fill="#FFFFFF" stroke="#5E6A7A" stroke-width="1.5"/>
+  <circle cx="40" cy="250" r="10" fill="#0E5C38" stroke="#0E5C38" stroke-width="2"/>
+  <path d="M35 250 l3.2 3.2 l6.2-7" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="64" y="255.1" font-family="Noto Sans, sans-serif" font-size="16" font-weight="700" fill="#142033" text-anchor="start">Set up</text>
+  <text x="330" y="255.1" font-family="Noto Sans, sans-serif" font-size="16" font-weight="700" fill="#0E5C38" text-anchor="end">Done</text>
+  <rect x="16" y="284" width="328" height="56" rx="12" fill="#E7F0FA" stroke="#0C447C" stroke-width="3"/>
+  <circle cx="40" cy="312" r="9" fill="none" stroke="#0C447C" stroke-width="2"/>
+  <path d="M40 303 A9 9 0 0 1 40 321 Z" fill="#0C447C"/>
+  <text x="64" y="317.1" font-family="Noto Sans, sans-serif" font-size="16" font-weight="700" fill="#142033" text-anchor="start">Runs</text>
+  <text x="330" y="317.1" font-family="Noto Sans, sans-serif" font-size="16" font-weight="700" fill="#0C447C" text-anchor="end">Continue</text>
+  <rect x="16" y="348" width="328" height="52" rx="12" fill="#E7E2D8"/>
+  <circle cx="40" cy="374" r="9" fill="none" stroke="#142033" stroke-width="2"/>
+  <text x="64" y="379.1" font-family="Noto Sans, sans-serif" font-size="16" font-weight="700" fill="#3A4658" text-anchor="start">Graph</text>
+  <text x="330" y="379.1" font-family="Noto Sans, sans-serif" font-size="16" font-weight="400" fill="#3A4658" text-anchor="end">Not yet</text>
+  <rect x="16" y="408" width="328" height="52" rx="12" fill="#E7E2D8"/>
+  <circle cx="40" cy="434" r="9" fill="none" stroke="#142033" stroke-width="2"/>
+  <text x="64" y="439.1" font-family="Noto Sans, sans-serif" font-size="16" font-weight="700" fill="#3A4658" text-anchor="start">Conclusion</text>
+  <text x="330" y="439.1" font-family="Noto Sans, sans-serif" font-size="16" font-weight="400" fill="#3A4658" text-anchor="end">Not yet</text>
+  <rect x="16" y="468" width="328" height="52" rx="12" fill="#E7E2D8"/>
+  <circle cx="40" cy="494" r="9" fill="none" stroke="#142033" stroke-width="2"/>
+  <text x="64" y="499.1" font-family="Noto Sans, sans-serif" font-size="16" font-weight="700" fill="#3A4658" text-anchor="start">Self-check</text>
+  <text x="330" y="499.1" font-family="Noto Sans, sans-serif" font-size="16" font-weight="400" fill="#3A4658" text-anchor="end">Not yet</text>
+</svg>

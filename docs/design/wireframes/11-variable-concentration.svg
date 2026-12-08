@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="740" viewBox="0 0 360 740" role="img" xml:lang="en">
+  <title>Choose concentration, 360 px</title>
+  <desc>Discrete concentrations. Which reagent and which values are TBD_TEACHER_CONC. Pressure note is TBD_TEACHER_PRESSURE: listed in the syllabus, not simulated unless a method is supplied.</desc>
+  <rect width="360" height="740" fill="#F4F1EA"/>
+  <rect x="8" y="10" width="72" height="44" rx="10" fill="#FFFFFF" stroke="#5E6A7A" stroke-width="1.5"/>
+  <text x="44" y="37.1" font-family="Noto Sans, sans-serif" font-size="16" font-weight="700" fill="#142033" text-anchor="middle">Back</text>
+  <rect x="88" y="10" width="128" height="44" rx="10" fill="#FFFFFF" stroke="#5E6A7A" stroke-width="1.5"/>
+  <text x="152" y="37.1" font-family="Noto Sans, sans-serif" font-size="16" font-weight="700" fill="#142033" text-anchor="middle">4 of 7</text>
+  <rect x="224" y="10" width="128" height="44" rx="10" fill="#FFFFFF" stroke="#5E6A7A" stroke-width="1.5"/>
+  <text x="288" y="37.1" font-family="Noto Sans, sans-serif" font-size="16" font-weight="700" fill="#142033" text-anchor="middle">English</text>
+  <rect x="16" y="62" width="328" height="8" rx="4" fill="#E7E2D8"/>
+  <rect x="16" y="62" width="187" height="8" rx="4" fill="#0C447C"/>
+  <text x="16" y="100" font-family="Noto Sans, sans-serif" font-size="16" font-weight="700" fill="#3A4658" text-anchor="start">Concentration</text>
+  <text x="16" y="134" font-family="Noto Sans, sans-serif" font-size="22" font-weight="700" fill="#142033" text-anchor="start">Choose the concentration</text>
+  <rect x="16" y="168" width="328" height="72" rx="12" fill="#FFFFFF" stroke="#5E6A7A" stroke-width="1.5"/>
+  <circle cx="40" cy="204.0" r="9" fill="none" stroke="#142033" stroke-width="2"/>
+  <text y="196" font-family="Noto Sans, sans-serif" font-size="18" font-weight="700" fill="#142033" text-anchor="start"><tspan x="64" dy="0">Concentration 1</tspan></text>
+  <text x="64" y="224" font-family="Noto Sans, sans-serif" font-size="14" font-weight="700" fill="#8A3B00" text-anchor="start">TBD_TEACHER_CONC</text>
+  <rect x="16" y="252" width="328" height="72" rx="12" fill="#FFFFFF" stroke="#5E6A7A" stroke-width="1.5"/>
+  <circle cx="40" cy="288.0" r="9" fill="none" stroke="#142033" stroke-width="2"/>
+  <text y="280" font-family="Noto Sans, sans-serif" font-size="18" font-weight="700" fill="#142033" text-anchor="start"><tspan x="64" dy="0">Concentration 2</tspan></text>
+  <text x="64" y="308" font-family="Noto Sans, sans-serif" font-size="14" font-weight="700" fill="#8A3B00" text-anchor="start">TBD_TEACHER_CONC</text>
+  <rect x="16" y="336" width="328" height="72" rx="12" fill="#FFFFFF" stroke="#5E6A7A" stroke-width="1.5"/>
+  <circle cx="40" cy="372.0" r="9" fill="none" stroke="#142033" stroke-width="2"/>
+  <text y="364" font-family="Noto Sans, sans-serif" font-size="18" font-weight="700" fill="#142033" text-anchor="start"><tspan x="64" dy="0">Concentration 3</tspan></text>
+  <text x="64" y="392" font-family="Noto Sans, sans-serif" font-size="14" font-weight="700" fill="#8A3B00" text-anchor="start">TBD_TEACHER_CONC</text>
+  <rect x="16" y="424" width="328" height="150" rx="12" fill="#FFF4DE" stroke="#8A3B00" stroke-width="1.5" stroke-dasharray="7 5"/>
+  <text x="30" y="446" font-family="Noto Sans, sans-serif" font-size="14" font-weight="700" fill="#8A3B00" text-anchor="start">TBD_TEACHER_PRESSURE</text>
+  <text y="472" font-family="Noto Sans, sans-serif" font-size="16" font-weight="400" fill="#6A3B00" text-anchor="start"><tspan x="30" dy="0">Pressure is named in the</tspan><tspan x="30" dy="24">syllabus. Not this activity</tspan><tspan x="30" dy="24">unless a method is supplied.</tspan></text>
+  <rect x="16" y="668" width="328" height="56" rx="12" fill="#E7E2D8" stroke="#5E6A7A" stroke-width="1.5"/>
+  <text x="180" y="701.8" font-family="Noto Sans, sans-serif" font-size="18" font-weight="700" fill="#3A4658" text-anchor="middle">Start</text>
+</svg>

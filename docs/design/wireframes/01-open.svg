@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="740" viewBox="0 0 360 740" role="img" xml:lang="en">
+  <title>Open, rate of reaction, 360 px</title>
+  <desc>Intro screen 1 of 3. Grade 10, competency level 2.5, simulation note, one primary action Continue. No chemistry values.</desc>
+  <rect width="360" height="740" fill="#F4F1EA"/>
+  <rect x="8" y="10" width="72" height="44" rx="10" fill="#FFFFFF" stroke="#5E6A7A" stroke-width="1.5"/>
+  <text x="44" y="37.1" font-family="Noto Sans, sans-serif" font-size="16" font-weight="700" fill="#142033" text-anchor="middle">Back</text>
+  <rect x="88" y="10" width="128" height="44" rx="10" fill="#FFFFFF" stroke="#5E6A7A" stroke-width="1.5"/>
+  <text x="152" y="37.1" font-family="Noto Sans, sans-serif" font-size="16" font-weight="700" fill="#142033" text-anchor="middle">1 of 3</text>
+  <rect x="224" y="10" width="128" height="44" rx="10" fill="#FFFFFF" stroke="#5E6A7A" stroke-width="1.5"/>
+  <text x="288" y="37.1" font-family="Noto Sans, sans-serif" font-size="16" font-weight="700" fill="#142033" text-anchor="middle">English</text>
+  <rect x="16" y="62" width="328" height="8" rx="4" fill="#E7E2D8"/>
+  <rect x="16" y="62" width="109" height="8" rx="4" fill="#0C447C"/>
+  <text x="16" y="100" font-family="Noto Sans, sans-serif" font-size="16" font-weight="400" fill="#3A4658" text-anchor="start">Grade 10 Science</text>
+  <text x="16" y="126" font-family="Noto Sans, sans-serif" font-size="16" font-weight="400" fill="#3A4658" text-anchor="start">Competency level 2.5</text>
+  <text x="16" y="172" font-family="Noto Sans, sans-serif" font-size="28" font-weight="700" fill="#142033" text-anchor="start">Rate of reaction</text>
+  <rect x="16" y="196" width="328" height="88" rx="12" fill="#FFFFFF" stroke="#5E6A7A" stroke-width="1.5"/>
+  <text y="230" font-family="Noto Sans, sans-serif" font-size="18" font-weight="400" fill="#142033" text-anchor="start"><tspan x="32" dy="0">This is a simulation,</tspan><tspan x="32" dy="28">not a real laboratory.</tspan></text>
+  <text y="328" font-family="Noto Sans, sans-serif" font-size="18" font-weight="400" fill="#142033" text-anchor="start"><tspan x="16" dy="0">Four factors change how fast</tspan><tspan x="16" dy="30">a reaction goes. You can do</tspan><tspan x="16" dy="30">them in any order.</tspan></text>
+  <text x="16" y="450" font-family="Noto Sans, sans-serif" font-size="16" font-weight="400" fill="#3A4658" text-anchor="start">Saved on this phone</text>
+  <rect x="16" y="668" width="328" height="56" rx="12" fill="#0C447C"/>
+  <text x="180" y="701.8" font-family="Noto Sans, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">Continue</text>
+</svg>

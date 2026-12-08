@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="740" viewBox="0 0 360 740" role="img" xml:lang="en">
+  <title>Choose surface-area form, 360 px</title>
+  <desc>The only unlocked control. Two approved forms, neither pre-selected. Labels are TBD_TEACHER_PAIRINGS (lumps or powder, or wool or nails, are examples in the spec, not chosen here). Start stays inactive until a form is chosen. No free slider.</desc>
+  <rect width="360" height="740" fill="#F4F1EA"/>
+  <rect x="8" y="10" width="72" height="44" rx="10" fill="#FFFFFF" stroke="#5E6A7A" stroke-width="1.5"/>
+  <text x="44" y="37.1" font-family="Noto Sans, sans-serif" font-size="16" font-weight="700" fill="#142033" text-anchor="middle">Back</text>
+  <rect x="88" y="10" width="128" height="44" rx="10" fill="#FFFFFF" stroke="#5E6A7A" stroke-width="1.5"/>
+  <text x="152" y="37.1" font-family="Noto Sans, sans-serif" font-size="16" font-weight="700" fill="#142033" text-anchor="middle">4 of 7</text>
+  <rect x="224" y="10" width="128" height="44" rx="10" fill="#FFFFFF" stroke="#5E6A7A" stroke-width="1.5"/>
+  <text x="288" y="37.1" font-family="Noto Sans, sans-serif" font-size="16" font-weight="700" fill="#142033" text-anchor="middle">English</text>
+  <rect x="16" y="62" width="328" height="8" rx="4" fill="#E7E2D8"/>
+  <rect x="16" y="62" width="187" height="8" rx="4" fill="#0C447C"/>
+  <text x="16" y="104" font-family="Noto Sans, sans-serif" font-size="16" font-weight="700" fill="#3A4658" text-anchor="start">Surface area</text>
+  <text x="16" y="140" font-family="Noto Sans, sans-serif" font-size="22" font-weight="700" fill="#142033" text-anchor="start">Choose the form</text>
+  <text x="16" y="172" font-family="Noto Sans, sans-serif" font-size="16" font-weight="400" fill="#3A4658" text-anchor="start">You change this. Nothing else.</text>
+  <rect x="16" y="196" width="328" height="88" rx="12" fill="#FFFFFF" stroke="#5E6A7A" stroke-width="1.5"/>
+  <circle cx="40" cy="240.0" r="9" fill="none" stroke="#142033" stroke-width="2"/>
+  <text y="224" font-family="Noto Sans, sans-serif" font-size="18" font-weight="700" fill="#142033" text-anchor="start"><tspan x="64" dy="0">Form 1</tspan></text>
+  <text x="64" y="252" font-family="Noto Sans, sans-serif" font-size="14" font-weight="700" fill="#8A3B00" text-anchor="start">TBD_TEACHER_PAIRINGS</text>
+  <rect x="16" y="296" width="328" height="88" rx="12" fill="#FFFFFF" stroke="#5E6A7A" stroke-width="1.5"/>
+  <circle cx="40" cy="340.0" r="9" fill="none" stroke="#142033" stroke-width="2"/>
+  <text y="324" font-family="Noto Sans, sans-serif" font-size="18" font-weight="700" fill="#142033" text-anchor="start"><tspan x="64" dy="0">Form 2</tspan></text>
+  <text x="64" y="352" font-family="Noto Sans, sans-serif" font-size="14" font-weight="700" fill="#8A3B00" text-anchor="start">TBD_TEACHER_PAIRINGS</text>
+  <text x="16" y="408" font-family="Noto Sans, sans-serif" font-size="16" font-weight="700" fill="#142033" text-anchor="start">Stays fixed</text>
+  <rect x="16" y="424" width="328" height="64" rx="10" fill="#E7E2D8"/>
+  <rect x="32" y="444" width="12" height="10" rx="2" fill="none" stroke="#3A4658" stroke-width="1.5"/>
+  <path d="M34.5 444 v-3 a3.5 3.5 0 0 1 7 0 v3" fill="none" stroke="#3A4658" stroke-width="1.5"/>
+  <text x="56" y="452" font-family="Noto Sans, sans-serif" font-size="16" font-weight="700" fill="#142033" text-anchor="start">Mass</text>
+  <text x="328" y="452" font-family="Noto Sans, sans-serif" font-size="16" font-weight="400" fill="#3A4658" text-anchor="end">Fixed</text>
+  <text x="56" y="474" font-family="Noto Sans, sans-serif" font-size="14" font-weight="700" fill="#8A3B00" text-anchor="start">TBD_TEACHER_AMOUNTS</text>
+  <rect x="16" y="496" width="328" height="64" rx="10" fill="#E7E2D8"/>
+  <rect x="32" y="516" width="12" height="10" rx="2" fill="none" stroke="#3A4658" stroke-width="1.5"/>
+  <path d="M34.5 516 v-3 a3.5 3.5 0 0 1 7 0 v3" fill="none" stroke="#3A4658" stroke-width="1.5"/>
+  <text x="56" y="524" font-family="Noto Sans, sans-serif" font-size="16" font-weight="700" fill="#142033" text-anchor="start">Acid</text>
+  <text x="328" y="524" font-family="Noto Sans, sans-serif" font-size="16" font-weight="400" fill="#3A4658" text-anchor="end">Fixed</text>
+  <text x="56" y="546" font-family="Noto Sans, sans-serif" font-size="14" font-weight="700" fill="#8A3B00" text-anchor="start">TBD_TEACHER_CONTROLS</text>
+  <text x="16" y="584" font-family="Noto Sans, sans-serif" font-size="16" font-weight="400" fill="#3A4658" text-anchor="start">Choose a form to start.</text>
+  <rect x="16" y="668" width="328" height="56" rx="12" fill="#E7E2D8" stroke="#5E6A7A" stroke-width="1.5"/>
+  <text x="180" y="701.8" font-family="Noto Sans, sans-serif" font-size="18" font-weight="700" fill="#3A4658" text-anchor="middle">Start</text>
+</svg>

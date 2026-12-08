@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="740" viewBox="0 0 360 740" role="img" xml:lang="en">
+  <title>Safety card, 360 px</title>
+  <desc>Shown before the first run of any factor. Body copy is TBD_TEACHER_SAFETY. One primary action acknowledges the card. Simulation note repeated.</desc>
+  <rect width="360" height="740" fill="#F4F1EA"/>
+  <rect x="8" y="10" width="72" height="44" rx="10" fill="#FFFFFF" stroke="#5E6A7A" stroke-width="1.5"/>
+  <text x="44" y="37.1" font-family="Noto Sans, sans-serif" font-size="16" font-weight="700" fill="#142033" text-anchor="middle">Back</text>
+  <rect x="88" y="10" width="128" height="44" rx="10" fill="#FFFFFF" stroke="#5E6A7A" stroke-width="1.5"/>
+  <text x="152" y="37.1" font-family="Noto Sans, sans-serif" font-size="16" font-weight="700" fill="#142033" text-anchor="middle">1 of 7</text>
+  <rect x="224" y="10" width="128" height="44" rx="10" fill="#FFFFFF" stroke="#5E6A7A" stroke-width="1.5"/>
+  <text x="288" y="37.1" font-family="Noto Sans, sans-serif" font-size="16" font-weight="700" fill="#142033" text-anchor="middle">English</text>
+  <rect x="16" y="62" width="328" height="8" rx="4" fill="#E7E2D8"/>
+  <rect x="16" y="62" width="47" height="8" rx="4" fill="#0C447C"/>
+  <text x="16" y="108" font-family="Noto Sans, sans-serif" font-size="16" font-weight="700" fill="#3A4658" text-anchor="start">Surface area</text>
+  <path d="M40 132 L58 164 L22 164 Z" fill="none" stroke="#6A3B00" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M40 142 v12" stroke="#6A3B00" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="40" cy="158" r="1.3" fill="#6A3B00"/>
+  <text x="70" y="158" font-family="Noto Sans, sans-serif" font-size="22" font-weight="700" fill="#142033" text-anchor="start">Before you start</text>
+  <rect x="16" y="188" width="328" height="250" rx="12" fill="#FFF4DE" stroke="#8A3B00" stroke-width="1.5" stroke-dasharray="7 5"/>
+  <text x="30" y="210" font-family="Noto Sans, sans-serif" font-size="14" font-weight="700" fill="#8A3B00" text-anchor="start">TBD_TEACHER_SAFETY</text>
+  <text y="236" font-family="Noto Sans, sans-serif" font-size="16" font-weight="400" fill="#6A3B00" text-anchor="start"><tspan x="30" dy="0">Signed-off cautions go here,</tspan><tspan x="30" dy="24">in the selected language.</tspan><tspan x="30" dy="24">This design invents none.</tspan><tspan x="30" dy="24">Acid, peroxide, and any gas</tspan><tspan x="30" dy="24">are named only after review.</tspan></text>
+  <rect x="16" y="458" width="328" height="88" rx="12" fill="#FFFFFF" stroke="#5E6A7A" stroke-width="1.5"/>
+  <text y="492" font-family="Noto Sans, sans-serif" font-size="18" font-weight="400" fill="#142033" text-anchor="start"><tspan x="32" dy="0">This is a simulation,</tspan><tspan x="32" dy="28">not a real laboratory.</tspan></text>
+  <rect x="16" y="668" width="328" height="56" rx="12" fill="#0C447C"/>
+  <text x="180" y="701.8" font-family="Noto Sans, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">I have read this</text>
+</svg>

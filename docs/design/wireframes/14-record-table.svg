@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="740" viewBox="0 0 360 740" role="img" xml:lang="en">
+  <title>Observation table, 360 px</title>
+  <desc>One stacked row per condition, not a wide grid. Values are tokens. Primary uses the spec string Repeat with the next condition. One row per condition; a repeat replaces that row. Replicates wait on TBD_TEACHER_GRAPH.</desc>
+  <rect width="360" height="740" fill="#F4F1EA"/>
+  <rect x="8" y="10" width="72" height="44" rx="10" fill="#FFFFFF" stroke="#5E6A7A" stroke-width="1.5"/>
+  <text x="44" y="37.1" font-family="Noto Sans, sans-serif" font-size="16" font-weight="700" fill="#142033" text-anchor="middle">Back</text>
+  <rect x="88" y="10" width="128" height="44" rx="10" fill="#FFFFFF" stroke="#5E6A7A" stroke-width="1.5"/>
+  <text x="152" y="37.1" font-family="Noto Sans, sans-serif" font-size="16" font-weight="700" fill="#142033" text-anchor="middle">4 of 7</text>
+  <rect x="224" y="10" width="128" height="44" rx="10" fill="#FFFFFF" stroke="#5E6A7A" stroke-width="1.5"/>
+  <text x="288" y="37.1" font-family="Noto Sans, sans-serif" font-size="16" font-weight="700" fill="#142033" text-anchor="middle">English</text>
+  <rect x="16" y="62" width="328" height="8" rx="4" fill="#E7E2D8"/>
+  <rect x="16" y="62" width="187" height="8" rx="4" fill="#0C447C"/>
+  <text x="16" y="104" font-family="Noto Sans, sans-serif" font-size="22" font-weight="700" fill="#142033" text-anchor="start">Observation table</text>
+  <text x="16" y="136" font-family="Noto Sans, sans-serif" font-size="16" font-weight="700" fill="#8A3B00" text-anchor="start">Condition 1 · count TBD_TEACHER_GRAPH</text>
+  <rect x="16" y="160" width="328" height="150" rx="12" fill="#FFFFFF" stroke="#5E6A7A" stroke-width="1.5"/>
+  <text x="32" y="188" font-family="Noto Sans, sans-serif" font-size="18" font-weight="700" fill="#142033" text-anchor="start">Form 1</text>
+  <text x="32" y="214" font-family="Noto Sans, sans-serif" font-size="14" font-weight="700" fill="#8A3B00" text-anchor="start">TBD_TEACHER_PAIRINGS</text>
+  <text x="32" y="250" font-family="Noto Sans, sans-serif" font-size="16" font-weight="400" fill="#3A4658" text-anchor="start">Time</text>
+  <text x="120" y="250" font-family="Noto Sans, sans-serif" font-size="16" font-weight="700" fill="#8A3B00" text-anchor="start">TBD_TEACHER_TIMES</text>
+  <text x="32" y="278" font-family="Noto Sans, sans-serif" font-size="16" font-weight="400" fill="#3A4658" text-anchor="start">Unit</text>
+  <text x="120" y="278" font-family="Noto Sans, sans-serif" font-size="16" font-weight="700" fill="#8A3B00" text-anchor="start">TBD_TEACHER_MEASURE</text>
+  <rect x="16" y="326" width="328" height="88" rx="12" fill="#E7E2D8"/>
+  <text x="32" y="360" font-family="Noto Sans, sans-serif" font-size="18" font-weight="700" fill="#142033" text-anchor="start">Next condition</text>
+  <text x="32" y="388" font-family="Noto Sans, sans-serif" font-size="16" font-weight="400" fill="#3A4658" text-anchor="start">Not started</text>
+  <text y="448" font-family="Noto Sans, sans-serif" font-size="16" font-weight="400" fill="#3A4658" text-anchor="start"><tspan x="16" dy="0">The graph uses only rows</tspan><tspan x="16" dy="24">like the one above.</tspan></text>
+  <rect x="16" y="652" width="328" height="72" rx="12" fill="#0C447C"/>
+  <text y="682" font-family="Noto Sans, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle"><tspan x="180" dy="0">Repeat with the next</tspan><tspan x="180" dy="24">condition</tspan></text>
+</svg>
