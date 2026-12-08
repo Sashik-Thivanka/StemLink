@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="760" viewBox="0 0 1040 760" role="img" xml:lang="en">
+  <title>Home, wide layout, navigation rail</title>
+  <desc>Wider than 360 px. Navigation rail on the left. Main column matches the mobile home. Right column has a week strip and upcoming practicals. No prices or enroll actions.</desc>
+  <rect width="1040" height="760" fill="#FCF8FF"/>
+  <rect x="0" y="0" width="80" height="760" rx="0" fill="#F0ECF6"/>
+  <text x="40" y="48" font-family="Roboto, Noto Sans, sans-serif" font-size="16" font-weight="500" fill="#5B4FC4" text-anchor="middle">SL</text>
+  <rect x="12" y="100" width="56" height="32" rx="16" fill="#FFDDB8"/>
+  <text x="40" y="122" font-family="Roboto, Noto Sans, sans-serif" font-size="12" font-weight="500" fill="#1C1B20" text-anchor="middle">Home</text>
+  <text x="40" y="194" font-family="Roboto, Noto Sans, sans-serif" font-size="12" font-weight="500" fill="#47464F" text-anchor="middle">Labs</text>
+  <text x="40" y="266" font-family="Roboto, Noto Sans, sans-serif" font-size="12" font-weight="500" fill="#47464F" text-anchor="middle">Read</text>
+  <text x="40" y="338" font-family="Roboto, Noto Sans, sans-serif" font-size="12" font-weight="500" fill="#47464F" text-anchor="middle">You</text>
+  <text x="104" y="48" font-family="Roboto, Noto Sans, sans-serif" font-size="22" font-weight="400" fill="#5B4FC4" text-anchor="start">STEMLink</text>
+  <text x="104" y="88" font-family="Roboto, Noto Sans, sans-serif" font-size="28" font-weight="400" fill="#1C1B20" text-anchor="start">Home</text>
+  <rect x="104" y="112" width="520" height="168" rx="16" fill="#E4DFFF"/>
+  <text x="124" y="144" font-family="Roboto, Noto Sans, sans-serif" font-size="14" font-weight="500" fill="#5B4FC4" text-anchor="start">Continue</text>
+  <text y="176" font-family="Roboto, Noto Sans, sans-serif" font-size="16" font-weight="500" fill="#1C1B20" text-anchor="start"><tspan x="124" dy="0">Rate of reaction</tspan><tspan x="124" dy="26">Surface area · 4 of 7 steps</tspan></text>
+  <rect x="124" y="220" width="120" height="40" rx="20" fill="#5B4FC4"/>
+  <text x="184" y="244.5" font-family="Roboto, Noto Sans, sans-serif" font-size="14" font-weight="500" fill="#FFFFFF" text-anchor="middle">Start</text>
+  <text x="104" y="316" font-family="Roboto, Noto Sans, sans-serif" font-size="22" font-weight="400" fill="#1C1B20" text-anchor="start">Your progress</text>
+  <rect x="104" y="340" width="520" height="72" rx="12" fill="#FFFFFF" stroke="#787680" stroke-width="1"/>
+  <text x="120" y="368" font-family="Roboto, Noto Sans, sans-serif" font-size="16" font-weight="500" fill="#1C1B20" text-anchor="start">Rate of reaction</text>
+  <text x="600" y="368" font-family="Roboto, Noto Sans, sans-serif" font-size="14" font-weight="400" fill="#47464F" text-anchor="end">57%</text>
+  <rect x="120" y="384" width="480" height="4" rx="2" fill="#EAE6F1"/>
+  <rect x="120" y="384" width="274" height="4" rx="2" fill="#5B4FC4"/>
+  <text x="120" y="404" font-family="Roboto, Noto Sans, sans-serif" font-size="12" font-weight="400" fill="#47464F" text-anchor="start">4 of 7 steps · not a mark</text>
+  <rect x="104" y="424" width="250" height="72" rx="12" fill="#FFFFFF" stroke="#787680" stroke-width="1"/>
+  <text x="120" y="454" font-family="Roboto, Noto Sans, sans-serif" font-size="16" font-weight="500" fill="#1C1B20" text-anchor="start">Metal reactivity</text>
+  <text x="120" y="478" font-family="Roboto, Noto Sans, sans-serif" font-size="12" font-weight="400" fill="#47464F" text-anchor="start">Not started · 0%</text>
+  <rect x="366" y="424" width="258" height="72" rx="12" fill="#FFFFFF" stroke="#787680" stroke-width="1"/>
+  <text x="382" y="454" font-family="Roboto, Noto Sans, sans-serif" font-size="16" font-weight="500" fill="#1C1B20" text-anchor="start">Gas preparation</text>
+  <rect x="382" y="468" width="100" height="24" rx="12" fill="#F0ECF6"/>
+  <text x="432" y="483.8" font-family="Roboto, Noto Sans, sans-serif" font-size="12" font-weight="500" fill="#47464F" text-anchor="middle">Coming soon</text>
+  <text x="104" y="528" font-family="Roboto, Noto Sans, sans-serif" font-size="22" font-weight="400" fill="#1C1B20" text-anchor="start">Read</text>
+  <rect x="104" y="552" width="250" height="72" rx="12" fill="#FFFFFF" stroke="#787680" stroke-width="1"/>
+  <text x="120" y="582" font-family="Roboto, Noto Sans, sans-serif" font-size="16" font-weight="500" fill="#1C1B20" text-anchor="start">Before you start</text>
+  <text x="120" y="606" font-family="Roboto, Noto Sans, sans-serif" font-size="12" font-weight="500" fill="#5B4FC4" text-anchor="start">TBD_TEACHER_SAFETY</text>
+  <rect x="366" y="552" width="258" height="72" rx="12" fill="#FFFFFF" stroke="#787680" stroke-width="1"/>
+  <text x="382" y="582" font-family="Roboto, Noto Sans, sans-serif" font-size="16" font-weight="500" fill="#1C1B20" text-anchor="start">What rate means</text>
+  <text x="382" y="606" font-family="Roboto, Noto Sans, sans-serif" font-size="12" font-weight="500" fill="#5B4FC4" text-anchor="start">TBD_TEACHER_DEFINITION</text>
+  <rect x="680" y="112" width="336" height="220" rx="16" fill="#FFFFFF" stroke="#787680" stroke-width="1"/>
+  <text x="700" y="144" font-family="Roboto, Noto Sans, sans-serif" font-size="16" font-weight="500" fill="#1C1B20" text-anchor="start">This week</text>
+  <text x="718" y="186.5" font-family="Roboto, Noto Sans, sans-serif" font-size="14" font-weight="500" fill="#1C1B20" text-anchor="middle">M</text>
+  <text x="760" y="186.5" font-family="Roboto, Noto Sans, sans-serif" font-size="14" font-weight="500" fill="#1C1B20" text-anchor="middle">T</text>
+  <rect x="784" y="164" width="36" height="36" rx="18" fill="#5B4FC4"/>
+  <text x="802" y="186.5" font-family="Roboto, Noto Sans, sans-serif" font-size="14" font-weight="500" fill="#FFFFFF" text-anchor="middle">W</text>
+  <text x="844" y="186.5" font-family="Roboto, Noto Sans, sans-serif" font-size="14" font-weight="500" fill="#1C1B20" text-anchor="middle">T</text>
+  <text x="886" y="186.5" font-family="Roboto, Noto Sans, sans-serif" font-size="14" font-weight="500" fill="#1C1B20" text-anchor="middle">F</text>
+  <text x="928" y="186.5" font-family="Roboto, Noto Sans, sans-serif" font-size="14" font-weight="500" fill="#1C1B20" text-anchor="middle">S</text>
+  <text x="970" y="186.5" font-family="Roboto, Noto Sans, sans-serif" font-size="14" font-weight="500" fill="#1C1B20" text-anchor="middle">S</text>
+  <text x="700" y="236" font-family="Roboto, Noto Sans, sans-serif" font-size="16" font-weight="500" fill="#1C1B20" text-anchor="start">Up next</text>
+  <rect x="700" y="252" width="296" height="56" rx="12" fill="#F0ECF6"/>
+  <text x="716" y="276" font-family="Roboto, Noto Sans, sans-serif" font-size="14" font-weight="500" fill="#1C1B20" text-anchor="start">Metal reactivity</text>
+  <text x="716" y="296" font-family="Roboto, Noto Sans, sans-serif" font-size="12" font-weight="500" fill="#5B4FC4" text-anchor="start">Open</text>
+</svg>

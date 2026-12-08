@@ -2,40 +2,39 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="360" height="740" viewBox="0 0 360 740" role="img" xml:lang="en">
   <title>Aim and fixed controls, surface area, 360 px</title>
   <desc>One factor's aim. Aim wording is unsigned. Control values are locked chips, not free fields. Tokens: TBD_TEACHER, TBD_TEACHER_CONTROLS, TBD_TEACHER_AMOUNTS, TBD_TEACHER_TEMPS.</desc>
-  <rect width="360" height="740" fill="#F4F1EA"/>
-  <rect x="8" y="10" width="72" height="44" rx="10" fill="#FFFFFF" stroke="#5E6A7A" stroke-width="1.5"/>
-  <text x="44" y="37.1" font-family="Noto Sans, sans-serif" font-size="16" font-weight="700" fill="#142033" text-anchor="middle">Back</text>
-  <rect x="88" y="10" width="128" height="44" rx="10" fill="#FFFFFF" stroke="#5E6A7A" stroke-width="1.5"/>
-  <text x="152" y="37.1" font-family="Noto Sans, sans-serif" font-size="16" font-weight="700" fill="#142033" text-anchor="middle">2 of 7</text>
-  <rect x="224" y="10" width="128" height="44" rx="10" fill="#FFFFFF" stroke="#5E6A7A" stroke-width="1.5"/>
-  <text x="288" y="37.1" font-family="Noto Sans, sans-serif" font-size="16" font-weight="700" fill="#142033" text-anchor="middle">English</text>
-  <rect x="16" y="62" width="328" height="8" rx="4" fill="#E7E2D8"/>
-  <rect x="16" y="62" width="94" height="8" rx="4" fill="#0C447C"/>
-  <text x="16" y="104" font-family="Noto Sans, sans-serif" font-size="16" font-weight="700" fill="#3A4658" text-anchor="start">Surface area</text>
-  <text x="16" y="140" font-family="Noto Sans, sans-serif" font-size="22" font-weight="700" fill="#142033" text-anchor="start">Aim of this activity</text>
-  <rect x="16" y="160" width="328" height="120" rx="12" fill="#FFF4DE" stroke="#8A3B00" stroke-width="1.5" stroke-dasharray="7 5"/>
-  <text x="30" y="182" font-family="Noto Sans, sans-serif" font-size="14" font-weight="700" fill="#8A3B00" text-anchor="start">TBD_TEACHER</text>
-  <text y="208" font-family="Noto Sans, sans-serif" font-size="16" font-weight="400" fill="#6A3B00" text-anchor="start"><tspan x="30" dy="0">The aim sentence is not</tspan><tspan x="30" dy="24">written until sign-off.</tspan></text>
-  <text x="16" y="308" font-family="Noto Sans, sans-serif" font-size="16" font-weight="700" fill="#142033" text-anchor="start">Keep these fixed</text>
-  <rect x="16" y="324" width="328" height="64" rx="10" fill="#E7E2D8"/>
-  <rect x="32" y="344" width="12" height="10" rx="2" fill="none" stroke="#3A4658" stroke-width="1.5"/>
-  <path d="M34.5 344 v-3 a3.5 3.5 0 0 1 7 0 v3" fill="none" stroke="#3A4658" stroke-width="1.5"/>
-  <text x="56" y="352" font-family="Noto Sans, sans-serif" font-size="16" font-weight="700" fill="#142033" text-anchor="start">Mass</text>
-  <text x="328" y="352" font-family="Noto Sans, sans-serif" font-size="16" font-weight="400" fill="#3A4658" text-anchor="end">Fixed</text>
-  <text x="56" y="374" font-family="Noto Sans, sans-serif" font-size="14" font-weight="700" fill="#8A3B00" text-anchor="start">TBD_TEACHER_AMOUNTS</text>
-  <rect x="16" y="396" width="328" height="64" rx="10" fill="#E7E2D8"/>
-  <rect x="32" y="416" width="12" height="10" rx="2" fill="none" stroke="#3A4658" stroke-width="1.5"/>
-  <path d="M34.5 416 v-3 a3.5 3.5 0 0 1 7 0 v3" fill="none" stroke="#3A4658" stroke-width="1.5"/>
-  <text x="56" y="424" font-family="Noto Sans, sans-serif" font-size="16" font-weight="700" fill="#142033" text-anchor="start">Acid</text>
-  <text x="328" y="424" font-family="Noto Sans, sans-serif" font-size="16" font-weight="400" fill="#3A4658" text-anchor="end">Fixed</text>
-  <text x="56" y="446" font-family="Noto Sans, sans-serif" font-size="14" font-weight="700" fill="#8A3B00" text-anchor="start">TBD_TEACHER_CONTROLS</text>
-  <rect x="16" y="468" width="328" height="64" rx="10" fill="#E7E2D8"/>
-  <rect x="32" y="488" width="12" height="10" rx="2" fill="none" stroke="#3A4658" stroke-width="1.5"/>
-  <path d="M34.5 488 v-3 a3.5 3.5 0 0 1 7 0 v3" fill="none" stroke="#3A4658" stroke-width="1.5"/>
-  <text x="56" y="496" font-family="Noto Sans, sans-serif" font-size="16" font-weight="700" fill="#142033" text-anchor="start">Temperature</text>
-  <text x="328" y="496" font-family="Noto Sans, sans-serif" font-size="16" font-weight="400" fill="#3A4658" text-anchor="end">Fixed</text>
-  <text x="56" y="518" font-family="Noto Sans, sans-serif" font-size="14" font-weight="700" fill="#8A3B00" text-anchor="start">TBD_TEACHER_TEMPS</text>
-  <text y="560" font-family="Noto Sans, sans-serif" font-size="18" font-weight="400" fill="#142033" text-anchor="start"><tspan x="16" dy="0">You change only the</tspan><tspan x="16" dy="28">surface area.</tspan></text>
-  <rect x="16" y="668" width="328" height="56" rx="12" fill="#0C447C"/>
-  <text x="180" y="701.8" font-family="Noto Sans, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">Set up the apparatus</text>
+  <rect width="360" height="740" fill="#FCF8FF"/>
+  <path d="M30 26 L22 32 L30 38" fill="none" stroke="#1C1B20" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="4" y="8" width="48" height="48" rx="24" fill="none"/>
+  <text x="60" y="37.1" font-family="Roboto, Noto Sans, sans-serif" font-size="16" font-weight="500" fill="#1C1B20" text-anchor="start">2 of 7</text>
+  <rect x="228" y="12" width="124" height="40" rx="20" fill="#FFFFFF" stroke="#787680" stroke-width="1"/>
+  <text x="290" y="36.5" font-family="Roboto, Noto Sans, sans-serif" font-size="14" font-weight="500" fill="#1C1B20" text-anchor="middle">English</text>
+  <rect x="0" y="64" width="360" height="4" rx="0" fill="#EAE6F1"/>
+  <rect x="0" y="64" width="103" height="4" rx="0" fill="#5B4FC4"/>
+  <text x="16" y="104" font-family="Roboto, Noto Sans, sans-serif" font-size="16" font-weight="500" fill="#47464F" text-anchor="start">Surface area</text>
+  <text x="16" y="140" font-family="Roboto, Noto Sans, sans-serif" font-size="22" font-weight="500" fill="#1C1B20" text-anchor="start">Aim of this activity</text>
+  <rect x="16" y="160" width="328" height="120" rx="12" fill="#FFDDB8" stroke="#5B4FC4" stroke-width="1.5" stroke-dasharray="7 5"/>
+  <text x="30" y="182" font-family="Roboto, Noto Sans, sans-serif" font-size="14" font-weight="500" fill="#5B4FC4" text-anchor="start">TBD_TEACHER</text>
+  <text y="208" font-family="Roboto, Noto Sans, sans-serif" font-size="16" font-weight="400" fill="#1C1B20" text-anchor="start"><tspan x="30" dy="0">The aim sentence is not</tspan><tspan x="30" dy="24">written until sign-off.</tspan></text>
+  <text x="16" y="308" font-family="Roboto, Noto Sans, sans-serif" font-size="16" font-weight="500" fill="#1C1B20" text-anchor="start">Keep these fixed</text>
+  <rect x="16" y="324" width="328" height="64" rx="10" fill="#F0ECF6"/>
+  <rect x="32" y="344" width="12" height="10" rx="2" fill="none" stroke="#47464F" stroke-width="1.5"/>
+  <path d="M34.5 344 v-3 a3.5 3.5 0 0 1 7 0 v3" fill="none" stroke="#47464F" stroke-width="1.5"/>
+  <text x="56" y="352" font-family="Roboto, Noto Sans, sans-serif" font-size="16" font-weight="500" fill="#1C1B20" text-anchor="start">Mass</text>
+  <text x="328" y="352" font-family="Roboto, Noto Sans, sans-serif" font-size="16" font-weight="400" fill="#47464F" text-anchor="end">Fixed</text>
+  <text x="56" y="374" font-family="Roboto, Noto Sans, sans-serif" font-size="14" font-weight="500" fill="#5B4FC4" text-anchor="start">TBD_TEACHER_AMOUNTS</text>
+  <rect x="16" y="396" width="328" height="64" rx="10" fill="#F0ECF6"/>
+  <rect x="32" y="416" width="12" height="10" rx="2" fill="none" stroke="#47464F" stroke-width="1.5"/>
+  <path d="M34.5 416 v-3 a3.5 3.5 0 0 1 7 0 v3" fill="none" stroke="#47464F" stroke-width="1.5"/>
+  <text x="56" y="424" font-family="Roboto, Noto Sans, sans-serif" font-size="16" font-weight="500" fill="#1C1B20" text-anchor="start">Acid</text>
+  <text x="328" y="424" font-family="Roboto, Noto Sans, sans-serif" font-size="16" font-weight="400" fill="#47464F" text-anchor="end">Fixed</text>
+  <text x="56" y="446" font-family="Roboto, Noto Sans, sans-serif" font-size="14" font-weight="500" fill="#5B4FC4" text-anchor="start">TBD_TEACHER_CONTROLS</text>
+  <rect x="16" y="468" width="328" height="64" rx="10" fill="#F0ECF6"/>
+  <rect x="32" y="488" width="12" height="10" rx="2" fill="none" stroke="#47464F" stroke-width="1.5"/>
+  <path d="M34.5 488 v-3 a3.5 3.5 0 0 1 7 0 v3" fill="none" stroke="#47464F" stroke-width="1.5"/>
+  <text x="56" y="496" font-family="Roboto, Noto Sans, sans-serif" font-size="16" font-weight="500" fill="#1C1B20" text-anchor="start">Temperature</text>
+  <text x="328" y="496" font-family="Roboto, Noto Sans, sans-serif" font-size="16" font-weight="400" fill="#47464F" text-anchor="end">Fixed</text>
+  <text x="56" y="518" font-family="Roboto, Noto Sans, sans-serif" font-size="14" font-weight="500" fill="#5B4FC4" text-anchor="start">TBD_TEACHER_TEMPS</text>
+  <text y="560" font-family="Roboto, Noto Sans, sans-serif" font-size="18" font-weight="400" fill="#1C1B20" text-anchor="start"><tspan x="16" dy="0">You change only the</tspan><tspan x="16" dy="28">surface area.</tspan></text>
+  <rect x="16" y="676" width="328" height="48" rx="24" fill="#5B4FC4"/>
+  <text x="180" y="704.5" font-family="Roboto, Noto Sans, sans-serif" font-size="14" font-weight="500" fill="#FFFFFF" text-anchor="middle">Set up the apparatus</text>
 </svg>

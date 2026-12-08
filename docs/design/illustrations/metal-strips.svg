@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="220" viewBox="0 0 320 220" role="img" aria-hidden="true">
+  <title>Three beakers with metal strips</title>
+  <desc>Original flat illustration for metal reactivity. Fills are lavender, peach, and pink from the palette. They are not the colours of real solutions.</desc>
+  <ellipse cx="160" cy="128" rx="130" ry="70" fill="#E4DFFF"/>
+  <path d="M46 78 h44 v52 q0 16 -22 16 q-22 0 -22 -16 z" fill="#FFFFFF" stroke="#1C1B20" stroke-width="3"/>
+  <path d="M138 70 h44 v60 q0 16 -22 16 q-22 0 -22 -16 z" fill="#FFFFFF" stroke="#1C1B20" stroke-width="3"/>
+  <path d="M230 86 h44 v44 q0 16 -22 16 q-22 0 -22 -16 z" fill="#FFFFFF" stroke="#1C1B20" stroke-width="3"/>
+  <path d="M50 108 h36" stroke="#FFDDB8" stroke-width="10" stroke-linecap="round"/>
+  <path d="M142 108 h36" stroke="#FFD8EC" stroke-width="10" stroke-linecap="round"/>
+  <path d="M234 112 h36" stroke="#5B4FC4" stroke-width="10" stroke-linecap="round"/>
+  <path d="M64 64 v48" stroke="#1C1B20" stroke-width="4" stroke-linecap="round"/>
+  <path d="M156 54 v56" stroke="#1C1B20" stroke-width="4" stroke-linecap="round"/>
+  <path d="M248 70 v46" stroke="#1C1B20" stroke-width="4" stroke-linecap="round"/>
+  <rect x="56" y="58" width="16" height="8" rx="2" fill="#CAC4D0" stroke="#1C1B20" stroke-width="2"/>
+  <rect x="148" y="48" width="16" height="8" rx="2" fill="#FFDDB8" stroke="#1C1B20" stroke-width="2"/>
+  <rect x="240" y="64" width="16" height="8" rx="2" fill="#FFFFFF" stroke="#1C1B20" stroke-width="2"/>
+  <circle cx="286" cy="52" r="8" fill="#FFD8EC"/>
+</svg>

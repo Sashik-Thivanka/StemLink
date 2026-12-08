@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="1220" viewBox="0 0 360 1220" role="img" xml:lang="en">
+  <title>Home, mobile, 360 px</title>
+  <desc>LearnLoop-style Material 3 home mapped to STEMLink. Hero continues the current practical. Progress is steps completed, not a mark. Upcoming practicals include coming soon. No prices or enroll actions.</desc>
+  <rect width="360" height="1220" fill="#FCF8FF"/>
+  <path d="M16 24 h18 M16 30 h18 M16 36 h18" fill="none" stroke="#1C1B20" stroke-width="2" stroke-linecap="round"/>
+  <rect x="4" y="8" width="48" height="48" rx="24" fill="none"/>
+  <text x="56" y="37.1" font-family="Roboto, Noto Sans, sans-serif" font-size="16" font-weight="500" fill="#5B4FC4" text-anchor="start">STEMLink</text>
+  <circle cx="235" cy="31" r="5.5" fill="none" stroke="#1C1B20" stroke-width="2"/>
+  <path d="M239 35 l4 4" fill="none" stroke="#1C1B20" stroke-width="2" stroke-linecap="round"/>
+  <path d="M284 24 a6 6 0 0 1 6 6 v3 l1.5 2.5 h-15 L278 33 v-3 a6 6 0 0 1 6-6 z" fill="none" stroke="#1C1B20" stroke-width="1.6"/>
+  <path d="M282 37 a2 2 0 0 0 4 0" fill="none" stroke="#1C1B20" stroke-width="1.6"/>
+  <circle cx="332" cy="24" r="1.4" fill="#1C1B20" stroke="#1C1B20" stroke-width="0"/>
+  <circle cx="332" cy="30" r="1.4" fill="#1C1B20" stroke="#1C1B20" stroke-width="0"/>
+  <circle cx="332" cy="36" r="1.4" fill="#1C1B20" stroke="#1C1B20" stroke-width="0"/>
+  <rect x="216" y="8" width="48" height="48" rx="24" fill="none"/>
+  <rect x="264" y="8" width="48" height="48" rx="24" fill="none"/>
+  <rect x="312" y="8" width="48" height="48" rx="24" fill="none"/>
+  <text x="16" y="96" font-family="Roboto, Noto Sans, sans-serif" font-size="28" font-weight="400" fill="#1C1B20" text-anchor="start">Home</text>
+  <rect x="16" y="112" width="328" height="176" rx="16" fill="#E4DFFF"/>
+  <text x="32" y="140" font-family="Roboto, Noto Sans, sans-serif" font-size="14" font-weight="500" fill="#5B4FC4" text-anchor="start">Continue</text>
+  <text y="168" font-family="Roboto, Noto Sans, sans-serif" font-size="16" font-weight="500" fill="#1C1B20" text-anchor="start"><tspan x="32" dy="0">Rate of reaction</tspan><tspan x="32" dy="24">Surface area · 4 of 7</tspan></text>
+  <rect x="32" y="224" width="120" height="40" rx="20" fill="#5B4FC4"/>
+  <text x="92" y="248.5" font-family="Roboto, Noto Sans, sans-serif" font-size="14" font-weight="500" fill="#FFFFFF" text-anchor="middle">Start</text>
+  <path d="M250 150 h36 v40 q0 16 -18 16 q-18 0 -18 -16 z" fill="#FFFFFF" stroke="#1C1B20" stroke-width="2"/>
+  <path d="M258 150 v-16 h20 v16" fill="none" stroke="#1C1B20" stroke-width="2"/>
+  <circle cx="292" cy="168" r="6" fill="#FFDDB8" stroke="#FFDDB8" stroke-width="0"/>
+  <text x="16" y="316" font-family="Roboto, Noto Sans, sans-serif" font-size="22" font-weight="400" fill="#1C1B20" text-anchor="start">Your progress</text>
+  <rect x="16" y="340" width="328" height="84" rx="12" fill="#FFFFFF" stroke="#787680" stroke-width="1"/>
+  <text x="32" y="368" font-family="Roboto, Noto Sans, sans-serif" font-size="16" font-weight="500" fill="#1C1B20" text-anchor="start">Rate of reaction</text>
+  <text x="328" y="368" font-family="Roboto, Noto Sans, sans-serif" font-size="14" font-weight="400" fill="#47464F" text-anchor="end">57%</text>
+  <rect x="32" y="384" width="296" height="4" rx="2" fill="#EAE6F1"/>
+  <rect x="32" y="384" width="169" height="4" rx="2" fill="#5B4FC4"/>
+  <text x="32" y="410" font-family="Roboto, Noto Sans, sans-serif" font-size="12" font-weight="400" fill="#47464F" text-anchor="start">4 of 7 steps · not a mark</text>
+  <rect x="16" y="436" width="328" height="84" rx="12" fill="#FFFFFF" stroke="#787680" stroke-width="1"/>
+  <text x="32" y="464" font-family="Roboto, Noto Sans, sans-serif" font-size="16" font-weight="500" fill="#1C1B20" text-anchor="start">Metal reactivity</text>
+  <text x="328" y="464" font-family="Roboto, Noto Sans, sans-serif" font-size="14" font-weight="400" fill="#47464F" text-anchor="end">0%</text>
+  <rect x="32" y="480" width="296" height="4" rx="2" fill="#EAE6F1"/>
+  <text x="32" y="506" font-family="Roboto, Noto Sans, sans-serif" font-size="12" font-weight="400" fill="#47464F" text-anchor="start">Not started</text>
+  <rect x="16" y="532" width="328" height="72" rx="12" fill="#FFFFFF" stroke="#787680" stroke-width="1"/>
+  <text x="32" y="573.1" font-family="Roboto, Noto Sans, sans-serif" font-size="16" font-weight="500" fill="#1C1B20" text-anchor="start">Gas preparation</text>
+  <rect x="200" y="556" width="124" height="24" rx="12" fill="#F0ECF6"/>
+  <text x="262" y="571.8" font-family="Roboto, Noto Sans, sans-serif" font-size="12" font-weight="500" fill="#47464F" text-anchor="middle">Coming soon</text>
+  <text x="16" y="632" font-family="Roboto, Noto Sans, sans-serif" font-size="22" font-weight="400" fill="#1C1B20" text-anchor="start">Up next</text>
+  <rect x="16" y="652" width="220" height="148" rx="12" fill="#FFFFFF" stroke="#787680" stroke-width="1"/>
+  <rect x="32" y="668" width="88" height="24" rx="12" fill="#FFDDB8"/>
+  <text x="76" y="683.8" font-family="Roboto, Noto Sans, sans-serif" font-size="12" font-weight="500" fill="#1C1B20" text-anchor="middle">Practical</text>
+  <text x="32" y="716" font-family="Roboto, Noto Sans, sans-serif" font-size="16" font-weight="500" fill="#1C1B20" text-anchor="start">Metal reactivity</text>
+  <rect x="32" y="728" width="112" height="48" rx="24" fill="#5B4FC4"/>
+  <text x="88" y="756.5" font-family="Roboto, Noto Sans, sans-serif" font-size="14" font-weight="500" fill="#FFFFFF" text-anchor="middle">Open</text>
+  <rect x="248" y="652" width="140" height="148" rx="12" fill="#FFFFFF" stroke="#787680" stroke-width="1"/>
+  <rect x="260" y="668" width="100" height="24" rx="12" fill="#F0ECF6"/>
+  <text x="310" y="683.8" font-family="Roboto, Noto Sans, sans-serif" font-size="12" font-weight="500" fill="#47464F" text-anchor="middle">Coming soon</text>
+  <text x="260" y="716" font-family="Roboto, Noto Sans, sans-serif" font-size="16" font-weight="500" fill="#1C1B20" text-anchor="start">Gas tests</text>
+  <text x="16" y="840" font-family="Roboto, Noto Sans, sans-serif" font-size="22" font-weight="400" fill="#1C1B20" text-anchor="start">Read</text>
+  <rect x="16" y="868" width="328" height="72" rx="12" fill="#FFFFFF" stroke="#787680" stroke-width="1"/>
+  <text x="32" y="896" font-family="Roboto, Noto Sans, sans-serif" font-size="16" font-weight="500" fill="#1C1B20" text-anchor="start">Before you start</text>
+  <text x="32" y="920" font-family="Roboto, Noto Sans, sans-serif" font-size="12" font-weight="500" fill="#5B4FC4" text-anchor="start">Safety read · TBD_TEACHER_SAFETY</text>
+  <rect x="16" y="952" width="328" height="64" rx="12" fill="#FFFFFF" stroke="#787680" stroke-width="1"/>
+  <text x="32" y="980" font-family="Roboto, Noto Sans, sans-serif" font-size="16" font-weight="500" fill="#1C1B20" text-anchor="start">What rate of reaction means</text>
+  <text x="32" y="1002" font-family="Roboto, Noto Sans, sans-serif" font-size="12" font-weight="500" fill="#5B4FC4" text-anchor="start">Short theory · TBD_TEACHER_DEFINITION</text>
+  <text x="16" y="1044" font-family="Roboto, Noto Sans, sans-serif" font-size="16" font-weight="500" fill="#1C1B20" text-anchor="start">This week</text>
+  <rect x="16" y="1064" width="40" height="40" rx="20" fill="#FFFFFF" stroke="#787680" stroke-width="1"/>
+  <text x="36" y="1088.5" font-family="Roboto, Noto Sans, sans-serif" font-size="14" font-weight="500" fill="#1C1B20" text-anchor="middle">M</text>
+  <rect x="64" y="1064" width="40" height="40" rx="20" fill="#FFFFFF" stroke="#787680" stroke-width="1"/>
+  <text x="84" y="1088.5" font-family="Roboto, Noto Sans, sans-serif" font-size="14" font-weight="500" fill="#1C1B20" text-anchor="middle">T</text>
+  <rect x="112" y="1064" width="40" height="40" rx="20" fill="#5B4FC4"/>
+  <text x="132" y="1088.5" font-family="Roboto, Noto Sans, sans-serif" font-size="14" font-weight="500" fill="#FFFFFF" text-anchor="middle">W</text>
+  <rect x="160" y="1064" width="40" height="40" rx="20" fill="#FFFFFF" stroke="#787680" stroke-width="1"/>
+  <text x="180" y="1088.5" font-family="Roboto, Noto Sans, sans-serif" font-size="14" font-weight="500" fill="#1C1B20" text-anchor="middle">T</text>
+  <rect x="208" y="1064" width="40" height="40" rx="20" fill="#FFFFFF" stroke="#787680" stroke-width="1"/>
+  <text x="228" y="1088.5" font-family="Roboto, Noto Sans, sans-serif" font-size="14" font-weight="500" fill="#1C1B20" text-anchor="middle">F</text>
+  <rect x="256" y="1064" width="40" height="40" rx="20" fill="#FFFFFF" stroke="#787680" stroke-width="1"/>
+  <text x="276" y="1088.5" font-family="Roboto, Noto Sans, sans-serif" font-size="14" font-weight="500" fill="#1C1B20" text-anchor="middle">S</text>
+  <rect x="304" y="1064" width="40" height="40" rx="20" fill="#FFFFFF" stroke="#787680" stroke-width="1"/>
+  <text x="324" y="1088.5" font-family="Roboto, Noto Sans, sans-serif" font-size="14" font-weight="500" fill="#1C1B20" text-anchor="middle">S</text>
+  <rect x="0" y="1140" width="360" height="80" rx="0" fill="#F0ECF6"/>
+  <rect x="22" y="1150" width="60" height="32" rx="16" fill="#FFDDB8"/>
+  <text x="52" y="1170" font-family="Roboto, Noto Sans, sans-serif" font-size="12" font-weight="500" fill="#1C1B20" text-anchor="middle">Home</text>
+  <text x="140" y="1170" font-family="Roboto, Noto Sans, sans-serif" font-size="12" font-weight="500" fill="#47464F" text-anchor="middle">Practicals</text>
+  <text x="228" y="1170" font-family="Roboto, Noto Sans, sans-serif" font-size="12" font-weight="500" fill="#47464F" text-anchor="middle">Read</text>
+  <text x="316" y="1170" font-family="Roboto, Noto Sans, sans-serif" font-size="12" font-weight="500" fill="#47464F" text-anchor="middle">You</text>
+</svg>

@@ -2,31 +2,31 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="360" height="740" viewBox="0 0 360 740" role="img" xml:lang="si">
   <title>Factor picker in Sinhala, 360 px</title>
   <desc>Same hub with guide Sinhala factor names to prove wrapping. Status words and chrome remain English because those translations are TBD_LANGUAGE and are not invented here.</desc>
-  <rect width="360" height="740" fill="#F4F1EA"/>
-  <rect x="8" y="10" width="72" height="44" rx="10" fill="#FFFFFF" stroke="#5E6A7A" stroke-width="1.5"/>
-  <text x="44" y="37.1" font-family="Noto Sans Sinhala, Noto Sans, sans-serif" font-size="16" font-weight="700" fill="#142033" text-anchor="middle">Back</text>
-  <text x="152" y="37.1" font-family="Noto Sans Sinhala, Noto Sans, sans-serif" font-size="16" font-weight="700" fill="#3A4658" text-anchor="middle">0 of 4</text>
-  <rect x="224" y="10" width="128" height="44" rx="10" fill="#FFFFFF" stroke="#5E6A7A" stroke-width="1.5"/>
-  <text x="288" y="37.1" font-family="Noto Sans Sinhala, Noto Sans, sans-serif" font-size="16" font-weight="700" fill="#142033" text-anchor="middle">සිංහල</text>
-  <rect x="16" y="62" width="328" height="8" rx="4" fill="#E7E2D8"/>
-  <text x="16" y="108" font-family="Noto Sans Sinhala, Noto Sans, sans-serif" font-size="22" font-weight="700" fill="#142033" text-anchor="start">ප්‍රතික්‍රියා වේගය</text>
-  <text x="16" y="142" font-family="Noto Sans Sinhala, Noto Sans, sans-serif" font-size="14" font-weight="700" fill="#8A3B00" text-anchor="start">TBD_LANGUAGE · choose a factor</text>
-  <rect x="16" y="158" width="328" height="120" rx="12" fill="#FFFFFF" stroke="#5E6A7A" stroke-width="1.5"/>
-  <circle cx="40" cy="188" r="9" fill="none" stroke="#142033" stroke-width="2"/>
-  <text y="194" font-family="Noto Sans Sinhala, Noto Sans, sans-serif" font-size="18" font-weight="700" fill="#142033" text-anchor="start"><tspan x="64" dy="0">පෘෂ්ඨිය වර්ග ඵලය /</tspan><tspan x="64" dy="36">භෞතික ස්වභාවය</tspan></text>
-  <text x="64" y="262" font-family="Noto Sans Sinhala, Noto Sans, sans-serif" font-size="14" font-weight="700" fill="#8A3B00" text-anchor="start">Not started · TBD_LANGUAGE</text>
-  <rect x="16" y="286" width="328" height="88" rx="12" fill="#FFFFFF" stroke="#5E6A7A" stroke-width="1.5"/>
-  <circle cx="40" cy="316" r="9" fill="none" stroke="#142033" stroke-width="2"/>
-  <text y="322" font-family="Noto Sans Sinhala, Noto Sans, sans-serif" font-size="18" font-weight="700" fill="#142033" text-anchor="start"><tspan x="64" dy="0">උෂ්ණත්වය</tspan></text>
-  <text x="64" y="358" font-family="Noto Sans Sinhala, Noto Sans, sans-serif" font-size="14" font-weight="700" fill="#8A3B00" text-anchor="start">Not started · TBD_LANGUAGE</text>
-  <rect x="16" y="382" width="328" height="112" rx="12" fill="#FFFFFF" stroke="#5E6A7A" stroke-width="1.5"/>
-  <circle cx="40" cy="412" r="9" fill="none" stroke="#142033" stroke-width="2"/>
-  <text y="418" font-family="Noto Sans Sinhala, Noto Sans, sans-serif" font-size="18" font-weight="700" fill="#142033" text-anchor="start"><tspan x="64" dy="0">සාන්ද්‍රණය /</tspan><tspan x="64" dy="36">පීඩනය</tspan></text>
-  <text x="64" y="478" font-family="Noto Sans Sinhala, Noto Sans, sans-serif" font-size="14" font-weight="700" fill="#8A3B00" text-anchor="start">Not started · TBD_LANGUAGE</text>
-  <rect x="16" y="502" width="328" height="88" rx="12" fill="#FFFFFF" stroke="#5E6A7A" stroke-width="1.5"/>
-  <circle cx="40" cy="532" r="9" fill="none" stroke="#142033" stroke-width="2"/>
-  <text y="538" font-family="Noto Sans Sinhala, Noto Sans, sans-serif" font-size="18" font-weight="700" fill="#142033" text-anchor="start"><tspan x="64" dy="0">උත්ප්‍රේරක</tspan></text>
-  <text x="64" y="574" font-family="Noto Sans Sinhala, Noto Sans, sans-serif" font-size="14" font-weight="700" fill="#8A3B00" text-anchor="start">Not started · TBD_LANGUAGE</text>
-  <rect x="16" y="604" width="328" height="48" rx="12" fill="#FFFFFF" stroke="#5E6A7A" stroke-width="1.5"/>
-  <text x="180" y="633.1" font-family="Noto Sans Sinhala, Noto Sans, sans-serif" font-size="16" font-weight="700" fill="#0C447C" text-anchor="middle">Before you start</text>
+  <rect width="360" height="740" fill="#FCF8FF"/>
+  <path d="M30 26 L22 32 L30 38" fill="none" stroke="#1C1B20" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="4" y="8" width="48" height="48" rx="24" fill="none"/>
+  <text x="60" y="37.1" font-family="Noto Sans Sinhala, Noto Sans, sans-serif" font-size="16" font-weight="500" fill="#1C1B20" text-anchor="start">0 of 4</text>
+  <rect x="228" y="12" width="124" height="40" rx="20" fill="#FFFFFF" stroke="#787680" stroke-width="1"/>
+  <text x="290" y="36.5" font-family="Noto Sans Sinhala, Noto Sans, sans-serif" font-size="14" font-weight="500" fill="#1C1B20" text-anchor="middle">සිංහල</text>
+  <rect x="0" y="64" width="360" height="4" rx="0" fill="#EAE6F1"/>
+  <text x="16" y="108" font-family="Noto Sans Sinhala, Noto Sans, sans-serif" font-size="22" font-weight="500" fill="#1C1B20" text-anchor="start">ප්‍රතික්‍රියා වේගය</text>
+  <text x="16" y="142" font-family="Noto Sans Sinhala, Noto Sans, sans-serif" font-size="14" font-weight="500" fill="#5B4FC4" text-anchor="start">TBD_LANGUAGE · choose a factor</text>
+  <rect x="16" y="158" width="328" height="120" rx="12" fill="#FFFFFF" stroke="#787680" stroke-width="1.5"/>
+  <circle cx="40" cy="188" r="9" fill="none" stroke="#1C1B20" stroke-width="2"/>
+  <text y="194" font-family="Noto Sans Sinhala, Noto Sans, sans-serif" font-size="18" font-weight="500" fill="#1C1B20" text-anchor="start"><tspan x="64" dy="0">පෘෂ්ඨිය වර්ග ඵලය /</tspan><tspan x="64" dy="36">භෞතික ස්වභාවය</tspan></text>
+  <text x="64" y="262" font-family="Noto Sans Sinhala, Noto Sans, sans-serif" font-size="14" font-weight="500" fill="#5B4FC4" text-anchor="start">Not started · TBD_LANGUAGE</text>
+  <rect x="16" y="286" width="328" height="88" rx="12" fill="#FFFFFF" stroke="#787680" stroke-width="1.5"/>
+  <circle cx="40" cy="316" r="9" fill="none" stroke="#1C1B20" stroke-width="2"/>
+  <text y="322" font-family="Noto Sans Sinhala, Noto Sans, sans-serif" font-size="18" font-weight="500" fill="#1C1B20" text-anchor="start"><tspan x="64" dy="0">උෂ්ණත්වය</tspan></text>
+  <text x="64" y="358" font-family="Noto Sans Sinhala, Noto Sans, sans-serif" font-size="14" font-weight="500" fill="#5B4FC4" text-anchor="start">Not started · TBD_LANGUAGE</text>
+  <rect x="16" y="382" width="328" height="112" rx="12" fill="#FFFFFF" stroke="#787680" stroke-width="1.5"/>
+  <circle cx="40" cy="412" r="9" fill="none" stroke="#1C1B20" stroke-width="2"/>
+  <text y="418" font-family="Noto Sans Sinhala, Noto Sans, sans-serif" font-size="18" font-weight="500" fill="#1C1B20" text-anchor="start"><tspan x="64" dy="0">සාන්ද්‍රණය /</tspan><tspan x="64" dy="36">පීඩනය</tspan></text>
+  <text x="64" y="478" font-family="Noto Sans Sinhala, Noto Sans, sans-serif" font-size="14" font-weight="500" fill="#5B4FC4" text-anchor="start">Not started · TBD_LANGUAGE</text>
+  <rect x="16" y="502" width="328" height="88" rx="12" fill="#FFFFFF" stroke="#787680" stroke-width="1.5"/>
+  <circle cx="40" cy="532" r="9" fill="none" stroke="#1C1B20" stroke-width="2"/>
+  <text y="538" font-family="Noto Sans Sinhala, Noto Sans, sans-serif" font-size="18" font-weight="500" fill="#1C1B20" text-anchor="start"><tspan x="64" dy="0">උත්ප්‍රේරක</tspan></text>
+  <text x="64" y="574" font-family="Noto Sans Sinhala, Noto Sans, sans-serif" font-size="14" font-weight="500" fill="#5B4FC4" text-anchor="start">Not started · TBD_LANGUAGE</text>
+  <rect x="16" y="604" width="328" height="48" rx="12" fill="#FFFFFF" stroke="#787680" stroke-width="1.5"/>
+  <text x="180" y="633.1" font-family="Noto Sans Sinhala, Noto Sans, sans-serif" font-size="16" font-weight="500" fill="#5B4FC4" text-anchor="middle">Before you start</text>
 </svg>
