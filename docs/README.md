@@ -1,6 +1,6 @@
 # STEMLink documentation
 
-Planning and requirements for the STEMLink virtual chemistry lab. Product application code is not in this repository yet.
+Planning, deployment, and requirements for the STEMLink virtual chemistry lab. The repository also contains the minimal app shell.
 
 ## Index
 
@@ -8,8 +8,8 @@ Planning and requirements for the STEMLink virtual chemistry lab. Product applic
 |------|--------|---------|
 | Requirements | [requirements/](requirements/) | Experiment specs and CEO-approved pilot scope |
 | Architecture | [architecture/](architecture/) | MVP architecture, stack, roadmap, and risks |
-| Design | [design/](design/) | Colour and type tokens, and the rate-of-reaction lesson flow |
-| Testing | [testing/](testing/) | Test strategy placeholders (framework TBD when stack exists) |
+| Deployment | [deployment.md](deployment.md) | GitHub Pages workflow, live URL, and rollback |
+| Testing | [testing/](testing/) | Test strategy placeholders (framework not wired up yet) |
 
 ## Policies
 

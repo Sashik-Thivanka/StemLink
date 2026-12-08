@@ -22,6 +22,8 @@ node_modules/
 dist/
 build/
 .cache/
+.vite/
+*.tsbuildinfo
 coverage/
 *.log
 npm-debug.log*
