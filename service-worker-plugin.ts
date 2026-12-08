@@ -31,7 +31,7 @@ export function stemlinkServiceWorker(): Plugin {
       publicDir = resolve(config.publicDir);
       base = config.base.endsWith('/') ? config.base : `${config.base}/`;
     },
-    closeBundle() {
+    writeBundle() {
       const urls = collectUrls(outDir, publicDir, base);
       if (!urls.includes(`${base}index.html`)) {
         throw new Error('Service worker precache is missing index.html.');
