@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="240" viewBox="0 0 320 240" role="img" data-state="hydrating">
+  <title>Copper sulfate hydration, four states</title>
+  <desc>Decorative colour change for the hydration demo. Set data-state to dehydrated, adding-water, hydrating, or hydrated. Formula and water count are not shown. Reduced motion removes the transitions.</desc>
+  <style>
+    .bed { transition: fill 0.45s ease; fill: #F5F5F5; }
+    .b2 { transition-delay: 0.08s; }
+    .b3 { transition-delay: 0.16s; }
+    .b4 { transition-delay: 0.24s; }
+    .xtal { transform-box: fill-box; transform-origin: center; transform: scale(0.4); opacity: 0; transition: transform 0.5s ease, opacity 0.5s ease; }
+    .x2 { transition-delay: 0.12s; }
+    .x3 { transition-delay: 0.22s; }
+    svg[data-state="dehydrated"] .bed { fill: #F5F5F5; }
+    svg[data-state="adding-water"] .bed { fill: #DDF2F1; }
+    svg[data-state="hydrating"] .b1 { fill: #9FDEDB; }
+    svg[data-state="hydrating"] .b2 { fill: #4CC9C4; }
+    svg[data-state="hydrating"] .b3 { fill: #4CC9C4; }
+    svg[data-state="hydrating"] .b4 { fill: #0ABAB5; }
+    svg[data-state="hydrated"] .bed { fill: #0ABAB5; }
+    svg[data-state="hydrating"] .xtal,
+    svg[data-state="hydrated"] .xtal { opacity: 1; transform: scale(1); }
+    @media (prefers-reduced-motion: reduce) {
+      .bed, .xtal { transition: none; }
+    }
+  </style>
+  <ellipse cx="150" cy="132" rx="108" ry="70" fill="#E4DFFF"/>
+  <path d="M118 58 h52 v36 l28 62 q6 14 -10 20 h-88 q-16 -6 -10 -20 l28 -62 z" fill="#FFFFFF" stroke="#1C1B20" stroke-width="3" stroke-linejoin="round"/>
+  <rect class="bed b1" x="126" y="128" width="68" height="10" rx="2"/>
+  <rect class="bed b2" x="122" y="138" width="76" height="10" rx="2"/>
+  <rect class="bed b3" x="118" y="148" width="84" height="10" rx="2"/>
+  <rect class="bed b4" x="116" y="158" width="88" height="12" rx="3"/>
+  <path class="xtal" d="M146 118 l8 10 -8 10 -8 -10 z" fill="#FFFFFF" stroke="#1C1B20" stroke-width="2"/>
+  <path class="xtal x2" d="M168 112 l7 9 -7 9 -7 -9 z" fill="#FFDDB8" stroke="#1C1B20" stroke-width="2"/>
+  <path class="xtal x3" d="M158 104 l6 8 -6 8 -6 -8 z" fill="#FFD8EC" stroke="#1C1B20" stroke-width="2"/>
+  <path d="M210 70 q16 8 8 22" fill="none" stroke="#5B4FC4" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="222" cy="96" r="4" fill="#5B4FC4"/>
+  <text x="16" y="214" fill="#1C1B20" font-family="Roboto, Noto Sans, sans-serif" font-size="13">State is named in text. Formula TBD_TEACHER.</text>
+</svg>

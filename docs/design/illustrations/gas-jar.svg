@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="220" viewBox="0 0 320 220" role="img" aria-hidden="true">
+  <title>Gas jar over a trough</title>
+  <desc>Original flat illustration for gas preparation. Bubbles are circles. No formula and no collection method is stated.</desc>
+  <ellipse cx="160" cy="150" rx="120" ry="48" fill="#E4DFFF"/>
+  <path d="M70 150 h180 v16 q0 18 -90 18 q-90 0 -90 -18 z" fill="#FFFFFF" stroke="#1C1B20" stroke-width="3"/>
+  <path d="M78 150 h164" stroke="#5B4FC4" stroke-width="6" stroke-linecap="round"/>
+  <path d="M132 48 h56 v102 h-56 z" fill="#FFFFFF" stroke="#1C1B20" stroke-width="3"/>
+  <path d="M140 78 h40" stroke="#FFD8EC" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="152" cy="108" r="5" fill="#FFDDB8" stroke="#1C1B20" stroke-width="2"/>
+  <circle cx="168" cy="96" r="4" fill="#E4DFFF" stroke="#1C1B20" stroke-width="2"/>
+  <circle cx="160" cy="124" r="3" fill="#5B4FC4"/>
+  <path d="M160 150 v18" stroke="#1C1B20" stroke-width="3" stroke-linecap="round"/>
+  <rect x="214" y="64" width="64" height="40" rx="12" fill="#FFDDB8" stroke="#1C1B20" stroke-width="2"/>
+  <path d="M228 84 h36" stroke="#1C1B20" stroke-width="3" stroke-linecap="round"/>
+</svg>

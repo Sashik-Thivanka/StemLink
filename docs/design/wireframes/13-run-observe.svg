@@ -2,31 +2,30 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="360" height="740" viewBox="0 0 360 740" role="img" xml:lang="en">
   <title>Run and observe, 360 px</title>
   <desc>One run in progress. Timer shows 0:00 because no reference time exists. Observation, end point, and colours are tokens. Record result becomes the primary only at the end point; here it is inactive. Reduced motion uses the same text states with no particles.</desc>
-  <rect width="360" height="740" fill="#F4F1EA"/>
-  <rect x="8" y="10" width="72" height="44" rx="10" fill="#FFFFFF" stroke="#5E6A7A" stroke-width="1.5"/>
-  <text x="44" y="37.1" font-family="Noto Sans, sans-serif" font-size="16" font-weight="700" fill="#142033" text-anchor="middle">Back</text>
-  <rect x="88" y="10" width="128" height="44" rx="10" fill="#FFFFFF" stroke="#5E6A7A" stroke-width="1.5"/>
-  <text x="152" y="37.1" font-family="Noto Sans, sans-serif" font-size="16" font-weight="700" fill="#142033" text-anchor="middle">4 of 7</text>
-  <rect x="224" y="10" width="128" height="44" rx="10" fill="#FFFFFF" stroke="#5E6A7A" stroke-width="1.5"/>
-  <text x="288" y="37.1" font-family="Noto Sans, sans-serif" font-size="16" font-weight="700" fill="#142033" text-anchor="middle">English</text>
-  <rect x="16" y="62" width="328" height="8" rx="4" fill="#E7E2D8"/>
-  <rect x="16" y="62" width="187" height="8" rx="4" fill="#0C447C"/>
-  <text x="16" y="104" font-family="Noto Sans, sans-serif" font-size="16" font-weight="700" fill="#3A4658" text-anchor="start">Surface area · form 1</text>
-  <text x="16" y="140" font-family="Noto Sans, sans-serif" font-size="22" font-weight="700" fill="#142033" text-anchor="start">Watch this run</text>
-  <rect x="16" y="164" width="328" height="64" rx="12" fill="#E7F0FA" stroke="#0C447C" stroke-width="2"/>
-  <circle cx="44" cy="196" r="10" fill="none" stroke="#0C447C" stroke-width="2"/>
-  <path d="M41 191 l8 5 l-8 5 Z" fill="#0C447C"/>
-  <text x="68" y="201.8" font-family="Noto Sans, sans-serif" font-size="18" font-weight="700" fill="#0C447C" text-anchor="start">Running</text>
-  <text x="300" y="201.8" font-family="Noto Sans, sans-serif" font-size="22" font-weight="700" fill="#142033" text-anchor="end">0:00</text>
-  <rect x="16" y="244" width="328" height="150" rx="12" fill="#FFFFFF" stroke="#5E6A7A" stroke-width="1.5"/>
-  <path d="M148 268 h64 v48 q0 14 -32 14 q-32 0 -32 -14 z" fill="#E7E2D8" stroke="#142033" stroke-width="2"/>
-  <path d="M140 268 h80" fill="none" stroke="#142033" stroke-width="2" stroke-linecap="round"/>
-  <text x="180" y="360" font-family="Noto Sans, sans-serif" font-size="14" font-weight="400" fill="#3A4658" text-anchor="middle">No colour drawn</text>
-  <text x="180" y="380" font-family="Noto Sans, sans-serif" font-size="14" font-weight="700" fill="#8A3B00" text-anchor="middle">TBD_TEACHER_COLOURS</text>
-  <rect x="16" y="410" width="328" height="120" rx="12" fill="#FFF4DE" stroke="#8A3B00" stroke-width="1.5" stroke-dasharray="7 5"/>
-  <text x="30" y="432" font-family="Noto Sans, sans-serif" font-size="14" font-weight="700" fill="#8A3B00" text-anchor="start">TBD_TEACHER_ENDPOINT</text>
-  <text y="458" font-family="Noto Sans, sans-serif" font-size="16" font-weight="400" fill="#6A3B00" text-anchor="start"><tspan x="30" dy="0">End point is unnamed.</tspan><tspan x="30" dy="24">Measurement: TBD_TEACHER_MEASURE</tspan></text>
-  <text x="16" y="556" font-family="Noto Sans, sans-serif" font-size="16" font-weight="400" fill="#3A4658" text-anchor="start">Record result waits for the end point.</text>
-  <rect x="16" y="668" width="328" height="56" rx="12" fill="#E7E2D8" stroke="#5E6A7A" stroke-width="1.5"/>
-  <text x="180" y="701.8" font-family="Noto Sans, sans-serif" font-size="18" font-weight="700" fill="#3A4658" text-anchor="middle">Record result</text>
+  <rect width="360" height="740" fill="#FCF8FF"/>
+  <path d="M30 26 L22 32 L30 38" fill="none" stroke="#1C1B20" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="4" y="8" width="48" height="48" rx="24" fill="none"/>
+  <text x="60" y="37.1" font-family="Roboto, Noto Sans, sans-serif" font-size="16" font-weight="500" fill="#1C1B20" text-anchor="start">4 of 7</text>
+  <rect x="228" y="12" width="124" height="40" rx="20" fill="#FFFFFF" stroke="#787680" stroke-width="1"/>
+  <text x="290" y="36.5" font-family="Roboto, Noto Sans, sans-serif" font-size="14" font-weight="500" fill="#1C1B20" text-anchor="middle">English</text>
+  <rect x="0" y="64" width="360" height="4" rx="0" fill="#EAE6F1"/>
+  <rect x="0" y="64" width="206" height="4" rx="0" fill="#5B4FC4"/>
+  <text x="16" y="104" font-family="Roboto, Noto Sans, sans-serif" font-size="16" font-weight="500" fill="#47464F" text-anchor="start">Surface area · form 1</text>
+  <text x="16" y="140" font-family="Roboto, Noto Sans, sans-serif" font-size="22" font-weight="500" fill="#1C1B20" text-anchor="start">Watch this run</text>
+  <rect x="16" y="164" width="328" height="64" rx="12" fill="#E4DFFF" stroke="#5B4FC4" stroke-width="2"/>
+  <circle cx="44" cy="196" r="10" fill="none" stroke="#5B4FC4" stroke-width="2"/>
+  <path d="M41 191 l8 5 l-8 5 Z" fill="#5B4FC4"/>
+  <text x="68" y="201.8" font-family="Roboto, Noto Sans, sans-serif" font-size="18" font-weight="500" fill="#5B4FC4" text-anchor="start">Running</text>
+  <text x="300" y="201.8" font-family="Roboto, Noto Sans, sans-serif" font-size="22" font-weight="500" fill="#1C1B20" text-anchor="end">0:00</text>
+  <rect x="16" y="244" width="328" height="150" rx="12" fill="#FFFFFF" stroke="#787680" stroke-width="1.5"/>
+  <path d="M148 268 h64 v48 q0 14 -32 14 q-32 0 -32 -14 z" fill="#F0ECF6" stroke="#1C1B20" stroke-width="2"/>
+  <path d="M140 268 h80" fill="none" stroke="#1C1B20" stroke-width="2" stroke-linecap="round"/>
+  <text x="180" y="360" font-family="Roboto, Noto Sans, sans-serif" font-size="14" font-weight="400" fill="#47464F" text-anchor="middle">No colour drawn</text>
+  <text x="180" y="380" font-family="Roboto, Noto Sans, sans-serif" font-size="14" font-weight="500" fill="#5B4FC4" text-anchor="middle">TBD_TEACHER_COLOURS</text>
+  <rect x="16" y="410" width="328" height="120" rx="12" fill="#FFDDB8" stroke="#5B4FC4" stroke-width="1.5" stroke-dasharray="7 5"/>
+  <text x="30" y="432" font-family="Roboto, Noto Sans, sans-serif" font-size="14" font-weight="500" fill="#5B4FC4" text-anchor="start">TBD_TEACHER_ENDPOINT</text>
+  <text y="458" font-family="Roboto, Noto Sans, sans-serif" font-size="16" font-weight="400" fill="#1C1B20" text-anchor="start"><tspan x="30" dy="0">End point is unnamed.</tspan><tspan x="30" dy="24">Measurement: TBD_TEACHER_MEASURE</tspan></text>
+  <text x="16" y="556" font-family="Roboto, Noto Sans, sans-serif" font-size="16" font-weight="400" fill="#47464F" text-anchor="start">Record result waits for the end point.</text>
+  <rect x="16" y="676" width="328" height="48" rx="24" fill="#EAE6F1"/>
+  <text x="180" y="704.5" font-family="Roboto, Noto Sans, sans-serif" font-size="14" font-weight="500" fill="#47464F" text-anchor="middle">Record result</text>
 </svg>

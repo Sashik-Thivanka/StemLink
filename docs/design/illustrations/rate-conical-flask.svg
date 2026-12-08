@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="220" viewBox="0 0 320 220" role="img" aria-hidden="true">
+  <title>Conical flask and a timer card</title>
+  <desc>Original flat illustration for rate of reaction. The timer face has no measured time. Palette fills are not chemical colours.</desc>
+  <ellipse cx="150" cy="120" rx="120" ry="74" fill="#E4DFFF"/>
+  <path d="M132 46 h36 v28 l38 78 q4 12 -8 18 h-96 q-12 -6 -8 -18 l38 -78 z" fill="#FFFFFF" stroke="#1C1B20" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M118 132 h64" fill="none" stroke="#5B4FC4" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="236" cy="78" r="28" fill="#FFFFFF" stroke="#1C1B20" stroke-width="3"/>
+  <path d="M236 78 l0 -12" fill="none" stroke="#5B4FC4" stroke-width="3" stroke-linecap="round"/>
+  <path d="M236 78 l8 6" fill="none" stroke="#1C1B20" stroke-width="3" stroke-linecap="round"/>
+  <rect x="196" y="118" width="92" height="48" rx="12" fill="#FFDDB8" stroke="#1C1B20" stroke-width="2"/>
+  <path d="M214 142 h56" fill="none" stroke="#1C1B20" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="78" cy="64" r="8" fill="#FFD8EC"/>
+  <path d="M64 168 l5 6 11 -12" fill="none" stroke="#5B4FC4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

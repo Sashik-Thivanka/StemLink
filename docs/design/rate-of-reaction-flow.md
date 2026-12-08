@@ -2,11 +2,11 @@
 
 **Status:** Design proposal for review. Not released content. No chemistry value in this flow is final.
 **Owner:** PIXEL. Drawn from [spec-rate-of-reaction.md](../requirements/spec-rate-of-reaction.md) (v0.1, pending teacher review) and from [design foundations](design-foundations.md).
-**Date:** 7 December 2026.
+**Date:** 8 December 2026. Visual language is Material 3, from the LearnLoop reference.
 
-The practical is a lesson, one task per screen, on a 360 px-wide phone. Big targets, a visible step count, and one filled button. It is not a dense bench with every control on one page. OLabs is a content benchmark only. None of its layout, copy, or assets are used.
+The practical is a lesson, one task per screen, on a 360 px-wide phone. Big targets, a visible step count, and one filled button. Feedback appears on that same screen. OLabs is a content benchmark only. None of its layout, copy, or assets are used.
 
-Wireframes are SVG files at 360 × 740 CSS pixels in [wireframes/](wireframes/). They show the first viewport at 100% English text (or Sinhala, where noted). Dashed amber boxes are unsigned slots. The words inside them are for reviewers. Students will see the signed-off sentence, not the token name. The filled button is drawn at the bottom of that viewport. In the product it is the last item in the column and scrolls with the content, so it does not cover the task at 200% text. See foundations.
+Wireframes are SVG files at 360 CSS pixels wide in [wireframes/](wireframes/), restyled to the Material 3 roles. Dashed peach boxes are unsigned slots. The words inside them are for reviewers. Students will see the signed-off sentence, not the token name. The filled button is drawn at the bottom of that viewport. In the product it is the last item in the column and scrolls with the content, so it does not cover the task at 200% text. See foundations.
 
 ## Lesson shape
 
@@ -36,11 +36,11 @@ Guided mode is this path. Free play is not a second, denser screen. Inside a fac
 
 ## Chrome on every lesson screen
 
-Left to right:
+Material 3 small top app bar, 64 px. The home navigation bar is hidden so the filled button stays the only primary action.
 
-1. **Back.** On the open screen, Back returns to the experiment list (the app shell owns that list). On later screens, Back returns to the previous step and does not discard the table.
-2. **Step fraction**, for example “4 of 7”. It is a button. The accessible name is “Step 4 of 7, open steps”. The bar under the header repeats the fraction and is not the only cue.
-3. **Language**, labelled with the current language’s own name: English, සිංහල, or தமிழ். Opens the language screen. The table, the graph, and written answers stay (spec: language can change mid-activity).
+1. **Back.** A 48 px icon button. On the open screen, Back returns to Home (the app shell owns that list). On later screens, Back returns to the previous step and does not discard the table.
+2. **Step fraction**, for example “4 of 7”. It is a button. The accessible name is “Step 4 of 7, open steps”. A 4 px linear progress track under the bar repeats the fraction and is not the only cue.
+3. **Language**, an outlined chip labelled with the current language’s own name: English, සිංහල, or தமிழ். Opens the language screen. The table, the graph, and written answers stay (spec: language can change mid-activity).
 
 The hub shows “0 of 4” as text, not a button. There is no filled button on the hub, the language screen, or the step list. The rows are the actions.
 
@@ -73,7 +73,9 @@ Keyboard order is Back, step fraction, Language, the task from top to bottom, th
 | Hub, Sinhala | Same hub, guide names wrapping | None | [05-factor-picker-sinhala.svg](wireframes/05-factor-picker-sinhala.svg) |
 | Safety | Read the cautions | I have read this | [06-safety.svg](wireframes/06-safety.svg) |
 | Aim | Read the aim and what stays fixed | Set up the apparatus | [07-aim-controls.svg](wireframes/07-aim-controls.svg) |
-| Set up | Add each piece of apparatus | Continue | [08-setup.svg](wireframes/08-setup.svg) |
+| Set up | Drag or tap each piece into the vessel | Continue | [08-setup.svg](wireframes/08-setup.svg) |
+| Home, phone | Continue the practical, or open another | Start, on the hero | [22-home-mobile.svg](wireframes/22-home-mobile.svg) |
+| Home, wide | Same home with a navigation rail | Start, on the hero | [23-home-desktop.svg](wireframes/23-home-desktop.svg) |
 | Variable, surface area | Choose the form | Start, after a choice | [09-variable-surface-area.svg](wireframes/09-variable-surface-area.svg) |
 | Variable, temperature | Choose an approved temperature | Start, after a choice | [10-variable-temperature.svg](wireframes/10-variable-temperature.svg) |
 | Variable, concentration | Choose an approved concentration | Start, after a choice | [11-variable-concentration.svg](wireframes/11-variable-concentration.svg) |
@@ -162,11 +164,11 @@ Which reaction belongs to which factor is `TBD_TEACHER_PAIRINGS`. The spec’s p
 
 ## 7. Set up
 
-![Setup screen. A schematic vessel with no coloured liquid, and three rows: Solid, Acid, and Timer, each marked Added with a check and a pairing or measurement token.](wireframes/08-setup.svg)
+![Setup screen. A vessel, an Acid chip over it, and three rows. Solid and Timer say Added. Acid says Tap or Enter.](wireframes/08-setup.svg)
 
-The bench is a schematic we draw, not a copied figure. The vessel has no liquid colour, because `TBD_TEACHER_COLOURS` is unsigned. Each item is a row with a check and the word Added, or a hollow square and the word Add. Dragging onto the bench is optional. The row works with a tap, a keyboard, and a screen reader.
+The bench is a schematic we draw, not a copied figure. The vessel has no liquid colour, because `TBD_TEACHER_COLOURS` is unsigned. The student can drag the reagent chip onto the vessel. The same row is a button: tap it, or focus it and press Enter or Space. Arrow keys move between rows. The vessel is a button while a row is focused (“Add to vessel”). Nothing is drag-only.
 
-The wireframe shows the ready state, when every required item is added and Continue is the filled button. Until then, Continue stays in the tab order, inactive, and its name says which item is missing. See foundations for the inactive-button contrast.
+The wireframe shows Acid mid-drag, with Solid and Timer already added. Continue stays inactive until every required item is in, and its name says which item is missing.
 
 Setup is kept for the later conditions of the same factor. The student does not rebuild the bench to change the one variable.
 
@@ -281,7 +283,7 @@ One question per screen. The wireframe shows the spec’s first surface-area dra
 
 Choices, the accepted answer, how many questions (the spec’s draft is three to five), and any marks are `TBD_TEACHER_ITEMS`. Until that file names an accepted answer, Check answer stores the choice on the phone and does not say Correct or Try again. Guessing a key would invent the science.
 
-When an accepted answer exists, feedback is a check plus “Correct”, or a return arrow plus “Try again”, then the filled button becomes the next question. Colour is not the only cue. The score stays on the device (ROR-8). No percentage is shown before a marks scheme exists. The complete screen says so.
+When an accepted answer exists, feedback is immediate and stays on this screen: a check plus “Correct”, or a return arrow plus “Try again”, in the page and in a one-line snackbar. Then the filled button becomes the next question. Colour is not the only cue. Until an accepted answer exists, the snackbar says Saved and does not say Correct. The score stays on the device (ROR-8). No percentage is shown before a marks scheme exists. The complete screen says so.
 
 The catalyst questions do not ask for a mechanism. The spec’s catalyst item 3 says the guide does not require one.
 
@@ -364,10 +366,14 @@ Do not invent replacements. The full list and its meanings are in spec section 9
 
 `TBD_TEACHER_PAIRINGS`, `TBD_TEACHER_PRESSURE`, `TBD_TEACHER_CONC`, `TBD_TEACHER_TEMPS`, `TBD_TEACHER_AMOUNTS`, `TBD_TEACHER_MEASURE`, `TBD_TEACHER_ENDPOINT`, `TBD_TEACHER_TIMES`, `TBD_TEACHER_COLOURS`, `TBD_TEACHER_SAFETY`, `TBD_TEACHER_DEFINITION`, `TBD_TEACHER_EXAMPLES`, `TBD_TEACHER_ITEMS`, `TBD_TEACHER_CONTROLS`, `TBD_TEACHER_GRAPH`, `TBD_TEACHER_CAT` (the catalyst amount in spec section 4.4; section 9 also covers the mass of MnO2 under `TBD_TEACHER_AMOUNTS`), and `TBD_LANGUAGE`.
 
+## Hydration colour change
+
+[copper-sulfate-hydration.svg](illustrations/copper-sulfate-hydration.svg) is the animation pattern from the design direction: four stacked beds, fills `#F5F5F5` then `#DDF2F1` then `#9FDEDB` then `#4CC9C4` then `#0ABAB5`, and crystals that grow. The state attribute is `dehydrated`, `adding-water`, `hydrating`, or `hydrated`. Reduced motion skips the transition. The formula and the water count stay `TBD_TEACHER`. This file does not replace `TBD_TEACHER_COLOURS` on the rate-of-reaction run screen. Scene illustrations, original and `aria-hidden`, are in [illustrations/](illustrations/): student and glassware, conical flask with a timer, metal strips, gas jar.
+
 ## Not in this design
 
 - Application code, components, font files, routes, or a workflow.
-- A second layout for free play, a desktop bench, or a 3D apparatus.
+- A second layout for free play, a dense bench with every control visible, or a 3D apparatus.
 - A score, a grade, or a leaderboard.
 - Accounts, a class dashboard, video, or a runtime AI hint.
 - Copied OLabs or PhET artwork.
