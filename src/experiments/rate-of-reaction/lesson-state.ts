@@ -1,4 +1,5 @@
-import type { ProgressState } from '../../core/progress';
+import type { ObservationRow, ProgressState } from '../../core/progress';
+import { presetsForFactor } from './simulation-model';
 import { saveProgress } from '../../core/progress';
 import {
   FACTOR_STEPS,
@@ -35,8 +36,9 @@ export function factorStageIndex(step: FactorStepId): number {
   if (idx < 0) return 0;
   if (step === 'safety') return 1;
   if (step === 'aim') return 2;
-  if (step === 'hydration' || step === 'setup' || step === 'variable' || step === 'run' || step === 'record')
-    return 4;
+  if (step === 'hydration') return 3;
+  if (step === 'setup') return 3;
+  if (step === 'variable' || step === 'run' || step === 'record') return 4;
   if (step === 'graph') return 5;
   if (step === 'conclusion') return 6;
   if (step === 'check' || step === 'complete') return 7;
@@ -48,11 +50,11 @@ export function stepFraction(
   factor: FactorCode | null,
   safetyAcked: boolean,
 ): { current: number; total: number; label: string } {
-  if (INTRO_STEPS.includes(step as IntroStepId)) {
+  if (step === 'factor-hub') return { current: 0, total: 4, label: '0 of 4' };
+  if (step === 'open' || step === 'definition' || step === 'examples') {
     const i = introIndex(step as IntroStepId) + 1;
     return { current: i, total: 3, label: `${i} of 3` };
   }
-  if (step === 'factor-hub') return { current: 0, total: 4, label: '0 of 4' };
   if (!factor) return { current: 1, total: 7, label: '1 of 7' };
   const stage = factorStageIndex(step as FactorStepId);
   if (step === 'safety' && safetyAcked) {
@@ -214,16 +216,56 @@ export function hydrationLabel(index: number): HydrationState {
 }
 
 export function goToStep(state: ProgressState, step: LessonStepId): ProgressState {
+  const current = state.rateOfReaction.lessonStep;
+  if (current === step) return state;
   return {
     ...state,
     rateOfReaction: {
       ...state.rateOfReaction,
       lessonStep: step,
-      lastStep: state.rateOfReaction.lessonStep,
+      lastStep: current,
     },
   };
 }
 
+export function returnStepAfterLanguage(state: ProgressState): LessonStepId {
+  const last = state.rateOfReaction.lastStep;
+  if (last && last !== 'language') return last as LessonStepId;
+  return 'open';
+}
+
 export function persist(state: ProgressState): void {
   saveProgress(state);
+}
+
+export function observationsForFactor(state: ProgressState): ObservationRow[] {
+  const f = state.rateOfReaction.currentFactor;
+  if (!f) return [];
+  return state.rateOfReaction.observationsByFactor[f] ?? [];
+}
+
+export function pendingPresets(state: ProgressState): number {
+  const f = state.rateOfReaction.currentFactor;
+  if (!f) return 0;
+  const done = new Set(observationsForFactor(state).map((o) => o.conditionId));
+  return presetsForFactor(f).filter((p) => !done.has(p.id)).length;
+}
+
+export function recordObservation(state: ProgressState, row: ObservationRow): ProgressState {
+  const f = state.rateOfReaction.currentFactor;
+  if (!f) return state;
+  const prev = state.rateOfReaction.observationsByFactor[f] ?? [];
+  const without = prev.filter((r) => r.conditionId !== row.conditionId);
+  const nextList = [...without, row];
+  return {
+    ...state,
+    rateOfReaction: {
+      ...state.rateOfReaction,
+      observationsByFactor: {
+        ...state.rateOfReaction.observationsByFactor,
+        [f]: nextList,
+      },
+      tableRows: nextList.length,
+    },
+  };
 }

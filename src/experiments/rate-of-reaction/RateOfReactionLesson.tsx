@@ -1,7 +1,7 @@
-import { useEffect, useState } from 'preact/hooks';
+import { useEffect, useRef, useState } from 'preact/hooks';
 import { t, localeLabel, setLocale } from '../../core/i18n';
 import type { Locale } from '../../core/i18n/catalog';
-import { progress, saveProgress, type ProgressState } from '../../core/progress';
+import { progress, saveProgress, type ObservationRow, type ProgressState } from '../../core/progress';
 import { prefersReducedMotion } from '../../core/settings';
 import { HOME, navigate } from '../../route';
 import { IconBack, IconCheck, IconPlay } from '../../ui/icons';
@@ -12,21 +12,52 @@ import {
   addSetupItem,
   advanceHydration,
   advanceLesson,
+  goToStep,
   hydrationLabel,
+  observationsForFactor,
   openFactor,
+  pendingPresets,
+  recordObservation,
   retreatLesson,
+  returnStepAfterLanguage,
   setupComplete,
   stepFraction,
-  goToStep,
 } from './lesson-state';
-import type { FactorCode, LessonStepId } from './lesson-types';
+import { ObservationChart } from './ObservationChart';
+import { ReactionSimulation } from './ReactionSimulation';
+import {
+  ILLUSTRATIVE_NOTE,
+  measureKindForFactor,
+  presetsForFactor,
+  formatStopwatch,
+  type SimulationConfig,
+} from './simulation-model';
+import type { FactorCode, HydrationState, LessonStepId } from './lesson-types';
 import type { SetupItemId } from './lesson-types';
+
+const HYDRATION_LABEL_KEY: Record<HydrationState, 'ror.hydration.state.dehydrated' | 'ror.hydration.state.addingWater' | 'ror.hydration.state.hydrating' | 'ror.hydration.state.hydrated'> = {
+  dehydrated: 'ror.hydration.state.dehydrated',
+  'adding-water': 'ror.hydration.state.addingWater',
+  hydrating: 'ror.hydration.state.hydrating',
+  hydrated: 'ror.hydration.state.hydrated',
+};
 
 export function RateOfReactionLesson() {
   const [live, setLive] = useState('');
+  const lessonRef = useRef<HTMLDivElement>(null);
   const r = progress.value.rateOfReaction;
   const step = r.lessonStep as LessonStepId;
   const fraction = stepFraction(step, r.currentFactor, r.safetyAcked);
+
+  useEffect(() => {
+    const frame = requestAnimationFrame(() => {
+      const heading = lessonRef.current?.querySelector('h1');
+      if (!(heading instanceof HTMLElement)) return;
+      heading.tabIndex = -1;
+      heading.focus({ preventScroll: true });
+    });
+    return () => cancelAnimationFrame(frame);
+  }, [step]);
 
   const patch = (next: ProgressState) => {
     saveProgress(next);
@@ -42,7 +73,7 @@ export function RateOfReactionLesson() {
   };
 
   return (
-    <div class="lesson">
+    <div class="lesson" ref={lessonRef}>
       <LiveRegion message={live} />
       <header class="lesson-bar">
         <IconButton label={t('ror.back')} onClick={onBack}>
@@ -58,7 +89,9 @@ export function RateOfReactionLesson() {
         <Chip
           selected={false}
           class="lesson-lang-chip"
-          onClick={() => patch(goToStep(progress.value, 'language'))}
+          onClick={() => {
+            if (step !== 'language') patch(goToStep(progress.value, 'language'));
+          }}
         >
           {localeLabel()}
         </Chip>
@@ -102,9 +135,9 @@ function renderStep(step: LessonStepId, h: StepHandlers) {
     case 'variable':
       return <VariableStep patch={h.patch} onContinue={h.onContinue} />;
     case 'run':
-      return <RunStep setLive={h.setLive} onContinue={h.onContinue} />;
+      return <RunStep patch={h.patch} setLive={h.setLive} />;
     case 'record':
-      return <RecordStep onContinue={h.onContinue} />;
+      return <RecordStep patch={h.patch} onContinue={h.onContinue} />;
     case 'graph':
       return <GraphStep onContinue={h.onContinue} />;
     case 'conclusion':
@@ -265,7 +298,7 @@ function HydrationStep({ patch, onContinue }: { patch: (s: ProgressState) => voi
       <h1 class="title-large">{t('ror.hydration.title')}</h1>
       <p class="body-large">{t('ror.hydration.hint')}</p>
       <p class="body-medium" aria-live="polite">
-        State: {state}
+        {t('ror.hydration.stateLive', { label: t(HYDRATION_LABEL_KEY[state]) })}
       </p>
       <LabAsset equipmentId="copper-hydration" hydrationState={state} class="lesson-art hydration-demo" />
       <div class="hydration-controls">
@@ -280,7 +313,7 @@ function HydrationStep({ patch, onContinue }: { patch: (s: ProgressState) => voi
               })
             }
           >
-            {s}
+            {t(HYDRATION_LABEL_KEY[s])}
           </Button>
         ))}
       </div>
@@ -304,6 +337,7 @@ function SetupStep({
   const rows = applyAdded(rowsForFactor(factor), progress.value.rateOfReaction.setupItems);
   const complete = setupComplete(progress.value);
   const missing = firstMissing(rows);
+  const [benchDrop, setBenchDrop] = useState(false);
   const add = (id: SetupItemId) => {
     patch(addSetupItem(progress.value, id));
     setLive(t('ror.added'));
@@ -313,14 +347,21 @@ function SetupStep({
     <section class="lesson-panel">
       <h1 class="title-large">{t('ror.setup')}</h1>
       <div
-        class="bench"
-        onDragOver={(e) => e.preventDefault()}
+        class={['bench', benchDrop ? 'bench--drop-active' : ''].filter(Boolean).join(' ')}
+        onDragEnter={() => setBenchDrop(true)}
+        onDragLeave={() => setBenchDrop(false)}
+        onDragOver={(e) => {
+          e.preventDefault();
+          setBenchDrop(true);
+        }}
         onDrop={(e) => {
           e.preventDefault();
+          setBenchDrop(false);
           const id = e.dataTransfer?.getData('text/plain') as SetupItemId;
           if (id) add(id);
         }}
       >
+        {benchDrop && <p class="bench-drop-hint">{t('ror.setup.dropHint')}</p>}
         <LabAsset equipmentId="beaker" class="bench-vessel" />
       </div>
       <div class="dispense-list" role="list">
@@ -360,32 +401,56 @@ function SetupStep({
 }
 
 function VariableStep({ patch, onContinue }: { patch: (s: ProgressState) => void; onContinue: () => void }) {
-  const [choice, setChoice] = useState<string | null>(progress.value.rateOfReaction.selectedVariable);
-  const options = ['TBD_TEACHER_PAIRINGS · 1', 'TBD_TEACHER_PAIRINGS · 2', 'TBD_TEACHER_PAIRINGS · 3'];
+  const factor = progress.value.rateOfReaction.currentFactor ?? 'SA';
+  const presets = presetsForFactor(factor);
+  const done = new Set(observationsForFactor(progress.value).map((o) => o.conditionId));
+  const r = progress.value.rateOfReaction;
+  const initial =
+    presets.find((p) => p.id === r.activeConditionId) ??
+    presets.find((p) => !done.has(p.id)) ??
+    presets[0];
+  const [presetId, setPresetId] = useState(initial?.id ?? '');
+  const preset = presets.find((p) => p.id === presetId) ?? initial;
+
+  const applyPreset = (id: string) => {
+    setPresetId(id);
+  };
+
+  const commit = () => {
+    if (!preset) return;
+    patch({
+      ...progress.value,
+      rateOfReaction: {
+        ...progress.value.rateOfReaction,
+        activeConditionId: preset.id,
+        selectedVariable: preset.label,
+        simLevel: preset.level,
+        simCatalystOn: preset.catalystOn,
+      },
+    });
+    onContinue();
+  };
+
   return (
     <section class="lesson-panel">
-      <h1 class="title-large">Choose the variable</h1>
-      <div role="radiogroup" aria-label="Variable">
-        {options.map((opt) => (
+      <h1 class="title-large">{t('ror.variable.title')}</h1>
+      <p class="body-medium">{t('ror.run.illustrative')}</p>
+      <div role="radiogroup" aria-label={t('ror.variable.title')}>
+        {presets.map((opt) => (
           <button
-            key={opt}
+            key={opt.id}
             type="button"
             role="radio"
-            aria-checked={choice === opt}
-            class={['choice-row', choice === opt ? 'choice-row--on' : ''].join(' ')}
-            onClick={() => {
-              setChoice(opt);
-              patch({
-                ...progress.value,
-                rateOfReaction: { ...progress.value.rateOfReaction, selectedVariable: opt },
-              });
-            }}
+            aria-checked={presetId === opt.id}
+            class={['choice-row', presetId === opt.id ? 'choice-row--on' : ''].join(' ')}
+            onClick={() => applyPreset(opt.id)}
           >
-            {opt}
+            {opt.label}
+            {done.has(opt.id) ? ` · ${t('ror.done')}` : ''}
           </button>
         ))}
       </div>
-      <Button variant="filled" fullWidth disabled={!choice} onClick={onContinue}>
+      <Button variant="filled" fullWidth disabled={!preset} onClick={commit}>
         {t('ror.start')}
       </Button>
     </section>
@@ -393,80 +458,142 @@ function VariableStep({ patch, onContinue }: { patch: (s: ProgressState) => void
 }
 
 function RunStep({
+  patch,
   setLive,
-  onContinue,
 }: {
+  patch: (s: ProgressState) => void;
   setLive: (m: string) => void;
-  onContinue: () => void;
 }) {
-  const [running, setRunning] = useState(true);
-  const [seconds, setSeconds] = useState(0);
-  const [ended, setEnded] = useState(false);
-  useEffect(() => {
-    if (!running || ended) return;
-    const id = window.setInterval(() => setSeconds((s) => s + 1), 1000);
-    return () => clearInterval(id);
-  }, [running, ended]);
-  useEffect(() => {
-    if (seconds >= 3 && !ended) {
-      setEnded(true);
-      setRunning(false);
-      setLive(t('ror.record'));
-    }
-  }, [seconds, ended, setLive]);
+  const r = progress.value.rateOfReaction;
+  const factor = r.currentFactor ?? 'SA';
+  const config: SimulationConfig = {
+    factor,
+    level: r.simLevel,
+    catalystOn: r.simCatalystOn,
+  };
+  const measureKind = measureKindForFactor(factor);
+  const [started, setStarted] = useState(false);
+  const [running, setRunning] = useState(false);
+  const [canRecord, setCanRecord] = useState(false);
+  const [result, setResult] = useState({ timeSec: 0, reading: 0 });
+
+  const saveAndAdvance = () => {
+    const preset =
+      presetsForFactor(factor).find((p) => p.id === r.activeConditionId) ??
+      presetsForFactor(factor)[0];
+    if (!preset) return;
+    const row: ObservationRow = {
+      conditionId: preset.id,
+      conditionLabel: preset.label,
+      timeSec: result.timeSec,
+      reading: result.reading,
+      timeDisplay: formatStopwatch(result.timeSec),
+    };
+    let state = recordObservation(progress.value, row);
+    state = advanceLesson(state);
+    patch(state);
+    setLive(t('ror.saved'));
+  };
 
   return (
     <section class="lesson-panel">
-      <h1 class="title-large">{t('ror.running')}</h1>
-      <p class="run-status">
-        <IconPlay /> {t('ror.running')}
-      </p>
-      <p class="title-medium" aria-live="polite">
-        {t('ror.time')}: 0:{String(seconds).padStart(2, '0')} · TBD_TEACHER_TIMES
-      </p>
-      <Card class="token-slot">TBD_TEACHER_ENDPOINT · TBD_TEACHER_COLOURS</Card>
-      <LabAsset equipmentId="beaker" class="lesson-art" />
-      <Button variant="filled" fullWidth disabled={!ended} onClick={onContinue}>
-        {t('ror.record')}
-      </Button>
+      <h1 class="title-large">{canRecord ? t('ror.run.endpoint') : t('ror.running')}</h1>
+      <p class="body-medium">{ILLUSTRATIVE_NOTE}</p>
+      <Card class="token-slot">TBD_TEACHER_ENDPOINT</Card>
+      <ReactionSimulation
+        key={r.activeConditionId ?? 'run'}
+        config={config}
+        measureKind={measureKind}
+        running={running}
+        onTick={() => setLive(t('ror.running'))}
+        onComplete={(timeSec, reading) => {
+          setResult({ timeSec, reading });
+          setCanRecord(true);
+          setRunning(false);
+          setLive(t('ror.run.endpoint'));
+        }}
+      />
+      {!started && (
+        <Button
+          variant="filled"
+          fullWidth
+          onClick={() => {
+            setStarted(true);
+            setRunning(true);
+            setLive(t('ror.running'));
+          }}
+        >
+          <IconPlay /> {t('ror.run.start')}
+        </Button>
+      )}
+      {started && (
+        <Button variant="filled" fullWidth disabled={!canRecord} onClick={saveAndAdvance}>
+          {t('ror.record')}
+        </Button>
+      )}
     </section>
   );
 }
 
-function RecordStep({ onContinue }: { onContinue: () => void }) {
+function RecordStep({ patch, onContinue }: { patch: (s: ProgressState) => void; onContinue: () => void }) {
+  const rows = observationsForFactor(progress.value);
+  const more = pendingPresets(progress.value) > 0;
+  const presets = presetsForFactor(progress.value.rateOfReaction.currentFactor ?? 'SA');
   return (
     <section class="lesson-panel">
       <h1 class="title-large">{t('ror.table')}</h1>
-      <Card>
-        <p class="title-medium">TBD_TEACHER_PAIRINGS · 1</p>
-        <p class="body-medium">TBD_TEACHER_MEASURE · TBD_TEACHER_TIMES</p>
-      </Card>
-      <Card>
-        <p class="body-medium">{t('ror.not_started')}</p>
-      </Card>
-      <Button variant="filled" fullWidth onClick={onContinue}>
-        {t('ror.graph')}
+      <p class="body-medium">{t('ror.run.illustrative')}</p>
+      <ul class="obs-table">
+        {presets.map((p) => {
+          const row = rows.find((r) => r.conditionId === p.id);
+          return (
+            <li key={p.id}>
+              <Card>
+                <p class="title-medium">{p.label}</p>
+                {row ? (
+                  <p class="body-medium">
+                    {t('ror.time')}: {row.timeDisplay} · Reading {row.reading} · TBD_TEACHER_MEASURE
+                  </p>
+                ) : (
+                  <p class="body-medium">{t('ror.not_started')}</p>
+                )}
+              </Card>
+            </li>
+          );
+        })}
+      </ul>
+      {rows.length > 0 && (
+        <>
+          <h2 class="title-medium">{t('ror.graph.soFar')}</h2>
+          <ObservationChart rows={rows} />
+        </>
+      )}
+      <Button
+        variant="filled"
+        fullWidth
+        onClick={() => {
+          if (more) {
+            patch(goToStep(progress.value, 'variable'));
+          } else {
+            onContinue();
+          }
+        }}
+      >
+        {more ? t('ror.repeat') : t('ror.graph')}
       </Button>
     </section>
   );
 }
 
 function GraphStep({ onContinue }: { onContinue: () => void }) {
+  const rows = observationsForFactor(progress.value);
+
   return (
     <section class="lesson-panel">
       <h1 class="title-large">{t('ror.graph')}</h1>
       <p class="token-slot">TBD_TEACHER_GRAPH</p>
-      <svg class="graph-bars" role="img" aria-label="Bar chart, heights are placeholders">
-        <title>Placeholder bar chart</title>
-        {[0, 1, 2].map((i) => (
-          <g key={i}>
-            <rect x={40 + i * 80} y={80} width={48} height={80} fill="none" stroke="#5B4FC4" stroke-width="2" />
-            <text x={64 + i * 80} y={175} text-anchor="middle" font-size="12">
-              TBD
-            </text>
-          </g>
-        ))}
-      </svg>
+      <p class="body-medium">{t('ror.run.illustrative')}</p>
+      <ObservationChart rows={rows} title="Observation times (illustrative)" />
       <p class="body-medium">{t('ror.graph.note')}</p>
       <Button variant="filled" fullWidth onClick={onContinue}>
         {t('ror.conclusion')}
@@ -509,16 +636,20 @@ function CheckStep({
     <section class="lesson-panel">
       <h1 class="title-large">{t('ror.check')}</h1>
       <p class="body-large">TBD_TEACHER_ITEMS (draft question)</p>
-      {['A', 'B', 'C'].map((c) => (
-        <button
-          key={c}
-          type="button"
-          class={['choice-row', picked === c ? 'choice-row--on' : ''].join(' ')}
-          onClick={() => setPicked(c)}
-        >
-          TBD_TEACHER_ITEMS · {c}
-        </button>
-      ))}
+      <div role="radiogroup" aria-label={t('ror.check')}>
+        {['A', 'B', 'C'].map((c) => (
+          <button
+            key={c}
+            type="button"
+            role="radio"
+            aria-checked={picked === c}
+            class={['choice-row', picked === c ? 'choice-row--on' : ''].join(' ')}
+            onClick={() => setPicked(c)}
+          >
+            TBD_TEACHER_ITEMS · {c}
+          </button>
+        ))}
+      </div>
       <Button variant="filled" fullWidth disabled={!picked} onClick={submit}>
         {t('ror.check.submit')}
       </Button>
@@ -560,7 +691,6 @@ function LanguageStep({ patch }: { patch: (s: ProgressState) => void }) {
     si: t('ror.language.si'),
     ta: t('ror.language.ta'),
   };
-  const current = progress.value.rateOfReaction.lastStep ?? 'open';
   return (
     <section class="lesson-panel">
       <h1 class="title-large">{t('ror.language.title')}</h1>
@@ -572,9 +702,10 @@ function LanguageStep({ patch }: { patch: (s: ProgressState) => void }) {
           class="choice-row"
           onClick={() => {
             setLocale(loc);
+            const back = returnStepAfterLanguage(progress.value);
             patch({
               ...progress.value,
-              rateOfReaction: { ...progress.value.rateOfReaction, lessonStep: current },
+              rateOfReaction: { ...progress.value.rateOfReaction, lessonStep: back },
             });
           }}
         >

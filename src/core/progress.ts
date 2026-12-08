@@ -7,6 +7,14 @@ export type PracticalId = 'rate-of-reaction' | 'metal-reactivity' | 'gas-prepara
 
 export type FactorStatus = 'not_started' | 'in_progress' | 'done';
 
+export type ObservationRow = {
+  conditionId: string;
+  conditionLabel: string;
+  timeSec: number;
+  reading: number;
+  timeDisplay: string;
+};
+
 export type ProgressState = {
   rateOfReaction: {
     introDone: boolean;
@@ -20,6 +28,11 @@ export type ProgressState = {
     setupItems: Record<string, boolean>;
     hydrationState: number;
     selectedVariable: string | null;
+    /** Illustrative control 0–1 for current run */
+    simLevel: number;
+    simCatalystOn: boolean;
+    activeConditionId: string | null;
+    observationsByFactor: Partial<Record<FactorCode, ObservationRow[]>>;
     tableRows: number;
     checkAnswers: number;
     lastStep?: string;
@@ -41,6 +54,10 @@ function defaultProgress(): ProgressState {
       setupItems: {},
       hydrationState: 0,
       selectedVariable: null,
+      simLevel: 0.5,
+      simCatalystOn: false,
+      activeConditionId: null,
+      observationsByFactor: {},
       tableRows: 0,
       checkAnswers: 0,
     },
@@ -52,7 +69,12 @@ function readProgress(): ProgressState {
   try {
     const raw = localStorage.getItem(STORAGE_KEY);
     if (!raw) return defaultProgress();
-    return { ...defaultProgress(), ...JSON.parse(raw) };
+    const parsed = JSON.parse(raw) as Partial<ProgressState>;
+    return {
+      ...defaultProgress(),
+      ...parsed,
+      rateOfReaction: { ...defaultProgress().rateOfReaction, ...parsed.rateOfReaction },
+    };
   } catch {
     return defaultProgress();
   }

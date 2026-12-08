@@ -24,6 +24,10 @@ function baseProgress(): ProgressState {
       setupItems: {},
       hydrationState: 0,
       selectedVariable: null,
+      simLevel: 0.5,
+      simCatalystOn: false,
+      activeConditionId: null,
+      observationsByFactor: {},
       tableRows: 0,
       checkAnswers: 0,
     },
@@ -61,7 +65,9 @@ function progressForLessonStep(step: LessonStepId): ProgressState {
     r.setupItems = { solid: true, acid: true, timer: true };
   }
   if (factorStep === 'variable' || factorStep === 'run' || factorStep === 'record') {
-    r.selectedVariable = 'TBD_TEACHER_PAIRINGS · 1';
+    r.selectedVariable = 'TBD_TEACHER_PAIRINGS · A';
+    r.activeConditionId = 'sa-1';
+    r.simLevel = 0.2;
   }
   return { ...p, rateOfReaction: r };
 }

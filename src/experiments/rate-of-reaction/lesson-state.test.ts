@@ -25,6 +25,10 @@ function base(): ProgressState {
       selectedVariable: null,
       tableRows: 0,
       checkAnswers: 0,
+      simLevel: 0.5,
+      simCatalystOn: false,
+      activeConditionId: null,
+      observationsByFactor: {},
     },
     metalReactivity: { opened: false },
   };
