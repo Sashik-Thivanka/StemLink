@@ -202,12 +202,23 @@ A state, a selected row, a graph series, and a faster or slower result each have
 
 ## Illustrations
 
-Original SVGs in [illustrations/](illustrations/). Flat line art: lavender `#E4DFFF` backdrop, primary `#5B4FC4` and near-black `#1C1B20` strokes, white shapes, peach `#FFDDB8` and pink `#FFD8EC` accents. No filters. The four scene files are `aria-hidden`.
+Original SVGs in [illustrations/](illustrations/). Flat line art: lavender `#E4DFFF` backdrop, primary `#5B4FC4` and near-black `#1C1B20` strokes, white shapes, peach `#FFDDB8` and pink `#FFD8EC` accents. No filters. Equipment files are `aria-hidden`. None of them contain a person.
+
+People and anatomical models are not used. `student-glassware.svg` is removed. Lab assets, one file per piece of equipment, and the future 3D slot for each id, are in [lab-assets.md](lab-assets.md).
 
 | File | Subject |
 |---|---|
-| `student-glassware.svg` | Student, test tube, beaker, check badge |
-| `rate-conical-flask.svg` | Conical flask and a timer card with no measured time |
-| `metal-strips.svg` | Three beakers and strips |
-| `gas-jar.svg` | Gas jar, trough, bubbles |
-| `copper-sulfate-hydration.svg` | Hydration state machine described above |
+| `beaker.svg` | Empty beaker. id `beaker` |
+| `conical-flask.svg` | Empty conical flask. id `conical-flask` |
+| `test-tube.svg` | Empty test tube. id `test-tube` |
+| `stirring-rod.svg` | Glass rod. id `stirring-rod` |
+| `dropper.svg` | Dropper and one drop. id `dropper` |
+| `watch-glass.svg` | Empty watch glass. id `watch-glass` |
+| `spatula.svg` | Spatula. id `spatula` |
+| `timer.svg` | Timer with no measured time. id `timer` |
+| `copper-sulfate-crystals.svg` | Crystal cluster. id `copper-sulfate-crystals` |
+| `water.svg` | Water beaker and a drop. id `water` |
+| `rate-conical-flask.svg` | Scene: flask and timer. Not a LabAsset id |
+| `metal-strips.svg` | Scene: three beakers and strips |
+| `gas-jar.svg` | Scene: gas jar and trough |
+| `copper-sulfate-hydration.svg` | Hydration state machine. Equipment only |

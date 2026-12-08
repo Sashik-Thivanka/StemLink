@@ -8,7 +8,7 @@ Planning, deployment, and requirements for the STEMLink virtual chemistry lab. T
 |------|--------|---------|
 | Requirements | [requirements/](requirements/) | Experiment specs and CEO-approved pilot scope |
 | Architecture | [architecture/](architecture/) | MVP architecture, stack, roadmap, and risks |
-| Design | [design/](design/) | Material 3 tokens, the rate-of-reaction flow, wireframes, and illustrations |
+| Design | [design/](design/) | Material 3 tokens, lesson flow, equipment assets, and 360 px previews |
 | Deployment | [deployment.md](deployment.md) | GitHub Pages workflow, live URL, and rollback |
 | Testing | [testing/](testing/) | Test strategy placeholders (framework not wired up yet) |
 

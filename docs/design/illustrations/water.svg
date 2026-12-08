@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" id="water" width="160" height="160" viewBox="0 0 160 160" role="img" aria-hidden="true">
+  <title>Water</title>
+  <desc>Water in a small beaker plus a separate drop. Not a measured volume.</desc>
+  
+  <ellipse cx="78" cy="136" rx="40" ry="9" fill="#E4DFFF"/>
+  <path d="M48 58 h52 l-6 58 q-2 12 -20 12 q-18 0 -20 -12 z" fill="#FFFFFF" stroke="#1C1B20" stroke-width="3"/>
+  <path d="M50 96 h44 l-2 16 q-1 8 -16 8 q-14 0 -16 -8 z" fill="#DDF2F1"/>
+  <path d="M54 104 h28" stroke="#5B4FC4" stroke-width="3" stroke-linecap="round" opacity="0.7"/>
+  <path d="M118 40 q14 10 6 24" fill="none" stroke="#5B4FC4" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="126" cy="70" r="6" fill="#DDF2F1" stroke="#5B4FC4" stroke-width="2"/>
+  <circle cx="40" cy="44" r="5" fill="#FFDDB8"/>
+</svg>

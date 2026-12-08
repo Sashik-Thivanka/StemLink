@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" id="spatula" width="160" height="160" viewBox="0 0 160 160" role="img" aria-hidden="true">
+  <title>Spatula</title>
+  <desc>Lab spatula, no hand and no powder load.</desc>
+  
+  <ellipse cx="80" cy="140" rx="40" ry="8" fill="#E4DFFF"/>
+  <g transform="rotate(-32 80 80)">
+    <rect x="74" y="24" width="12" height="78" rx="4" fill="#FFFFFF" stroke="#1C1B20" stroke-width="3"/>
+    <path d="M68 100 h24 l4 22 h-32 z" fill="#FFDDB8" stroke="#1C1B20" stroke-width="3" stroke-linejoin="round"/>
+  </g>
+  <circle cx="40" cy="36" r="5" fill="#FFD8EC"/>
+</svg>

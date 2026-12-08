@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" id="copper-sulfate-crystals" width="160" height="160" viewBox="0 0 160 160" role="img" aria-hidden="true">
+  <title>Copper sulfate crystals</title>
+  <desc>Crystal cluster for the hydration demo. Colour stops are the design palette, not a signed chemical colour. Formula is TBD_TEACHER.</desc>
+  
+  <ellipse cx="80" cy="128" rx="52" ry="12" fill="#E4DFFF"/>
+  <path d="M48 96 l18 -28 14 16 10 -22 22 34 z" fill="#4CC9C4" stroke="#1C1B20" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M70 108 l16 -20 12 14 8 -16 16 22 z" fill="#0ABAB5" stroke="#1C1B20" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M40 112 l14 -16 10 12 6 -10 12 14 z" fill="#DDF2F1" stroke="#1C1B20" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M96 70 l8 10 -8 8 -8 -8 z" fill="#FFFFFF" stroke="#5B4FC4" stroke-width="2"/>
+  <circle cx="36" cy="64" r="5" fill="#FFD8EC"/>
+  <circle cx="124" cy="78" r="4" fill="#FFDDB8"/>
+</svg>

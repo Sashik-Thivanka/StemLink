@@ -368,7 +368,7 @@ Do not invent replacements. The full list and its meanings are in spec section 9
 
 ## Hydration colour change
 
-[copper-sulfate-hydration.svg](illustrations/copper-sulfate-hydration.svg) is the animation pattern from the design direction: four stacked beds, fills `#F5F5F5` then `#DDF2F1` then `#9FDEDB` then `#4CC9C4` then `#0ABAB5`, and crystals that grow. The state attribute is `dehydrated`, `adding-water`, `hydrating`, or `hydrated`. Reduced motion skips the transition. The formula and the water count stay `TBD_TEACHER`. This file does not replace `TBD_TEACHER_COLOURS` on the rate-of-reaction run screen. Scene illustrations, original and `aria-hidden`, are in [illustrations/](illustrations/): student and glassware, conical flask with a timer, metal strips, gas jar.
+[copper-sulfate-hydration.svg](illustrations/copper-sulfate-hydration.svg) is the animation pattern from the design direction: four stacked beds, fills `#F5F5F5` then `#DDF2F1` then `#9FDEDB` then `#4CC9C4` then `#0ABAB5`, and crystals that grow. The state attribute is `dehydrated`, `adding-water`, `hydrating`, or `hydrated`. Reduced motion skips the transition. The formula and the water count stay `TBD_TEACHER`. This file does not replace `TBD_TEACHER_COLOURS` on the rate-of-reaction run screen. Equipment drawings are one file per piece, with no people. The ids and the future 3D slots are in [lab-assets.md](lab-assets.md). Annotated 360 px previews of home and every lesson step are in [previews/](previews/).
 
 ## Not in this design
 

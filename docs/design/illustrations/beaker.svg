@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" id="beaker" width="160" height="160" viewBox="0 0 160 160" role="img" aria-hidden="true">
+  <title>Beaker</title>
+  <desc>Empty glass beaker, three-quarter lip, no liquid and no person.</desc>
+  
+  <ellipse cx="80" cy="132" rx="46" ry="10" fill="#E4DFFF"/>
+  <path d="M46 46 h68 l-8 78 q-2 14 -26 14 q-24 0 -26 -14 z" fill="#FFFFFF" stroke="#1C1B20" stroke-width="3"/>
+  <path d="M46 46 h68" fill="none" stroke="#5B4FC4" stroke-width="4" stroke-linecap="round"/>
+  <path d="M58 70 h40 M56 88 h44 M54 106 h48" fill="none" stroke="#E4DFFF" stroke-width="3" stroke-linecap="round"/>
+  <path d="M62 58 q10 6 8 18" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="118" cy="40" r="6" fill="#FFDDB8"/>
+  <path d="M108 28 l3 5 5-1 -3 4 2 5 -5-2 -4 3 -1-5 -4-2 5-1 z" fill="#FFD8EC"/>
+</svg>

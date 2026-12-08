@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" id="watch-glass" width="160" height="160" viewBox="0 0 160 160" role="img" aria-hidden="true">
+  <title>Watch glass</title>
+  <desc>Shallow watch glass, empty.</desc>
+  
+  <ellipse cx="80" cy="96" rx="58" ry="22" fill="#E4DFFF"/>
+  <ellipse cx="80" cy="88" rx="56" ry="20" fill="#FFFFFF" stroke="#1C1B20" stroke-width="3"/>
+  <ellipse cx="80" cy="88" rx="36" ry="10" fill="none" stroke="#5B4FC4" stroke-width="3"/>
+  <path d="M48 82 q16 -8 28 -2" fill="none" stroke="#FFDDB8" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="124" cy="52" r="6" fill="#FFD8EC"/>
+</svg>

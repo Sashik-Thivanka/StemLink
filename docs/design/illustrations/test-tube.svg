@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" id="test-tube" width="160" height="160" viewBox="0 0 160 160" role="img" aria-hidden="true">
+  <title>Test tube</title>
+  <desc>Single test tube in a slight tilt, empty.</desc>
+  
+  <ellipse cx="86" cy="140" rx="28" ry="8" fill="#E4DFFF"/>
+  <g transform="rotate(-12 80 80)">
+    <rect x="68" y="28" width="24" height="100" rx="12" fill="#FFFFFF" stroke="#1C1B20" stroke-width="3"/>
+    <rect x="72" y="36" width="8" height="28" rx="4" fill="#E4DFFF"/>
+    <path d="M74 78 h12 M74 96 h12" stroke="#FFDDB8" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <circle cx="40" cy="36" r="6" fill="#FFD8EC"/>
+</svg>
